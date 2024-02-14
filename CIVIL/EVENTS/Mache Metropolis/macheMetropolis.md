@@ -1,7 +1,9 @@
 # Mache Metropolis  
 
 ## Description:
-This event is about using recycled paper (i.e. cutting used paper into small pieces and mixing it with water and fevicol and letting it dry over a mold to get that required shape), which we can use to make slabs and construct a building out of it. We can compress it using weights or a compression testing machine to find out the winning team of this event. This event helps us boost our ingenuity and inventiveness. From towering skyscrapers to intricate sculptures, let your imagination run wild as we work together to create something truly remarkable. Bring your enthusiasm and innovative spirit, and let's see what amazing creations we can bring to life with just paper and glue! 
+Test your ingenuity and inventiveness! Use paper mache to create the sturdiest and structures and find how far yours can stand against 
+
+Let your creativity run free and build your mache masterpiece that'll bare it all and survive! 
 
 ## Registration:
 - Registration Fee: Rs. 600/-
