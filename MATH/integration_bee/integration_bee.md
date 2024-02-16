@@ -9,9 +9,16 @@ Rs. 100/- per person
 | TBA| TBA |
 
 ## Rules
--  Any malpractice leads to immediate disqualification.
--  Day One involves a qualification test administered on pen and paper, which will be conducted before Anokha '24 starts.
--  Successful qualification on Day One grants advancement to Day Two, which will take place during Anokha '24. Day Two comprises of tackling complex integration problems on the board.
+**Prelims: DAY-1** 
+- The prelims consist of integration based questions with varying difficulties and scores according to it.
+- Participants have to solve these questions, with the top 8 scorers advancing to the next round. 
+
+**Finals: DAY-2** 
+- The top 8 scorers from the prelims advance to the finals, where the format involves multiple rounds: 
+	- Initially, 4 pairs (8 participants) are randomly chosen to compete against each other, resulting in 4 individual participants selected. 
+	- The 4 selected contestants form 2 pairs by random selection and compete, leading to 2 individual participants selected for the final round. 
+	- The final round of the Integration Bee is contested by these 2 final contestants. 
+	- Time limits for rounds vary: 5 minutes per question for rounds from the round of 8 to semifinals, and 10 minutes for the final round question.
 
 ## Prize
 1st prize – Rs. 3000/-
