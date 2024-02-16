@@ -29,7 +29,9 @@ Rs. 100 per participant
 
 ## Prizes
 1<sup>st </sup> Prize - Rs. 1250
+
 2<sup>nd </sup> Prize - Rs.  750
+
 3<sup>rd </sup> Prize - Rs. 500
 
 
