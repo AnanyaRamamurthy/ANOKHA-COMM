@@ -22,5 +22,7 @@ Rs. 100/- per person
 
 ## Prize
 1st prize – Rs. 3000/-
+
 2nd prize – Rs. 2000/-
+
 3rd prize – Rs. 1000/-
