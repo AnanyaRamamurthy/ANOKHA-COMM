@@ -1,16 +1,31 @@
 ﻿# Green-Brain Grazing 
-Introducing Green-Brain Grazing - an exciting memory and cognition competition for The initial round "Memory Harvest" will set off with 20 teams who will go on a head-on fight to meticulously recall what was displayed and place the artifacts the same way as shown. This is followed by round 2 "Bioscope" featuring the 10 winners from the previous round. Teams must collaborate to find the link between presented pictures while the timer ticks out. The winners of this round proceed to the finale "Karuto Cultivation". This round puts your teamwork to the test and the winner gets a handsome cash prize!
-
+Welcome to Green Brain Grazing, where memory meets cognition in a thrilling competition! Over three rounds, teams go head-to-head, testing their recall and connection skills. From arranging veggies to decoding picture puzzles and mastering Karuto, it's a whirlwind of mental agility. Join us for an event that challenges the mind and sparks excitement!
 
 ## Registration fee
 Rs. 100 per participant
-## Event Schedule
 
+## Event Schedule
+| Date | Time | 
+| --- | ---| 
+| TBA| TBA |
 
 ## Rules
-1. Rule 1
-2. Rule 2
-3. Rule 3
+**Round 1: Memory Harvest**
+- In this round, 20 teams, each consisting of 2 participants, compete against each other.
+- The objective is to test the participants' memory and ability to recall the order of displayed vegetable images.
+- Each team faces 5 questions, with 2 points awarded for each correct answer.
+- Participants are shown pictures of vegetables for a specific duration, after which they must arrange the vegetables in the correct order based on their memory within the given time limit.
+- There are no pass questions, and the winners are determined by the team with the highest score. 
+
+**Round 2: Bioscope**
+- This round feature 10 selected teams, and each team faces 5 questions, each carrying 2 points.
+- Participants are presented with pictures, and they must identify a specific word represented by the connecting two or more pictures within a given time limit.
+- No pass questions are allowed, and the winners are declared based on the highest score achieved by each team. 
+
+**Round 3: Karuto Cultivation** 
+- The final round involves 5 selected teams, with each team facing 5 questions, each worth 2 points.
+- The round is based on the Japanese game Karuto, where one team member reads out a provided description, and the other team member must pick the appropriate card matching the description within the given time.
+- There are no pass questions, and the team with the highest score is declared the winner. 
 
 ## Prizes
 1<sup>st </sup> Prize - Rs. 1250
