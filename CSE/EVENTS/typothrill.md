@@ -26,21 +26,21 @@ No. of members per team: 2
    - HTML Explorer Expedition: Navigate HTML pages to a destination.
    - Code Relay Rumble: Collaborative coding relay race.
 
-3. **Teams:** Teams of up to three participants are allowed.
+3. Teams of up to three participants are allowed.
 
-4. **Fair Play:** Participants must adhere to fair play and sportsmanship.
+4. Participants must adhere to fair play and sportsmanship.
 
-5. **Plagiarism:** Plagiarism or unauthorized resource use is strictly prohibited.
+5. Plagiarism or unauthorized resource use is strictly prohibited.
 
-6. **Devices:** Teams must bring their own coding devices with a stable internet connection.
+6. Teams must bring their own coding devices with a stable internet connection.
 
-7. **Judges' Decisions:** Judges' decisions are final in case of disputes.
+7.  Judges' decisions are final in case of disputes.
 
-8. **Scoring:** Each activity is scored based on predefined criteria; cumulative scores determine the overall winner.
+8.  Each activity is scored based on predefined criteria; cumulative scores determine the overall winner.
 
-9. **Registration:** Advance registration is required, with event details provided upon successful registration.
+9.  Advance registration is required, with event details provided upon successful registration.
 
-10. **Enjoyment for All:** TypoThrill promises a thrilling coding experience suitable for beginners and pros alike.
+10.  TypoThrill promises a thrilling coding experience suitable for beginners and pros alike.
 
 ## Event Schedule   
 | Date     | Time | Content |
