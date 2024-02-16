@@ -1,5 +1,5 @@
 ﻿# Green-Brain Grazing 
-Welcome to Green Brain Grazing, where memory meets cognition in a thrilling competition! Over three rounds, teams go head-to-head, testing their recall and connection skills. From arranging veggies to decoding picture puzzles and mastering Karuto, it's a whirlwind of mental agility. Join us for an event that challenges the mind and sparks excitement!
+Green Brain Grazing is a thrilling competition where memory meets cognition. Over three rounds, teams will have to go head-to-head, testing their recall and connection skills. From arranging veggies to decoding picture puzzles and mastering Karuto, it's a whirlwind of mental agility. Join us for an event that challenges the mind and sparks excitement!
 
 ## Registration fee
 Rs. 100 per participant
