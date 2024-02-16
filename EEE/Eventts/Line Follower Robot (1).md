@@ -1,17 +1,16 @@
 ﻿
 # LINE FOLLOWER ROBOT
   
-**Calling all enthusiasts!** Are you ready to unleash your creativity, design skills, and robot-building prowess? The **Line Follower Robot Competition is your chance to shine!**
+**Gear up, gizmo whizzes, and bot builders!  The electrifying Line Follower Robot Competition is your chance to supercharge your creativity, unleash your design skills, and unleash the robot residing within!**
 
-**Challenge yourself in 4 thrilling rounds:**
+## FORMAT
 
-**1. Speed Sprint:** Design a high-speed robo-racer that navigates a predefined course with lightning precision. Be the fastest on the track and advance to the next level!
+**Line Follower Robot Competition Rounds:**
 
-**2. Obstacle Avoidance:** Brace your robot for a thrilling journey! Negotiate challenging obstacles while staying on the line. Your navigation skills and quick thinking will be put to the test.
-
-**3. Precision Line Following:** Can your robot handle razor-sharp turns and intricate lines? Demonstrate your robot's agility and accuracy in this delicate dance on the edge.
-
-**4. Grand Finale:** The ultimate showdown! Top teams from previous rounds battle head-to-head in a combined challenge, demanding speed, precision, and obstacle-dodging expertise. Will your robot reign supreme?
+- Speed Sprint: Test your robot's speed and precision on a predefined course.
+- Obstacle Avoidance: Navigate challenging obstacles while staying on the line.
+- Precision Line Following: Showcase your robot's agility and accuracy on intricate lines.
+- Grand Finale: Combine speed, precision, and obstacle-dodging skills in a head-to-head battle.
 
 ## EVENT DETAILS
 
