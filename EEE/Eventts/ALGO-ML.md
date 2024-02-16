@@ -7,7 +7,7 @@
 Calling all circuit-sculpting wizards, and AI-alchemists! Are you ready to unlock the hidden potential lurking within the intersection of algorithms and machine learning? Then ALGO-ML is your electrifying battleground!
 The ALGO-ML challenge awaits your genius!
 
-  #FORMAT 
+  ## FORMAT 
   
   **Challenge Yourself in 2 Rounds:**
 
