@@ -21,6 +21,8 @@ Rs. 150/-
 
 ## Prize Money
 1st prize – Rs. 1500/-
+
 2nd prize – Rs. 1000/-
+
 3rd prize – Rs. 750/-
 
