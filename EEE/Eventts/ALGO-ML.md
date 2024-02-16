@@ -4,8 +4,11 @@
 # ALGO ML
   
 
-**Calling all Electrical & Electronics Engineering Enthusiasts** Are you ready to **put your problem-solving skills to the test** in a thrilling competition that blends algorithms and machine learning? ALGO-ML is the event for you!
+Calling all circuit-sculpting wizards, and AI-alchemists! Are you ready to unlock the hidden potential lurking within the intersection of algorithms and machine learning? Then ALGO-ML is your electrifying battleground!
+The ALGO-ML challenge awaits your genius!
 
+  #FORMAT 
+  
   **Challenge Yourself in 2 Rounds:**
 
 -   **Round 1: Brain Teasers:** Think fast and answer **5 challenging questions** related to algorithms and machine learning. Top teams advance based on their scores.
