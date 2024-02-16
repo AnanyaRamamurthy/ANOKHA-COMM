@@ -3,9 +3,9 @@
 
 # ENCODE AND DECODE	
   
-Calling all visionary engineers and code-wielding wizards! Are you ready to embark on a cerebral odyssey unlike any other? Then prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where binary puzzles collide with logic gate mastery !Are you ready to decipher the unsolvable and outsmart the impossible? Then mark your calendars and prepare to enter the arena! ENCODE & DECODE await your brilliance!
+Calling all visionary engineers and code-wielding wizards! Are you ready to embark on a cerebral odyssey unlike any other? Then prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where binary puzzles collide with logic gate mastery! Are you ready to decipher the unsolvable and outsmart the impossible? Then mark your calendars and prepare to enter the arena! ENCODE & DECODE await your brilliance!
 
- # FORMAT
+ ## FORMAT
  
  **Test your decoding skills in Round 1:**
 
