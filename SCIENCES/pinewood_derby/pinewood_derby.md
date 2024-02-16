@@ -18,6 +18,6 @@ Rs. 375/- per team
 -  **Judging:** Competition judging will occur at the end of the event and will consider factors such as race performance, creativity of the teams, and other design aspects.
 
 ## Prize
-1st prize – Rs. 600/-
-2nd prize – Rs. 500/-
-3rd prize – Rs. 400/-
+- 1st prize – Rs. 600/-
+- 2nd prize – Rs. 500/-
+- 3rd prize – Rs. 400/-
