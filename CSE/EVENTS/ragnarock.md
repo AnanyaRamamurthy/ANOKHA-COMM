@@ -4,12 +4,7 @@
 Computer Science and Engineering
 
 ## Description
-Get ready to unleash the gamer in you, at Anokha's epic gaming tournament, Ragnarock!
-Brace yourselves for two rounds of PvP gaming:
-
-- Valorant: Ascend to the top in this 5v5 team event and display your strategic expertise to dominate the competition with your allies.
-
-- BGMI: Gear up for mayhem in this exhilarating mobile gaming event as you team up with your allies, navigate the intense battlegrounds and claim victory!
+Prepare to ignite your gaming passion at Anokha's grand gaming tournament, Ragnarock! Brace yourself for a thrilling journey through two rounds of intense player-versus-player (PvP) gaming. In Valorant, showcase your strategic prowess in this 5v5 team event, dominating the competition alongside your allies to ascend to the top. Then, gear up for BGMI, a mobile gaming spectacle that thrusts you into exhilarating battlegrounds. Team up, navigate through intense challenges, and strive for victory in this adrenaline-pumping event. Ragnarock promises epic battles and gaming glory.
 
 ## Registration 
 Registration Fee: Rs. 449/- per team
@@ -18,6 +13,20 @@ No. of members in a team: 4/ 5(+1)
 ## Duration 
 3 days
 2 rounds
+
+## Rules 
+Team Composition:
+
+Teams must consist of five members for Valorant and four members for BGMI.
+Each participant can only be part of one team.
+Fair Play:
+
+Participants must adhere to fair play and good sportsmanship at all times.
+Cheating, exploiting glitches, or any form of unfair advantage is strictly prohibited.
+Equipment:
+
+Participants are responsible for their own gaming devices, peripherals, and stable internet connections.
+All devices must comply with game-specific requirements.
 
 ## Event Schedule   
 | Date     | Time | Content |
