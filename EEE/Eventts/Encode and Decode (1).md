@@ -3,9 +3,11 @@
 
 # ENCODE AND DECODE	
   
-Calling all Enthusiastic Engineering minds! Are you ready to embark on a **journey of binary puzzles and logic gate mastery**? ENCODE & DECODE is the ultimate challenge waiting to be conquered!
+Calling all visionary engineers and code-wielding wizards! Are you ready to embark on a cerebral odyssey unlike any other? Then prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where binary puzzles collide with logic gate mastery !Are you ready to decipher the unsolvable and outsmart the impossible? Then mark your calendars and prepare to enter the arena! ENCODE & DECODE await your brilliance!
 
-  **Test your decoding skills in Round 1:**
+ # FORMAT
+ 
+ **Test your decoding skills in Round 1:**
 
 -   Crack **5 logic gate riddles** hidden within binary sequences.
 -   Decode each 5-bit answer into letters to **unravel a secret word**.
