@@ -5,7 +5,7 @@
  
 Attention engineering masterminds and circuit sorcerers! Are you ready to conjure electrifying solutions and wrangle the power of current ? Prepare to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying challenge that will push your logic gates to the limit! Are you ready to answer the call of the current and become a CIRCUIT CONUNDRUM champion? The CIRCUIT CONUNDRUM awaits your brilliance!
 
-# FORMAT
+## FORMAT
 
 **Unleash your teamwork in Round 1:**
 
