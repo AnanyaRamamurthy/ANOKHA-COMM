@@ -10,9 +10,9 @@ Rs. 50/- per person
 | TBA| TBA |
 
 ## Prize
-1st prize – Rs. 200/-
-2nd prize – Rs. 150/-
-3rd prize – Rs. 100/-
+- 1st prize – Rs. 200/-
+- 2nd prize – Rs. 150/-
+- 3rd prize – Rs. 100/-
 
 The best three participants aggregated from all the rounds conducted will be 
 winning a special painting created using Foucault’s pendulum from the *Science Fair* event. 
