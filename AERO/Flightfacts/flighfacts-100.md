@@ -1,2 +1,0 @@
-# Flight Facts - Event
-Flight Facts is a thrilling trivia competition revitalizing quizzing in town. Teams of 2 engage in 3 rounds: Round 1 filters teams, Round 2 tests general knowledge, and Round 3 is a buzzer round. A battle of 4 teams competitng for the correct facts to be the winner 
