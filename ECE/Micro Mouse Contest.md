@@ -4,7 +4,7 @@ Embark on a maze of innovation and precision at the 'Micro Mouse Contest,' where
 The goal is pretty straight forward too! Reach the destination in the shortest time possible. But don't be fooled, speed is not all you'd need here. Strategic thinking is key! 
 Before the race begins, each micro mouse undergoes meticulous checks to ensure compliance with event specifications and rules. Judges evaluate each entry based on factors such as speed, efficiency, and the ability to navigate the maze with precision. See you at the Maze for the **Micro Mouse Contest !**
 ## Registration fee
-Registration fee of **Rs. 500** per team.
+Registration fee of **Rs. 650** per team.
 Team can have a maximum of **5** members.
 
 ## Event Schedule
