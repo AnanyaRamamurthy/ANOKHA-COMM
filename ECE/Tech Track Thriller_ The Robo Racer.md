@@ -2,7 +2,7 @@
 Unleash the beast in your team's robotic car in this high energy clash of the champions of the miniature tracks. As futuristic robots built to specific dimensions and maneuvered skillfully fly down an electrifying course orchestrated by cutting edge microcontrollers, only the toughest stand to see the checkered flag in the **TechTrack Thriler**.
 
 ## Registration fee
-Registration fee of **Rs. 800** per team
+Registration fee of **Rs. 1000** per team
 
 ## Event Schedule
 
