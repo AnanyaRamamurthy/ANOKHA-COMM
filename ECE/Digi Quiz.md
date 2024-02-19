@@ -9,7 +9,7 @@ Registration fee of **Rs. 150** per team
 
 |         Date        |           Time        |         Venue       |
 
-| ----------------- |  -----------------|  -----------------|
+| 9<sup>th </sup> March 2024 |  11:00 Am - 01:30 PM|  AB2 - VLSI PG Lab(Round 1), D301 (Round 2|
 
 ## Rules
 1. Rule 1
