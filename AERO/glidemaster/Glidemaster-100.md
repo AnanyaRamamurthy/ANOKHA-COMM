@@ -1,2 +1,0 @@
-# Glide Master - Event
-The Glide-Master Challenge is a team-based glider making event where teams of 2 construct and test small gliders within a set time frame. Gliders are judged based on the distance flown, with participants adjusting release direction using a wind vane for optimal range. Two rounds will be conducted in order to decide the winners
