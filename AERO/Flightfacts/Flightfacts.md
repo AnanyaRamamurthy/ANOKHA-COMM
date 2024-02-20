@@ -37,6 +37,5 @@ TBA
 
 ## Organised by
 
-The department of Aerospace Engineering
-
+The department of AEROSPACE ENGINEERING \n
 For any queries, contact: 
