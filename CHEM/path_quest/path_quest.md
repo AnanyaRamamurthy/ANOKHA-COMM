@@ -8,7 +8,6 @@ Rs. 150/-
 | Date | Time | Content |
 | --- | ---| ---|
 | TBA|TBA | TBA |
-| | | |
 
 ## Rules
 -   The event comprises two rounds: the Selection Round - Flow Craft, and the Final Round - Triumph Trail.  A panel of judges will evaluate submissions in both rounds to ensure fairness and impartiality.
