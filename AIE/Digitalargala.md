@@ -25,5 +25,7 @@ Join the Design Artistry Challenge where the panel assigns a theme to participan
 7)Submissions must be sent before the specified deadline.
 
 ## Prize Money
-Rs.2000(1st prize), Rs.1500(2nd prize),Rs.1000(3rd prize)
+1<sup>st </sup> Prize - Rs. 1000
+2<sup>nd </sup> Prize - Rs. 750
+3<sup>rd </sup> Prize - Rs. 500
 
