@@ -1,11 +1,9 @@
 ﻿# Micro Mouse Contest
 
-Embark on a maze of innovation and precision at the 'Micro Mouse Contest,' where small wonders take center stage! In this thrilling competition, participants and their miniature robotic marvels compete to navigate a labyrinthine maze with unmatched speed and accuracy. Intricately designed autonomous robots, no larger than a small mouse, buzzing with intelligence and programmed to tackle a maze challenge without any manual control of the player is what the game needs.
-The goal is pretty straight forward too! Reach the destination in the shortest time possible. But don't be fooled, speed is not all you'd need here. Strategic thinking is key! 
-Before the race begins, each micro mouse undergoes meticulous checks to ensure compliance with event specifications and rules. Judges evaluate each entry based on factors such as speed, efficiency, and the ability to navigate the maze with precision. See you at the Maze for the **Micro Mouse Contest !**
+Dive into the 'Micro Mouse Contest,' where mini-robots race through a maze with speed and smarts. These tiny autonomous bots, no bigger than a small mouse, navigate without manual control. The goal is simple: reach the destination fast, but it's not just about speed—strategy matters too. Before the race, each micro mouse is checked to follow event rules. Judges rate them on speed, efficiency, and maze skills. Join us for a speedy adventure at the Maze with the Micro Mouse Contest!
+
 ## Registration fee
-Registration fee of **Rs. 650** per team.
-Team can have a maximum of **5** members.
+**Rs. 650** per team.
 
 ## Event Schedule
 
@@ -14,13 +12,22 @@ Team can have a maximum of **5** members.
 | ----------------- |  -----------------|  -----------------|
 
 ## Rules
-1. Rule 1
-2. Rule 2
-3. Rule 3
+- A Team can have a maximum of **5** members.
+- Robots must be no larger than a small mouse.
+- All robots must be autonomously controlled without manual intervention.
+- The objective is to reach the destination in the maze in the shortest time possible.
+- Entries will be judged based on speed, efficiency, and precise maze navigation.
+- Strategic thinking is essential for maze navigation; speed alone won't guarantee success.
+- Each micro mouse undergoes meticulous checks before the race to ensure compliance with event specifications and rules.
+- Participants must adhere to event specifications and rules throughout the competition.
 
 ## Prizes
-1<sup>st </sup> Prize - Rs. 3000
-2<sup>nd </sup> Prize - Rs.  1500
-**Participation certificates for all those who dare to touch the Maze**
+-1<sup>st </sup> Prize - Rs. 3000
+-2<sup>nd </sup> Prize - Rs.  1500
+
+Organized by Eletronics and Communication Engineering 
+
+For further details contact :
+
 
 
