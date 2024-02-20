@@ -8,7 +8,6 @@ Rs. 150/-
 | Date | Time | Content |
 | --- | ---| ---|
 | TBA|TBA | TBA |
-| | | |
 
 ## Rules
 -  Mobile phones are strictly prohibited during the rounds.
