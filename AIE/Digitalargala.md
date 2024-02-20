@@ -1,11 +1,11 @@
 # Digital-Art Gala
-Join the Design Artistry Challenge where the panel assigns a theme to participants. Teams of two use any design tool, including AI-Assistance like Canva and DALL-E, to craft digital art/posters under the theme. The most compelling design wins rewards. Participants will be evaluated based on tokens and votes for their work, adding an exciting element to this creative competition. It's a blend of artistic skill and technology finesse, inviting everyone to be part of this visual excellence journey. Don't miss out on this chance to showcase your creativity and collaborate in a unique design spectacle!
+Join the Design Artistry Challenge where the panel assigns a theme to participants. Teams of two use any design tool, including AI-Assisted ones like Canva and DALL-E to craft digital art/posters under the theme. The most compelling design wins rewards. Participants will be evaluated based on tokens and votes for their work, adding an element of excitement to this creative competition. It's a blend of artistic skill and technology finesse and we invite everyone to be a part of this journey. Don't miss this chance to showcase your creativity and collaboratory skills in a unique design spectacle!
 
 ## Registration Fee
  Rs.150 per team
 
 ## Event Schedule 
-TBA
+
 
 ## Rules
 1)Participants must be in teams of 2.
