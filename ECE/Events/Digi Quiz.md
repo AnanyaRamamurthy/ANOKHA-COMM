@@ -23,10 +23,8 @@
 - The organizers reserve the right to make necessary decisions or amendments to ensure fair play and the smooth conduct of the Digi Quiz.
 
 ## Prizes
--1<sup>st </sup> Prize - Rs. 2500
-
+-1<sup>st </sup> Prize - Rs. 2500  
 -2<sup>nd </sup> Prize - Rs.  1500
 
-Organized by Eletronics and Communication Engineering 
-
+Organized by Eletronics and Communication Engineering  
 For further details contact :
