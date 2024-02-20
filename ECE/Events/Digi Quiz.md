@@ -12,8 +12,20 @@
 | 9<sup>th </sup> March 2024 |  11:00 Am - 01:30 PM | AB2 - VLSI PG Lab(Round 1), D301 (Round 2) |
 
 ## Rules
+- Teams must consist of three members each.
 
+- The event comprises two rounds with mind-bending questions from the world of digital electronics. Qualification for the lightning-fast finale requires clearing the first online round.
+
+- Participants are expected to engage in fair play, demonstrating respect and sportsmanship. Any form of cheating or unethical behavior may result in disqualification.
+
+- Effective time management is crucial during both rounds. Delays may lead to point deductions or disqualification.
+
+- The organizers reserve the right to make necessary decisions or amendments to ensure fair play and the smooth conduct of the Digi Quiz.
 
 ## Prizes
-1<sup>st </sup> Prize - Rs. 2500
-2<sup>nd </sup> Prize - Rs.  1500
+-1<sup>st </sup> Prize - Rs. 2500
+-2<sup>nd </sup> Prize - Rs.  1500
+
+Organized by Eletronics and Communication Engineering 
+
+For further details contact :
