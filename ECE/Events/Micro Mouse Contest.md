@@ -24,7 +24,7 @@ Dive into the 'Micro Mouse Contest,' where mini-robots race through a maze with 
 - Participants must adhere to event specifications and rules throughout the competition.
 
 ## Prizes
--1<sup>st </sup> Prize - Rs. 3000 
+-1<sup>st </sup> Prize - Rs. 3000      
 -2<sup>nd </sup> Prize - Rs.  1500
 
 Organized by Eletronics and Communication Engineering 
