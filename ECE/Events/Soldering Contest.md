@@ -10,7 +10,7 @@ Registration fee of **Rs. 100** per team
 
 |         Date        |           Time        |         Venue       |
 
-| 8<sup>th </sup> March 2024 |  2:00 PM - 4:00 PM|  ECE Lab|
+| 8<sup>th </sup> March 2024 |  2:00 PM - 4:00 PM|  ECE Lab| 
 
 ## Rules
 1. Rule 1
