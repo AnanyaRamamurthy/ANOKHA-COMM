@@ -10,7 +10,8 @@ Dive into the 'Micro Mouse Contest,' where mini-robots race through a maze with 
 | Date | Time | 
 | --- | ---| 
 | TBA| TBA |
-
+| --- | ---| 
+| TBA| TBA |
 
 ## Rules
 - A Team can have a maximum of **5** members.
