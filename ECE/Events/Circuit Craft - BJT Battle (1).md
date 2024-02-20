@@ -4,18 +4,25 @@ Step into the world of electronic brilliance with the BJT Challenge – where th
 
 ## Registration fee
 **Rs. 150** per team
-Maximum team size of **3**
+
 ## Event Schedule
+| Date | Time | 
+| --- | ---| 
+| TBA| TBA |
 
-|         Date        |           Time        |         Venue       |
 
-| ----------------- |  -----------------|  -----------------|
 
 ## Rules
-1. Rule 1
-2. Rule 2
-3. Rule 3
-
+1. Solve the Rapid Fire Crossword in Round 1 within the allocated time to advance to Round 2.
+2. Bring your own laptop equipped with SPICE software for circuit simulations.
+3. Participants must demonstrate fair play, respect, and sportsmanship throughout the event.
+4. Only those who clear Round 1 are eligible to participate in the troubleshooting Round 2.
+5. Effective time management is crucial; delays may result in point deductions or disqualification.
+6. Any form of cheating or unethical behavior will lead to immediate disqualification.
+7. Judges' decisions on accuracy and speed during the challenges are final and binding.
+8. A Team must consist of 3 members.
+   
 ## Prizes
-1<sup>st </sup> Prize - Rs. 2500
-2<sup>nd </sup> Prize - Rs.  1000
+- 1st prize – Rs. 2500/-
+- 2nd prize – Rs. 1000/-
+
