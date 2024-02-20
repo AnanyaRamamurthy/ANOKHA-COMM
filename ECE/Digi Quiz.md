@@ -3,7 +3,7 @@
 **Get ready for a day of digital adventure with Digi Quiz!** Engage in a **knowledge showdown** across **two rounds** filled with mind-bending questions from the world of digital electronics. Clear the first online round and brace yourself for the **lightning-fast finale**. Join us to decode the mysteries of circuits together!
 
 ## Registration fee
-Registration fee of **Rs. 150** per team
+ **Rs. 150** per team
 
 ## Event Schedule
 
