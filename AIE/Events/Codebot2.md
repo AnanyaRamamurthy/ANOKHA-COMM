@@ -1,11 +1,13 @@
 # CodeBot 2.0
-Immerse in the elegance of Codebot2.0, where teams of three refine language models with finesse. Master the art of choosing datasets and implementing code, crafting models tailored to specific needs. It's akin to customizing the brains of computer programs in a sophisticated yet understandable manner! Join us in this realm of refinement and innovation, enhancing your expertise in language modeling.
+Immerse yourself in the elegance of Codebot2.0, where teams of three refine Large Language Models with finesse. Master the art of choosing datasets and implementing code, crafting models tailored to specific needs. It's akin to customizing the brains of computer programs in a sophisticated yet understandable manner! Join us in this realm of refinement and innovation, enhancing your expertise in language modeling.
 
 ## Registration Fee
  Rs.300 per team
 
 ## Event Schedule 
-TBA
+| Date | Time | Venue |
+|--|--|--|
+| TBD | TBD | TBD |
 
 ## Rules
 1)Participants must be in teams of 3.
@@ -19,4 +21,6 @@ TBA
 5)Participants must maintain respectful and professional behaviour throughout the event.
 
 ## Prize Money
-Rs.1000(1st prize), Rs.750(2nd prize),Rs.500(3rd prize)
+1<sup>st </sup> Prize - Rs. 2000
+2<sup>nd </sup> Prize - Rs. 1500
+3<sup>rd </sup> Prize - Rs. 1000
