@@ -5,8 +5,6 @@
   
 Calling all visionary engineers and code-wielding wizards! Are you ready to embark on a cerebral odyssey unlike any other? Then prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where binary puzzles collide with logic gate mastery! Are you ready to decipher the unsolvable and outsmart the impossible? Then mark your calendars and prepare to enter the arena! ENCODE & DECODE await your brilliance!
 
- ## FORMAT
- 
  **Test your decoding skills in Round 1:**
 
 -   Crack **5 logic gate riddles** hidden within binary sequences.
@@ -34,11 +32,9 @@ Calling all visionary engineers and code-wielding wizards! Are you ready to emba
 
 ## Event Schedule
 
-| Date | Time | Content |
-
-| --- | ---| ---|
-
-|TBD | TBD | TBD |
+| Date | Time | Venue |
+|--|--|--|
+| TBD |  TBD | TBD|
 
   
 
@@ -52,6 +48,7 @@ Calling all visionary engineers and code-wielding wizards! Are you ready to emba
 -    **1st Place:** ₹1100
 -    **2nd Place:** ₹600
 
--   Register today and secure your spot.
--   Prepare to unlock the mysteries of ENCODE & DECODE!
-------------------
+## Organized By
+
+Department of Electrical and Electronics Engineering
+
