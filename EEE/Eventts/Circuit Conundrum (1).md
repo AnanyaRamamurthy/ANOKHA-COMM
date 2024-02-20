@@ -5,8 +5,6 @@
  
 Attention engineering masterminds and circuit sorcerers! Are you ready to conjure electrifying solutions and wrangle the power of current ? Prepare to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying challenge that will push your logic gates to the limit! Are you ready to answer the call of the current and become a CIRCUIT CONUNDRUM champion? The CIRCUIT CONUNDRUM awaits your brilliance!
 
-## FORMAT
-
 **Unleash your teamwork in Round 1:**
 
 -   **Decode cryptic clues:** Work together to identify the target circuit based on mysterious hints.
@@ -40,12 +38,9 @@ Attention engineering masterminds and circuit sorcerers! Are you ready to conjur
 
 ## Event Schedule
 
-| Date | Time | Content |
-
-| --- | ---| ---|
-
-|TBD | TBD | TBD |
-
+| Date | Time | Venue |
+|--|--|--|
+| TBD  |  TBD | TBD|
   
 
   
@@ -56,4 +51,9 @@ Attention engineering masterminds and circuit sorcerers! Are you ready to conjur
 **Top Prizes Await:**
 -   **1st Place:** ₹1500
 -   **2nd Place:** ₹1000
-- **For registration and inquiries, contact:**TBD
+
+
+  ## Organized By
+
+Department of Electrical and Electronics Engineering.
+
