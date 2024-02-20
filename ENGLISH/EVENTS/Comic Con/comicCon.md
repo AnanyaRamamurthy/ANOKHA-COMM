@@ -22,3 +22,7 @@ To provide a platform for the exploration and mingling of Comic admirers regardl
 ## Prize Money  
 - First prize: Rs. ?/-
 - Second prize: Rs. ?/
+
+## Organized By
+
+Department of English And Humanities 
