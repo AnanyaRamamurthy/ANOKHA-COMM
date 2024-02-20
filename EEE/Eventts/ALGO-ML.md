@@ -32,7 +32,7 @@ The ALGO-ML challenge awaits your genius!
 
 ## Event Schedule
 
-| Date | Time | Duration |
+| Date | Time | Venue |
 |--|--|--|
 | TBD | TBD  | TBD|
   
