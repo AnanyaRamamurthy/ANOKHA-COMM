@@ -5,7 +5,9 @@ Join the Design Artistry Challenge where the panel assigns a theme to participan
  Rs.150 per team
 
 ## Event Schedule 
-
+| Date | Time | Venue |
+|--|--|--|
+| TBD | TBD | TBD |
 
 ## Rules
 1)Participants must be in teams of 2.
