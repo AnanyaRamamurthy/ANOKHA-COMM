@@ -4,7 +4,7 @@ Unleash your soldering skills as you embark on a thrilling journey to craft
 flawless electrical connections. Participants, armed with soldering irons, will race against the clock to solder a given circuit onto the board. Judges will scrutinize each work, assessing the craftsmanship based on neatness, precision, speed, and overall excellence. 
 
 ## Registration fee
-**Rs. 100** 
+**Rs. 100** per person
 
 ## Event Schedule
 
