@@ -10,7 +10,7 @@ Rs. 150/-
 | TBA|TBA | TBA |
 
 ## Rules
--  Mobile phones are strictly prohibited during the rounds.
+-   Mobile phones are strictly prohibited during the rounds.
 -   Any malpractice, including the use of mobile phones, leads to immediate disqualification.
 -   Incorrect answers result in bonus point deductions.
 -   The overall result is based on completion time, correct answers, and bonus points.
