@@ -22,5 +22,7 @@ Immerse yourself in the elegance of Codebot2.0, where teams of three refine Larg
 
 ## Prize Money
 1<sup>st </sup> Prize - Rs. 2000
+
 2<sup>nd </sup> Prize - Rs. 1500
+
 3<sup>rd </sup> Prize - Rs. 1000
