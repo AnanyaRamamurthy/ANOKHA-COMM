@@ -24,17 +24,17 @@ Attention engineering masterminds and circuit sorcerers! Are you ready to conjur
 -   **Component identification:** Decipher the hidden circuit from picture to schematic.
 -   **Connect the dots:** Bridge the gap between theory and practical application.
 
-## EVENT DETAILS
+## Event Details
 
-
--   **Team size:** 4 members
--   **Registration fee:** ₹300 per team
--   **Limited spots available:** 15 teams only
 -   **Round 1 duration:** 90 minutes
 -   **Round 2 duration:** 120 minutes
 -   **Round 3 duration:** 90 minutes
 
-  
+  ## Registration
+
+
+-   **Register for just ₹300 per team.** (4 Members per Team)
+-   **Limited spots available (15 teams only)**
 
 ## Event Schedule
 
@@ -55,5 +55,5 @@ Attention engineering masterminds and circuit sorcerers! Are you ready to conjur
 
   ## Organized By
 
-Department of Electrical and Electronics Engineering.
+Department of Electrical and Electronics Engineering
 
