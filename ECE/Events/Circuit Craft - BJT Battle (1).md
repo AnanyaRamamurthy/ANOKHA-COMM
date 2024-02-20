@@ -27,4 +27,5 @@ Welcome to the BJT Challenge! Get ready for a mix of fun and learning where we e
 - 2nd prize – Rs. 1000/-
 
 Organized by Eletronics and Communication Engineering 
+
 For further details contact :
