@@ -12,9 +12,7 @@
 | 9<sup>th </sup> March 2024 |  11:00 Am - 01:30 PM | AB2 - VLSI PG Lab(Round 1), D301 (Round 2) |
 
 ## Rules
-1. Rule 1
-2. Rule 2
-3. Rule 3
+
 
 ## Prizes
 1<sup>st </sup> Prize - Rs. 2500
