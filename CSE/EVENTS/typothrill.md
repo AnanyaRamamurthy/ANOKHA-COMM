@@ -1,22 +1,15 @@
 # TypoThrill
 
-## Department
-Computer Science and Engineering
+Dive into the world of coding with TypoThrill! Join this two-day challenge organised by the Department of Computer Science and Engineering for a fun coding adventure. Test your skills in activities such as Blind Type Dash, Bug Hunt Frenzy, HTML Explorer Expedition, and Code Relay Rumble. Whether you are a beginner learning the ropes or a coding pro, TypoThrill offers something for everyone. Sign up now for a coding extravaganza filled with challenges and camaraderie!
 
-## Description
-Dive into the world of coding with TypoThrill! Join this two-day challenge by the Department of Computer Science and Engineering for a fun coding adventure. Test your skills in activities like Blind Type Dash, Bug Hunt Frenzy, HTML Explorer Expedition, and Code Relay Rumble. Whether you're a beginner learning the ropes or a coding pro, TypoThrill offers something for everyone. Sign up now for a coding extravaganza filled with challenges and camaraderie!
-
-## Registration 
-Registration Fee: Rs. 249/- per team
-No. of members per team: 2
+## Registration Fee
+Rs. 249/- per team
 
 ## Duration 
 2 days
 4 rounds
 
 ## Rules 
-
-**TypoThrill Coding Challenge: Rules & Information**
 
 1. **Event Duration:** TypoThrill is a two-day coding challenge open to participants of all skill levels.
 
