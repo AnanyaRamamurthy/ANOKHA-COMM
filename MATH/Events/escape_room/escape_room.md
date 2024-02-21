@@ -13,6 +13,7 @@ Rs. 280/-
 ## Rules
 - Participants will tackle puzzles within a themed room.
 - There is a 15-minute countdown for solving the puzzles.
+- Four in a team.
 
 ## Prize
 It will be revealed on the last day of the event.
