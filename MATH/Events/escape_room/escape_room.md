@@ -15,5 +15,5 @@ Rs. 280/-
 - There is a 15-minute countdown for solving the puzzles.
 
 ## Prize
-A surprise gift
+It will be revealed on the last day of the event.
 
