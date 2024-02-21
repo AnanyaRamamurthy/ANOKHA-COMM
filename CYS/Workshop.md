@@ -1,13 +1,13 @@
-# HARDWARE SECURITY
+## HARDWARE SECURITY
 
-Embark on a riveting exploration at the TIFAC-CORE in Cyber Security's
+Embark on a riveting exploration at the TIFAC-CORE in Cyber Security
 "Navigating Hardware Security." Join us for an immersive workshop that delves into the intricate 
 realm where traditional hardware meets cutting-edge security technology. Equip yourself with 
 knowledge as we unravel the complexities of safeguarding digital systems against potential threats. 
 Through hands-on activities, real-world simulations, and expert insights, participants will decipher 
 the nuances of hardware security. Grab your curiosity and delve into a journey where the 
 foundations of technology converge with the imperative need for cyber resilience. This is your 
-gateway to understanding and mastering the dynamic landscape of hardware security in the everevolving cyber domai
+gateway to understanding and mastering the dynamic landscape of hardware security in the ever-evolving cyber domain.
   
 ##  Speaker
 
