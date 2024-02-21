@@ -11,7 +11,7 @@ gateway to understanding and mastering the dynamic landscape of hardware securit
   
 ##  Speaker
 
- Ms. Varshini has work experience of 4+ years in different cyber security 
+ * Ms. Varshini * has work experience of 4+ years in different cyber security 
 domains including implementation and standardization of existing processes, vulnerability 
 assessment of web applications, API, mobile applications, network infrastructure, AI/ML 
 algorithms, hardware, firmware, BLE, and Wi-Fi communication. She has vast experience in the security 
@@ -42,5 +42,7 @@ Department of Cyber Security
 For any queries, Contact:
 
 Suganth Sarvesh S 
+
 Workshop Lead, Cyber Security Department 
+
 Contact: 6385389461 
