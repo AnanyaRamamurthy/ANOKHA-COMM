@@ -28,6 +28,6 @@ Test your ingenuity and inventiveness! Construct the sturdiest structures using 
 - Second prize: Rs. 1100/-
 
 ## Organised by
-The department of Civil Engineering
+The Department of Civil Engineering
 
 
