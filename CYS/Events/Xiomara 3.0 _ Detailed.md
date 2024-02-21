@@ -46,4 +46,7 @@ Embark on a thrilling cyber odyssey at our exclusive Jeopardy-style Capture The 
  - 1st Place: ₹ 2500 
  - 2nd Place: ₹ 1000 
 
+## Organized By
+Department: TIFAC-CORE in Cyber Security
 
+Event Coordinator: Lakshmi Narayan P, 9840650312
