@@ -1,4 +1,4 @@
-## HARDWARE SECURITY
+## IoTSHIELD
 
 Embark on a riveting exploration at the TIFAC-CORE in Cyber Security
 **"Navigating Hardware Security."** Join us for an immersive workshop that delves into the intricate 
