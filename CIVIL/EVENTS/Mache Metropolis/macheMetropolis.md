@@ -1,13 +1,10 @@
 # Mache Metropolis  
 
-## Description:
-Test your ingenuity and inventiveness! Use paper mache to create the sturdiest and structures and find how far yours can stand against 
+Test your ingenuity and inventiveness! Construct the sturdiest structures using paper mache and put them to the test against our rigorous challenges. Let your creativity run free as you craft a mache masterpiece that not only stands tall but triumphs against all odds.
 
-Let your creativity run free and build your mache masterpiece that'll bare it all and survive! 
+## Registration Fee:
+- Rs. 600/-
 
-## Registration:
-- Registration Fee: Rs. 600/-
-- Participant Count: Team with 5 members
 
 ## Event Schedule   
 | Date    | Time | Content               |
@@ -18,9 +15,19 @@ Let your creativity run free and build your mache masterpiece that'll bare it al
 
 ## Rules  
   
-The participants will be given the required materials for the game on the 4th of April and will be given time to construct their paper house for 3 days. On the last day i.e. on the 6th of April the house will be tested and the winners will be announced on the same day. 
+- Recycle used paper, combine it with water and fevicol, and mold it into slabs to create your innovative paper mache.
+- A team must consist of 5 members.
+- Participants will receive the required materials on April 4th.
+- A 3-day construction period from April 4th to April 6th is allocated.
+- On April 6th, the constructed paper mache will undergo testing.
+- Winners will be announced on the same day, April 6th.
   
 
 ## Prize Money  
 - First prize: Rs. 1400/-
-- Second prize: Rs. 1100/
+- Second prize: Rs. 1100/-
+
+## Organised by
+The department of Civil Engineering
+
+
