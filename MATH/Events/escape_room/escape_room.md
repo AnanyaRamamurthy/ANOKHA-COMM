@@ -17,3 +17,5 @@ Rs. 280/-
 ## Prize
 It will be revealed on the last day of the event.
 
+Contact Balaaparjitha: 7418044592
+
