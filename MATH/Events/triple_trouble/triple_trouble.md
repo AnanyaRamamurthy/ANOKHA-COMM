@@ -7,7 +7,8 @@ Rs. 150/- per team
 ## Event Schedule 
 | Date | Time | 
 | --- | ---| 
-| TBA| TBA |
+| 04 and 05 April| 9-11am, 2-4pm |
+| 06 April| 9-11am |
 
 ## Rules
 -  Each team contains 3 members.
@@ -24,4 +25,4 @@ Rs. 150/- per team
 - In Round 5, "ENDGAME", each team nominates a seeker who navigates a 6x6 board blindfolded, while two other team members outside the board solve mazes and direct the seeker to a specific tile; movement on the board is determined by the order in which teams solve the mazes, with the first team to reach their designated tile declared the winner, followed by the runners-up.
 
 ## Prize Money
-A pool of Rs. 4000/- 
+Rs. 4000/- 
