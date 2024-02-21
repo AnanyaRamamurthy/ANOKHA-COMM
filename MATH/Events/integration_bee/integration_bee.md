@@ -6,7 +6,7 @@ Rs. 100/- per person
 ## Event Schedule 
 | Date | Time | 
 | --- | ---| 
-| TBA| TBA |
+| 04,05 march| TBA |
 
 ## Rules
 **Prelims: DAY-1** 
