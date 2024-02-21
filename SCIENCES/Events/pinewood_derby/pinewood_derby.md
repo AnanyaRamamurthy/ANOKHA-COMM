@@ -1,7 +1,7 @@
 # Pinewood Derby
  It's the ultimate racing extravaganza where creativity meets speed on our gravity-assisted racetrack. Design and race your very own mini pinewood cars, then watch in awe as they zoom down the track, showcasing their aerodynamic prowess. With thrilling battles for the winning title and exciting cash prizes on the line, this is an event you won't want to miss. So, rev up your engines and join us for a day packed with high-octane excitement and competitive fun!
 ## Registration Fee
-Rs. 375/- per team
+Rs. 550/- per team
 
 ## Event Schedule 
 | Date | Time | 
@@ -18,6 +18,6 @@ Rs. 375/- per team
 -  **Judging:** Competition judging will occur at the end of the event and will consider factors such as race performance, creativity of the teams, and other design aspects.
 
 ## Prize
-- 1st prize – Rs. 600/-
-- 2nd prize – Rs. 500/-
-- 3rd prize – Rs. 400/-
+- 1st prize – Rs. 1700/-
+- 2nd prize – Rs. 1400/-
+- 3rd prize – Rs. 1100/-
