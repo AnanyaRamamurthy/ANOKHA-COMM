@@ -8,7 +8,7 @@ Imagine a world where any complex problem could be solved through technology. Qu
   
 ##  Speaker
 ### Dr Ashok Kumar
-* Assistant Professor at the Indian Institute of Space Science and Technology, Thiruvananthapuram.
+* Associate Professor at the Indian Institute of Space Science and Technology, Thiruvananthapuram.
 * Research Work/Area: Quantum optics and Quantum technologies, Quantum Sensing, Quantum-Enhanced Imaging, Quantum Communication.
 * In 2023, Dr. Ashok and his fellow researchers led a study that demonstrated a method to encode information by manipulating the distribution of spatial correlations in entangled twin beams of light. Entangled beams have been extensively studied and utilized for various applications in quantum information processing and communication due to their unique characteristics. They can enable secure communication protocols (quantum cryptography), enhance measurement precision (quantum metrology), and serve as resources for performing computational tasks with exponentially high speeds (quantum computing).
 
@@ -25,7 +25,14 @@ Rs. 200/-
 | Date | Time | Duration
 | --- | ---| --- |
 | TBD| TBD | 3 hours |
- 
-## Organized By
-Department of Physical Sciences(Physics)
+
+## Organised by
+
+  Department of Physical Sciences
+  
+  For any Queries: Contact:
+  
+  K Sasidhar : 9515441927
+
+  Thanuj Venugopal : 8714491087
 
