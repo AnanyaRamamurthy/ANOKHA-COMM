@@ -7,10 +7,10 @@ Test your ingenuity and inventiveness! Construct the sturdiest structures using 
 
 
 ## Event Schedule   
-| Date    | Time | Content               |
-| ------- | ---- | --------------------- |
-| 04-04-24 | TBD  | Material Distribution |
-| 06-04-24 | TBD  | Submission Day        |
+| Date    | Time | Content               | Venue |
+| ------- | ---- | --------------------- | --------------- |
+| 04-04-24 | 11AM to 12AM  | Material Distribution | Construction materials laboratory |
+| 06-04-24 | 2PM to 3PM  | Submission Day        | Strength of materials Laboratory |
   
 
 ## Rules  
