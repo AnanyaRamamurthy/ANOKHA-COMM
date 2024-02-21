@@ -21,3 +21,13 @@ Rs. 550/- per team
 - 1st prize – Rs. 1700/-
 - 2nd prize – Rs. 1400/-
 - 3rd prize – Rs. 1100/-
+
+## Organised by
+
+  Department of Physical Sciences
+  
+  For any Queries: Contact:
+  
+  K Sasidhar : 9515441927
+
+  Thanuj Venugopal : 8714491087
