@@ -16,3 +16,13 @@ Rs. 50/- per person
 
 The best three participants aggregated from all the rounds conducted will be 
 winning a special painting created using Foucault’s pendulum from the *Science Fair* event. 
+
+## Organised by
+
+  Department of Physical Sciences
+  
+  For any Queries: Contact:
+  
+  K Sasidhar : 9515441927
+
+  Thanuj Venugopal : 8714491087
