@@ -1,1 +1,1 @@
-Craft with paper mache to build innovative structures & compete for victory!
+Paper mache challenge: Craft, build, and compete for victory!
