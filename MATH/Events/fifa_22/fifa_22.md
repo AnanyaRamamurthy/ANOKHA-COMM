@@ -7,7 +7,7 @@ Rs. 150/- per person
 ## Event Schedule 
 | Date | Time | 
 | --- | ---| 
-| 04, 05 April 2024| 9 AM - 4 PM |
+| 04, 05, 06 April 2024| 9 AM - 4 PM |
 
 ## Rules
 - The tournament will follow a Knock-Out format, featuring Semi-Finals played over two legs, except for the tournament finals, which will be a one-off match.
