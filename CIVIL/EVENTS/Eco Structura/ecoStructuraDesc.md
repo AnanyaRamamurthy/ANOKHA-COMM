@@ -1,1 +1,1 @@
-Build with bamboo skewers! Where aesthetics meets architecture!
+Build with bamboo skewers! An event where aesthetics meets architecture!
