@@ -6,10 +6,10 @@ Join us for an exciting event where creativity meets engineering! Dive into the 
 - Rs. 1200/-
 
 ## Event Schedule:
-| Date    | Time | Content               |
-| ------- | ---- | --------------------- |
-| 04-04-24 | TBD  | Material Distribution |
-| 06-04-24 | TBD  | Submission Day        |
+| Date    | Time | Content               | Venue | 
+| ------- | ---- | --------------------- | --------- |
+| 04-04-24 | 11AM - 12PM  | Material Distribution | W-309 (AB1) |
+| 06-04-24 | 11AM - 12PM  | Submission Day        | W-309 (AB1) |
 
 ## Rules:
 - Each team must consist of 5 members.
@@ -24,3 +24,9 @@ Join us for an exciting event where creativity meets engineering! Dive into the 
 
 ## Organised by
 The Department of Civil Engineering
+
+For any queries:
+
+Contact
+
+Shaktheeswaran : 8248646351
