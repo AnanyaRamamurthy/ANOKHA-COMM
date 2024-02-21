@@ -19,7 +19,7 @@ and their applications in quantum technologies.
 * It will also shed light on the myriad of opportunities and latest breakthroughs of quantum technology.
 
 ## Registration Fee
-Rs.200/-
+Rs. 200/-
 
 ## Event Schedule
 | Date | Time | Duration
