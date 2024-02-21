@@ -38,7 +38,7 @@ The three-day NanoSat Design Workshop is a hands-on event designed to provide pa
 | 06-04-24 | TBD  | TBD     |
 
 ## Registration
-Registration Fee: Rs 1870 /-
+Rs 1870 /-
 
 ## Resource person
 Name: Ms. Krithiga RS
