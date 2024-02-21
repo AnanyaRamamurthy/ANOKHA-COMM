@@ -5,43 +5,32 @@ Dive into the world of coding with TypoThrill! Join this two-day challenge organ
 ## Registration Fee
 Rs. 249/- per team
 
-## Duration 
-2 days
-4 rounds
-
-## Rules 
-
-1. **Event Duration:** TypoThrill is a two-day coding challenge open to participants of all skill levels.
-
-2. **Activities:**
-   - Blind Type Dash: Typing contest blindfolded.
-   - Bug Hunt Frenzy: Fix bugs in code snippets.
-   - HTML Explorer Expedition: Navigate HTML pages to a destination.
-   - Code Relay Rumble: Collaborative coding relay race.
-
-3. Teams of up to three participants are allowed.
-
-4. Participants must adhere to fair play and sportsmanship.
-
-5. Plagiarism or unauthorized resource use is strictly prohibited.
-
-6. Teams must bring their own coding devices with a stable internet connection.
-
-7.  Judges' decisions are final in case of disputes.
-
-8.  Each activity is scored based on predefined criteria; cumulative scores determine the overall winner.
-
-9.  Advance registration is required, with event details provided upon successful registration.
-
-10.  TypoThrill promises a thrilling coding experience suitable for beginners and pros alike.
-
 ## Event Schedule   
 | Date     | Time | Content |
 | -------- | ---- | ------- |
 | xx-04-24 | TBD  | TBD     |
 | xx-04-24 | TBD  | TBD     |
 
+## Rules 
+- TypoThrill is a two-day coding challenge open to participants of all skill levels.
+- Each team must consist of 2 members.
+- The rounds are as follows:
+   - Blind Type Dash: Typing contest. 
+   - Bug Hunt Frenzy: Fix bugs in code snippets.
+   - HTML Explorer Expedition: Navigate through HTML pages to reach a destination.
+   - Code Relay Rumble: Collaborative coding relay race.
+- Participants must adhere to fair play and sportsmanship.
+- Plagiarism or unauthorized resource use is strictly prohibited.
+- Teams must bring their own coding devices with a stable internet connection.
+- Judges' decisions are final in case of disputes.
+- Each activity is scored based on a predefined criteria; cumulative scores determine the overall winner.
+- Registration to participate in the event must be done in advance.
+- TypoThrill promises a thrilling coding experience suitable for beginners and pros alike.
+
 ## Prize money
 - First prize: Rs. 5000/-
 - Second prize: Rs. 3000/-
 - Third prize: Rs. 1000/-
+
+## Organised by
+The Department of Computer Science and Engineering
