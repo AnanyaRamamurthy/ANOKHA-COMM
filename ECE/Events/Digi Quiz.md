@@ -1,0 +1,22 @@
+﻿# Digi Quiz
+
+**Get ready for a day of digital adventure with Digi Quiz!** Engage in a **knowledge showdown** across **two rounds** filled with mind-bending questions from the world of digital electronics. Clear the first online round and brace yourself for the **lightning-fast finale**. Join us to decode the mysteries of circuits together!
+
+## Registration fee
+Registration fee of **Rs. 150** per team
+
+## Event Schedule   
+| Date     | Time | Content |
+| -------- | ---- | ------- |
+| 0x-04-24 | TBD  | TBD     |
+
+## Rules
+- Round 1 will be in online mode. Only the teams clearing it will be eligible for the next 
+round.
+- Round 2 will be in offline mode which will be a fun interactive quiz session. 
+- Participants are not allowed to use any materials and are expected to play by fair means.
+- Engaging in any unfair conduct will lead to immediate disqualification.
+
+## Prizes
+1<sup>st </sup> Prize - Rs. 2500
+2<sup>nd </sup> Prize - Rs.  1500
