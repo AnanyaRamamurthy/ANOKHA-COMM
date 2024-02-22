@@ -1,2 +1,1 @@
-# Bowling Competition - Event
-Get ready to roll and aim for the wickets.With each throw, participants will aim to knock down the wickets strategically placed on the bowling lanes, adding an extra layer of challenge and excitement to the classic game of bowling.
+"Get ready to bowl your way to victory! Join our wicket-busting competition and aim for a perfect strike!"
