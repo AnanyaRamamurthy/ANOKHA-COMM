@@ -1,17 +1,23 @@
-# Bowling Competition - Event
-For the cricket lovers, Social Work department of Amrita Vishwa Vidyapeetham is bringing the bowling competition. All you need is to hit the wicket. Participants will take turns bowling down the alley, aiming to knock over a set of wickets positioned at the end of the lane. Just like in cricket, accuracy and technique are key as you aim to hit the stumps and score points for each successful wicket.
+# Bowling Competition 
+Calling all cricket lovers! Join us for the ultimate bowling competition brought to you by the Social Work department of Amrita Vishwa Vidyapeetham.  Take turns bowling down the alley, aiming to topple the set of wickets. Hone your technique, score big points, and showcase your bowling prowess. Step up to the crease and join the action!
+
+
 ## Registration Fee
-Rs.40
+Rs.40/-
 
 ## Event Schedule 
-TBA
+
+| Date | Time | Venue |
+|--|--|--|
+| TBA | TBA |TBA |
  
 ## Rules
-The first round consists of three attempts to hit the wicket. 
-Participants who successfully completed three attempts will be qualified to second round. 
-The participants should hit the wicket in all four attempts. 
-The winner will be decided in the third round consists of five attempts. 
-Number of participants:-  20 
+- The first round consists of three attempts to hit the wicket.
+- Participants who successfully completed three attempts will be qualified to second round.
+- The participants should hit the wicket in all four attempts.
+- The winner will be decided in the third round consisting of five attempts. 
+
 ## Prize Money
-winners will be awarded with Rs. 500
+
+ Rs. 500/-
 
