@@ -6,9 +6,7 @@ DataVerse Workshop, organized by the Department of Mathematics, aims to provide 
 
 ## Speaker
 
--   **Name:** Navaneeth Malingan
--   **Company:** Founder and AI lead at Nunnari labs|Head-AI Coimbatore & TFUGCbe
--   **Contact number:** 9047578585
+-   Navaneeth Malingan, a multi-faceted tech guru, blends expertise in Machine Learning, Computer Vision, IoT, and software development. He thrives on crafting end-to-end solutions, nurturing innovation, and empowering students through technology. Currently, he juggles roles as Head of Innovations at KG Educational Institutions, Director/CTO of Antpod (precision agriculture solutions), and Founder of Nunnari Labs (IT solutions & education). He actively leads the Coimbatore AI Community and TensorFlow User Group.
 
 
 ## Outcomes
@@ -33,3 +31,7 @@ Rs. 100 /- per head
 ## Organized By
 
 Department of Mathematics 
+
+Student Coordinator: 
+
+Kiruba M E : 9698216886
