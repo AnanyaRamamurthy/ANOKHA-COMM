@@ -5,7 +5,7 @@ Calling all artists and creatives! Get ready to unleash your imagination and sho
 Rs.50
 
 ## Event Schedule 
-TBA
+
  
 ## Rules
 The poster should be made in A4 sheets. 
@@ -14,5 +14,5 @@ The participants will be given a time of 60 minutes to complete the poster.
 
 Number of participants:-  20 
 ## Prize Money
-winners will be awarded with Rs. 500
+Rs. 500/-
 
