@@ -1,3 +1,6 @@
+## Path Tracking
+Embark on an intellectual journey with the Maze Solver Workshop, where participants delve into maze-solving algorithms, enhancing problem-solving and programming skills in software or robotics. Fostering teamwork and creativity, the workshop provides practical insights for real-world applications. Participants gain a deep understanding of maze-solving algorithms, refined problem-solving skills, and optional hands-on robotics experience, with outcomes extending to improved teamwork and heightened creativity. Active participation through hands-on exercises and interactive sessions enhances programming skills and software proficiency. Join us for an enriching learning journey that shapes adept problem solvers and innovative thinkers.
+
 ## Speaker
 Dr. Amudhan, A.N. is an Assistant Professor at Amrita Vishwa Vidyapeetham, Coimbatore, specializing in Deep Learning, 
 Mobile Manipulators, Robot Vision, and Robotics. Holding a BE in Mechatronics Engineering and an ME in Engineering Design, 
