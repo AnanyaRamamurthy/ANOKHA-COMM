@@ -1,5 +1,5 @@
 ## Path Tracking
-Embark on an intellectual journey with the Maze Solver Workshop, where participants delve into maze-solving algorithms, enhancing problem-solving and programming skills in software or robotics. Fostering teamwork and creativity, the workshop provides practical insights for real-world applications. Participants gain a deep understanding of maze-solving algorithms, refined problem-solving skills, and optional hands-on robotics experience, with outcomes extending to improved teamwork and heightened creativity. Active participation through hands-on exercises and interactive sessions enhances programming skills and software proficiency. Join us for an enriching learning journey that shapes adept problem solvers and innovative thinkers.
+Embark on an intellectual journey with the Path Tracking Workshop, designed to introduce participants to maze-solving algorithms. This hands-on experience enhances problem-solving and programming skills, whether applied in software or robotics. The workshop fosters teamwork and creativity, equipping participants with practical insights for real-world applications.
 
 ## Speaker
 Dr. Amudhan, A.N. is an Assistant Professor at Amrita Vishwa Vidyapeetham, Coimbatore, specializing in Deep Learning, 
@@ -8,3 +8,21 @@ he is currently pursuing his Ph.D. in Mechanical Engineering. His research, high
 Computing and the Journal of Real-Time Image Processing, focuses on developing lightweight and efficient object detection 
 techniques for small-sized objects.With a diverse portfolio including conference papers on topics like trajectory tracking 
 and controller design for robots, Dr Amudhan is the ideal individual to discuss the intricacies of this workshop.
+
+## Outcomes
+Participants emerge with a deep understanding of maze-solving algorithms, refined problem-solving and programming skills, and optional hands-on robotics experience. The outcomes extend to improved teamwork, heightened creativity, and valuable insights into the practical applications of maze-solving techniques.
+
+## Participant Engagement
+Active participation is at the core of the Maze Solver Workshop. Through hands-on exercises and interactive sessions, participants enhance their programming skills and proficiency in utilizing software. This immersive experience bridges theory and practice, preparing participants to confidently navigate technology challenges. 
+
+## Registration Fee
+Rs. 400/-
+
+## Event Schedule
+| Date | Time | 
+| --- | ---| 
+| 04, 05, 06 April 2024| 9 AM to 3 PM | 
+
+## Organized By
+Department of Mechanical Engineering
+For any queries, Contact:
