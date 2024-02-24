@@ -13,7 +13,7 @@ Rs.40/-
  
 ## Rules
 - The first round consists of three attempts to hit the wicket.
-- Participants who successfully completed three attempts will be qualified to second round.
+- Participants who successfully completed three attempts will be qualified to the second round.
 - The participants should hit the wicket in all four attempts.
 - The winner will be decided in the third round consisting of five attempts. 
 
