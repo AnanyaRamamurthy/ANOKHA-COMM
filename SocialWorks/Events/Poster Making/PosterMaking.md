@@ -1,18 +1,20 @@
 # Poster Making - Event
-Calling all artists and creatives! Get ready to unleash your imagination and showcase your talent at our exciting "Creative Canvas: Poster Making Extravaganza" event. With a twist unlike any other, participants will be given the theme right on the venue, sparking instant creativity and innovation.
+Express, Inspire, Create: Join the Poster Making Challenge at Anokha 2024, presented by the Social Work Department of Amrita Vishwa Vidyapeetham. With a theme provided at the venue, participants will have the opportunity to showcase their artistic talents on canvas. Embrace the challenge and let your creativity shine, as we celebrate the power of visual storytelling. Get ready to unleash your inner artist and create a masterpiece that will captivate and inspire. 
 
 ## Registration Fee
-Rs.50
+Rs.50/-
 
 ## Event Schedule 
 
- 
-## Rules
-The poster should be made in A4 sheets. 
-The participants should carry all the required materials for the competition. 
-The participants will be given a time of 60 minutes to complete the poster.
+| Date | Time | Venue |
+|--|--|--|
+| TBA | TBA |TBA |
 
-Number of participants:-  20 
+## Rules
+- The poster should be made in A4 sheets.
+- The participants should carry all the required materials for the competition.
+- The participants will be given a time of 60 minutes to complete the poster.
+
 ## Prize Money
 Rs. 500/-
 
