@@ -25,4 +25,5 @@ Rs. 400/-
 
 ## Organized By
 Department of Mechanical Engineering
+
 For any queries, Contact:
