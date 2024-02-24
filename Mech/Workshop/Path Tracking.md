@@ -13,7 +13,7 @@ and controller design for robots, Dr Amudhan is the ideal individual to discuss 
 Participants emerge with a deep understanding of maze-solving algorithms, refined problem-solving and programming skills, and optional hands-on robotics experience. The outcomes extend to improved teamwork, heightened creativity, and valuable insights into the practical applications of maze-solving techniques.
 
 ## Participant Engagement
-Active participation is at the core of the Maze Solver Workshop. Through hands-on exercises and interactive sessions, participants enhance their programming skills and proficiency in utilizing software. This immersive experience bridges theory and practice, preparing participants to confidently navigate technology challenges. 
+Active participation is at the core of the Path Tracking Workshop. Through hands-on exercises and interactive sessions, participants enhance their programming skills and proficiency in utilizing software. This immersive experience bridges theory and practice, preparing participants to confidently navigate technology challenges. 
 
 ## Registration Fee
 Rs. 400/-
