@@ -1,2 +1,1 @@
-# 3s Football - Event
-Life is simple… eat, sleep, play football!Get ready for an adrenaline-fueled showdown in our 3S Football Tournament! This fast-paced event combines speed, skill, and spirit as teams battle it out on the field in a thrilling display of soccer prowess
+"3s Football: Where every goal is a triumph and every match a test of resilience!"
