@@ -8,6 +8,7 @@ Welcome to this workshop on smart language models like ChatGPT! Participants wil
 
 ## Speaker
 Name: Bharathi Ganesh
+
 Company: RGB.AI
 
 ## Outcomes 
