@@ -1,2 +1,0 @@
-# Reel Making - Event
-To explore the creative side of our students, Social Work department of Amrita Vishwa Vidyapeetham brings you the "The Reel Making Competition".This competition invites individuals from all walks of life to showcase their talent and ingenuity in the realm of visual storytelling.oin us in celebrating the art of reel-making and the power of storytelling to connect, inspire, and move us. Let your creativity soar, and together, let's craft moments that last a lifetime.
