@@ -5,6 +5,7 @@ This workshop provides a comprehensive introduction to Kubernetes, covering its 
 
 ## Speaker
 Name: Not yet confirmed
+
 Company: Not yet confirmed `
 
 ## Objectives
