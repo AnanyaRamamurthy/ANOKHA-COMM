@@ -34,7 +34,7 @@ The ALGO-ML challenge awaits your genius!
 
 | Date | Time | Venue |
 |--|--|--|
-| TBD | TBD  | TBD|
+| 4th April | TBD  | TBD|
   
 
 ## Rules
