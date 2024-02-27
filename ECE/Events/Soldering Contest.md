@@ -4,7 +4,7 @@ Unleash your soldering skills as you embark on a thrilling journey to craft
 flawless electrical connections. Participants, armed with soldering irons, will race against the clock to solder a given circuit onto the board. Judges will scrutinize each work, assessing the craftsmanship based on neatness, precision, speed, and overall excellence. 
 
 ## Registration fee
-Registration fee of **Rs. 1100** per team
+Registration fee of **Rs. 100** per individual
 
 ## Rules
 - It's an individual participation challenge.
@@ -22,4 +22,5 @@ attempt the challenge.
 
 ## Prizes
 1<sup>st </sup> Prize - Rs. 2000
+
 2<sup>nd </sup> Prize - Rs.  1000
