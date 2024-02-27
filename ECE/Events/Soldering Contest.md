@@ -6,6 +6,11 @@ flawless electrical connections. Participants, armed with soldering irons, will 
 ## Registration fee
 Registration fee of **Rs. 100** per individual
 
+## Event Schedule   
+| Date     | Time | Venue |
+| -------- | ---- | ------- |
+| 06-04-24 | 09:00AM - 11:30AM | ECE Lab   |
+
 ## Rules
 - It's an individual participation challenge.
 - The event is open to all.
