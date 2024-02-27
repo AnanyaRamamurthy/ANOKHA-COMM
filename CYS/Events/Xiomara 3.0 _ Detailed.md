@@ -15,7 +15,7 @@ Embark on a thrilling cyber odyssey at our exclusive Jeopardy-style Capture The 
 ## Event Schedule
 | Date | Time | 
 | --- | ---| 
-| TBA| 6 PM - 6 AM |
+| 4th April, 2024| 6 PM - 6 AM |
 
 ## Rules and Regulations
 - The contest will be a 12-hour online contest designed in the Jeopardy style.
