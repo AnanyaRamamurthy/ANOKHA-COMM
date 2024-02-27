@@ -9,9 +9,9 @@ Registration fee of **Rs. 500** per team.
 Team can have a maximum of **5** members.
 
 ## Event Schedule   
-| Date     | Time | Content |
+| Date     | Time | Venue |
 | -------- | ---- | ------- |
-| 0x-04-24 | TBD  | TBD     |
+| 04-04-24 | 01:00pm - 03:30pm  | AB-2   |
 
 ## Rules & Guidelines
 - The Micromouse must be controlled autonomously with no human aid. A MicroMouse shall 
@@ -47,5 +47,7 @@ conclusive.
 
 ## Prizes
 1<sup>st </sup> Prize - Rs. 3000
+
 2<sup>nd </sup> Prize - Rs.  1500
+
 **Participation certificates for all those who dare to touch the Maze**
