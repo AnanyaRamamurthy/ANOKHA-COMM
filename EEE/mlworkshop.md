@@ -44,3 +44,7 @@ Organisation: Senior Application Engineer at MathWorks.
 ## Organised by
 
 Department of Electronics and Electrical Engineering
+
+## Contact Information
+- Kavin Chandhrru 9514399111
+- Kowsik S 9843682217
