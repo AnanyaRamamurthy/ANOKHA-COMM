@@ -6,7 +6,7 @@ Before the race begins, each micro mouse undergoes meticulous checks to ensure c
 
 ## Registration fee
 Registration fee of **Rs. 500** per team.
-Team can have a maximum of **5** members.
+
 
 ## Event Schedule   
 | Date     | Time | Venue |
@@ -14,6 +14,7 @@ Team can have a maximum of **5** members.
 | 04-04-24 | 01:00pm - 03:30pm  | AB-2   |
 
 ## Rules & Guidelines
+- Team can have a maximum of **5** members.
 - The Micromouse must be controlled autonomously with no human aid. A MicroMouse shall 
 not use an energy source employing a combustion process.
 - A MicroMouse shall not leave any part of its body behind while navigating the maze.
