@@ -26,5 +26,8 @@ Rs. 150/- per team
 
 ## Prize Money
 Rs. 4000/- 
+first place: 2000
+second place: 1500
+third place : 500
 
 vishnu : 8220152817
