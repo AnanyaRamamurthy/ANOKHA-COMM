@@ -7,7 +7,8 @@ Immerse yourself in the elegance of Codebot2.0, where teams of three refine Larg
 ## Event Schedule 
 | Date | Time | Venue |
 |--|--|--|
-| TBD | TBD | TBD |
+| 5th April| TBD | TBD |
+| 6th April|
 
 ## Rules
 1)Participants must be in teams of 3.
