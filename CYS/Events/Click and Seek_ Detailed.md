@@ -16,7 +16,7 @@ Do you want to embark on a thrilling adventure that blends tradition with the cu
 ## Event Schedule
 | Date | Time | 
 | --- | ---| 
-| TBA| 11 AM - 2 PM |
+| 5th April, 2024| 11 AM - 2 PM |
 
 ## Rules and Regulations
 
