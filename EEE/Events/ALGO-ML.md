@@ -63,5 +63,10 @@ The ALGO-ML challenge awaits your genius!
 
 Department of Electrical and Electronics Engineering
 
+## Contact Information
+- Nikhil 9095550737
+- Hemasri 9597681226
+
+
 
 ----------
