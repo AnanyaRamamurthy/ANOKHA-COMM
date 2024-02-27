@@ -10,7 +10,7 @@ Embark on a thrilling cyber odyssey at our exclusive Jeopardy-style Capture The 
 
 ## Registration Fee
 
- - ₹ 200/-
+ - ₹ 300/-
   
 ## Event Schedule
 | Date | Time | 
@@ -43,8 +43,8 @@ Embark on a thrilling cyber odyssey at our exclusive Jeopardy-style Capture The 
 -   Posting queries in IRC, channels, or public forums will not be addressed.
 
 ## Prize Money
- - 1st Place: ₹ 2500 
- - 2nd Place: ₹ 1000 
+ - 1st Place: ₹ 3000
+ - 2nd Place: ₹ 1500 
 
 ## Organized By
 Department: TIFAC-CORE in Cyber Security
