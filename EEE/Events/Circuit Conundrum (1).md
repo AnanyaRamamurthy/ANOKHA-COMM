@@ -57,3 +57,8 @@ Attention engineering masterminds and circuit sorcerers! Are you ready to conjur
 
 Department of Electrical and Electronics Engineering
 
+## Contact Information
+- Nikhil 9095550737
+- Hemasri 9597681226
+
+
