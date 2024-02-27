@@ -8,7 +8,7 @@ Registration fee of **Rs. 150** per team
 ## Event Schedule   
 | Date     | Time | Content |
 | -------- | ---- | ------- |
-| 0x-04-24 | TBD  | TBD     |
+| 05-04-24 |  9:00AM - 11:30AM | VLSI PG Lab(Round 1), D301(Round 2) |
 
 ## Rules
 - Round 1 will be in online mode. Only the teams clearing it will be eligible for the next 
@@ -19,4 +19,5 @@ round.
 
 ## Prizes
 1<sup>st </sup> Prize - Rs. 2500
+
 2<sup>nd </sup> Prize - Rs.  1500
