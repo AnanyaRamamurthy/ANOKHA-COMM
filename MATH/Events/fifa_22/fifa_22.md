@@ -22,6 +22,8 @@ Rs. 150/- per person
 
 ## Prize
 Rs. 3000/-
+first - 2000
+second - 1000
 
 organizer 
 contact vishnu:8220152817
