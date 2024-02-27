@@ -4,14 +4,15 @@ Step into the world of electronic brilliance with the BJT Challenge – where th
 
 ## Registration fee
 Registration fee of **Rs. 150** per team
-Maximum team size of **3**
+
 
 ## Event Schedule   
-| Date     | Time | Content |
+| Date     | Time | Venue |
 | -------- | ---- | ------- |
-| 0x-04-24 | TBD  | TBD     |
+| 04-04-24 | 9:30AM - 12:00PM  | AB2 (A101, A103) |
 
 ## Rules and Guidelines
+- Maximum team size of **3**.
 - Participants have to carry their own laptops with spice softwares for simulation of circuit in 
 round 2
 - For boys, the shirts should be neatly tucked in, and for girls hair should be neatly tied up. 
@@ -27,4 +28,5 @@ conclusive.
 
 ## Prizes
 1<sup>st </sup> Prize - Rs. 2500
+
 2<sup>nd </sup> Prize - Rs.  1000
