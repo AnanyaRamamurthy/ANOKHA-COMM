@@ -33,6 +33,10 @@ Rs.250/- per person
 
 ## Organized By
 Department of Civil Engineering 
+Student Coordinator: 
+- Ilavenil : 9751073123
+-  Lekha Harshni : 9345226033
+
 
 
 
