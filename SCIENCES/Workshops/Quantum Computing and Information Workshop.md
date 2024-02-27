@@ -24,7 +24,7 @@ Rs. 200/-
 ## Event Schedule
 | Date | Time | Duration
 | --- | ---| --- |
-| TBD| TBD | 3 hours |
+| 5th April| TBD | 3 hours |
 
 ## Organised by
 
