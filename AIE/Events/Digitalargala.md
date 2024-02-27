@@ -31,3 +31,10 @@ Join the Design Artistry Challenge where the panel assigns a theme to participan
 
 3<sup>rd </sup> Prize - Rs. 500
 
+## Organised by 
+- School of Artificial Intelligence
+
+## Contact Information
+- Pranish 9398345873
+- Likhitha 6300031116
+
