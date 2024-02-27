@@ -20,7 +20,7 @@ Rs.150/- per person
 
 | Date | Time | Duration |
 | --- | ---| ---|
-|TBD|TBD|TBD |
+|06th April| 9:30 AM to 4:30 PM |5-6 hours |
 
 
 ## Organized By
