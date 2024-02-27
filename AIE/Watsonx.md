@@ -20,9 +20,9 @@ Rs.150/- per person
 
 | Date | Time | Duration |
 | --- | ---| ---|
-|06th April| 9:30 AM to 4:30 PM |5-6 hours |
-
+|05th April|  |5-6 hours |
+|06th April |
 
 ## Organized By
-School of Artificial Intelligence & Center for Excellence in Computer Engineering and Networking (CEN)
+School of Artificial Intelligence 
 
