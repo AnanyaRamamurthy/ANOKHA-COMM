@@ -49,4 +49,7 @@ Embark on a thrilling cyber odyssey at our exclusive Jeopardy-style Capture The 
 ## Organized By
 Department: TIFAC-CORE in Cyber Security
 
-Event Coordinator: Lakshmi Narayan P, 9840650312
+Event Coordinators:
+- Lakshmi Narayan P, 9840650312
+- Sree Sharvesh S S, 6374204647
+
