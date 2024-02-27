@@ -41,3 +41,7 @@ Registration Fee: Rs. 800/-
 ## Resource person
 Mr Karthikeyan Palanisamy
 Managing Directoe - Zion Charging
+
+## Contact Information
+- Kavin Chandhrru 9514399111
+- Sheetal Anand   8778742752
