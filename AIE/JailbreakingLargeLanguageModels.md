@@ -24,7 +24,7 @@ Rs.300/- per team
 
 | Date | Time | Duration |
 | --- | ---| ---|
-|TBD|TBD|TBD |
+|4th April,2024|TBD|TBD |
 
 
 ## Organized By
