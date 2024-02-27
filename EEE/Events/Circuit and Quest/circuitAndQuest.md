@@ -20,8 +20,8 @@ With 2 electrifying rounds, Circuit and Quest is sure to tickle your inner circu
 | Date | Time | Venue |
 |--|--|--|
 | TBD | TBD  | TBD|
-  
 
+  
 ## Rules
 
   
@@ -43,5 +43,8 @@ With 2 electrifying rounds, Circuit and Quest is sure to tickle your inner circu
 
 Department of Electrical and Electronics Engineering
 
+## Contact Information
+- Nikhil 9095550737
+- Hemasri 9597681226
 
 ---
