@@ -35,3 +35,7 @@ Registration Fee: Rs. 800/-
 ## Resource person
 Dr. Ananth Bharadwaj
 Faculty EEE
+
+## Contact Information
+- Kavin Chandhrru 9514399111
+- Kowsik S 9843682217
