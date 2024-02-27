@@ -50,3 +50,7 @@ Organisation: Reliamotive Labs, Banglore
 
 The department of Electrical and Electronics Engineering
 
+## Contact Information
+- Kavin Chandhrru 9514399111
+- Kowsik S 9843682217
+
