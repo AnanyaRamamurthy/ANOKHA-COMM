@@ -1,19 +1,19 @@
 # CIRCUIT CONUNDRUM	
 Be prepared to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying challenge that will push your logic to the limit! This event is the perfect opportunity for you to put your knowledge about circuits and logic gates to test. Step up to the opportunity and try to navigate your way out of this conundrum.
 
-**Unleash your teamwork in Round 1:**
+**Round 1:**
 
 -   **Decode cryptic clues:** Work together to identify the target circuit based on mysterious hints.
 -   **Build the puzzle:** Collaboratively gather components with each hint, passing the baton to your teammate.
 -   **Unleash the Wild Card:** Strategically use the final hint to complete the circuit and unlock victory.
 
-**Step up your troubleshooting in Round 2:**
+**Round 2:**
 
 -   **Identify bugs:** Spot the hidden errors in the circuit using your eagle eye.
 -   **Fix the flaws:** Implement your knowledge to rectify the issues, step by step.
 -   **Master the Wild Card:** Collaborate wisely to verify solutions and conquer the challenges.
 
-**Demystify real-world devices in Round 3:**
+**Round 3:**
 
 -   **Picture perfect:** Unveiling a common electric device, can you predict its inner workings?
 -   **Prediction showdown:** Analyze the device and share your component guesses with confidence.
@@ -29,7 +29,7 @@ Be prepared to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying ch
   ## Registration
 
 
--   **Register for just ₹300 per team.** (4 members per team)
+-   **Registration fee: Rs. 300/- per team.** (4 members per team)
 -   **Limited spots are available (15 teams only).**
 
 ## Event Schedule
