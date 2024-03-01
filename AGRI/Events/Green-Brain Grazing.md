@@ -2,7 +2,7 @@
 Green Brain Grazing is a memory and cognition competition designed to engage participants in various challenging rounds, testing their ability to recall and connect information. The event is structured into three rounds, each with its unique format.  From arranging vegetables, decoding picture puzzles to mastering Karuto, it's a rollercoaster of cognitive challenges. Join us for an event that challenges the mind and sparks excitement!
 
 ## Registration fee
-Rs. 100 per participant
+- Rs. 200 per team 
 
 ## Event Schedule
 | Date | Time | 
@@ -10,6 +10,7 @@ Rs. 100 per participant
 | TBA| TBA |
 
 ## Rules
+- Each team must consist of 2 members.
 **Round 1: Memory Harvest**
 - In this round, 20 teams, each consisting of 2 participants, compete against each other.
 - The objective is to test the participants' memory and ability to recall the order of the displayed vegetable images.
