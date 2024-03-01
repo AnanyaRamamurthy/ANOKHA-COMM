@@ -1,5 +1,5 @@
 # Path Quest Challenge
-Path Quest challenges teams of three students to showcase their problem-solving prowess and creativity. With two thrilling rounds - Flow Craft and Triumph Trail - teams will have to craft solutions to real-world problems. From creating comprehensive process flow diagrams to devising innovative solutions, every step is a test of your ingenuity. Top teams advance to present their solutions to a panel of faculty judges, while others bid on proposed solutions for a chance to win. It's a journey where intellect meets innovation, and every decision leads to victory!
+Path Quest challenges teams of three students to showcase their problem-solving skills and creativity. With two thrilling rounds - Flow Craft and Triumph Trail - teams will have to craft solutions to real-world problems. From creating comprehensive process flow diagrams to devising innovative solutions, every step is a test of your ingenuity. Top teams advance to present their solutions to a panel of faculty judges, while others bid on proposed solutions for a chance to win. 
 
 ## Registration Fee
 Rs. 150/-
