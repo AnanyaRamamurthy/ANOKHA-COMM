@@ -1,1 +1,3 @@
-Master wireless innovation with ADALM-PLUTO & GNU Radio: Craft waveforms, dissect protocols, and explore 5G magic hands-on! 
+## Delve deep into the realm of wireless innovation with the immersive workshop, "Mastering Wireless Technology with ADALM-PLUTO and GNU Radio." 
+
+Embark on a journey where you'll unlock the secrets of crafting custom waveforms, dissecting intricate protocols, and exploring the enchanting realm of 5G magic – all through hands-on experiences. Guided by industry experts, you'll gain invaluable insights into the nuances of wireless communication, equipping you with the skills to navigate diverse domains like WiFi, LTE, and 5G networks with confidence. Whether you're a novice enthusiast or a seasoned professional, this workshop offers a gateway to exciting career opportunities in the dynamic field of wireless technology. Join us and transform your understanding of wireless innovation today!
