@@ -2,14 +2,14 @@
 
 
 ## Description
-   This is a workshop to provide participants with an overall idea to use MATLAB to create and improve their ML. The workshop covers a basic idea on the topics such as data analytics and machine learning techniques in MATLAB using functionality within Statistics and Machine Learning Toolbox and Deep Learning Toolbox. 
+   This is a workshop to provide participants with an overall idea to use MATLAB to create and improve their ML models. The workshop covers a basic idea of topics such as data analytics and machine learning techniques in MATLAB using functionality within Statistics and Machine Learning Toolbox and Deep Learning Toolbox. 
 
 ## Objectives
-- Introduction to basics of machine learning
-- Hands-on learning using MATLAB
-- Creation of regression, classification, and clustering models
-- Optimization of machine learning performance
-- Practical insights into model development and enhancement using MATLAB
+- Introduction to the basics of machine learning.
+- Hands-on learning using MATLAB.
+- Creation of regression, classification, and clustering models.
+- Optimization of machine learning performance.
+- Practical insights into model development and enhancement using MATLAB.
 
 ## Outcomes 
 
@@ -34,7 +34,7 @@
 
 
 ## Registration
-Rs 1200 /-
+Rs. 1200 /-
 
 ## Resource person
 Name: Mr Jayanth Balaji A
@@ -46,5 +46,5 @@ Organisation: Senior Application Engineer at MathWorks.
 Department of Electronics and Electrical Engineering
 
 ## Contact Information
-- Kavin Chandhrru 9514399111
-- Kowsik S 9843682217
+- Kavin Chandhrru: 9514399111
+- Kowsik S: 9843682217
