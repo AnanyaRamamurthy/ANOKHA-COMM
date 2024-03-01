@@ -16,7 +16,7 @@ Imagine a world where any complex problem could be solved through technology. Qu
 ## Outcomes
 * The Quantum Computing and Information workshop will cover the fundamental aspects of quantum mechanics 
 and their applications in quantum technologies.
-* It will also shed light on the myriad of opportunities and latest breakthroughs of quantum technology.
+* It will also shed light on the opportunities and latest breakthroughs of quantum technology.
 
 ## Registration Fee
 Rs. 200/-
@@ -30,7 +30,7 @@ Rs. 200/-
 
   Department of Physical Sciences
   
-  For any Queries: Contact:
+  For any Queries contact:
   
   K Sasidhar : 9515441927
 
