@@ -26,9 +26,9 @@ Rs. 150/- per team
 - In Round 5, "ENDGAME", each team nominates a seeker who navigates a 6x6 board blindfolded, while two other team members outside the board solve mazes and direct the seeker to a specific tile. Movement on the board is determined by the order in which teams solve the mazes, with the first team to reach their designated tile declared the winner, followed by the runners-up.
 
 ## Prize Money
-1st Place: Rs. 2000/-
-2nd Place: Rs. 1500/-
-3rd Place: Rs. 500/-
+- 1st Place: Rs. 2000/-
+- 2nd Place: Rs. 1500/-
+- 3rd Place: Rs. 500/-
 
 ## Contact
-Vishnu : 8220152817
+Vishnu: 8220152817
