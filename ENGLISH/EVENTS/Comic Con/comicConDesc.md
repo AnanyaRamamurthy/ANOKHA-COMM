@@ -1,1 +1,2 @@
-Amrita's own Comin Con! Elocution and face painting galore!
+# Comic Con
+Bring your favourite fictional characters to life at Comic Con!
