@@ -1,14 +1,15 @@
 # Triple Trouble
-Triple Trouble brings teams together for a series of five rounds filled with challenges and excitement. Teammates will have to strategize and communicate, navigating twists, turns, and surprises along the way. 4 teams that enter the final round will receive exciting cash prizes! Join us, as we redefine the way you perceive math – making it an adventure you won't want to miss!
+Triple Trouble brings teams together for a series of five rounds filled with challenges and excitement. Teammates will have to strategize and communicate, navigating twists, turns, and surprises along the way. Four teams that enter the final round will receive exciting cash prizes! Join us as we redefine the way you perceive math, making it an adventure you won't want to miss!
 
 ## Registration Fee
 Rs. 150/- per team
 
-## Event Schedule 
-| Date | Time | 
-| --- | ---| 
-| 04 and 05 April| 9-11am, 2-4pm |
-| 06 April| 9-11am |
+## Event Schedule   
+| Date     | Time      |
+| -------- | --------- |
+| 04-04-24 | 9AM - 11AM, 2PM - 4PM |
+| 05-04-24 | 9AM - 11AM, 2PM - 4PM |
+| 06-04-24 | 9AM - 11AM |
 
 ## Rules
 -  Each team contains 3 members.
