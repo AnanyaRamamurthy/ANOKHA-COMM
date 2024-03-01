@@ -1,5 +1,5 @@
 # Triple Trouble
-Step into the realm of Triple Trouble, where the joy of games merge seamlessly with the excitement of mathematics! Triple Trouble brings teams together for a series of five rounds filled with challenges and excitement. Teammates will have to strategize and communicate, navigating twists, turns, and surprises along the way. 4 teams that enter the final round will receive exciting cash prizes! Join us, as we redefine the way you perceive math – making it an adventure you won't want to miss!
+Triple Trouble brings teams together for a series of five rounds filled with challenges and excitement. Teammates will have to strategize and communicate, navigating twists, turns, and surprises along the way. 4 teams that enter the final round will receive exciting cash prizes! Join us, as we redefine the way you perceive math – making it an adventure you won't want to miss!
 
 ## Registration Fee
 Rs. 150/- per team
