@@ -30,8 +30,9 @@ This workshop ignites your journey into the world of wireless charging, empoweri
 ## Registration
 Registration Fee: Rs. 800/-
 
-## Resource person
+## Resource Person
 Dr. Ananth Bharadwaj
+
 Faculty EEE
 
 ## Department
