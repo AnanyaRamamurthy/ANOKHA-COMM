@@ -3,10 +3,12 @@ Step up to the challenge and showcase your integration mastery! Our two-day comp
 ## Registration Fee
 Rs. 100/- per person
 
-## Event Schedule 
-| Date | Time | 
-| --- | ---| 
-| 04,05 march| TBA |
+## Event Schedule   
+| Date     | Time |
+| -------- | ---- |
+| 04-04-24 | TBA  |
+| 05-04-24 | TBA  |
+| 06-04-24 | TBA  |
 
 ## Rules
 **Prelims: DAY-1** 
