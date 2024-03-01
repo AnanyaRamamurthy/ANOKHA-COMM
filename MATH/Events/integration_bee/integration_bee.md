@@ -18,11 +18,11 @@ Rs. 100/- per person
 
 ## Finals: DAY-2
 
-- The top 8 scorers from the prelims advance to the finals, where the format involves multiple rounds:
--- Initially, 4 pairs (8 participants) are randomly chosen to compete against each other, resulting in 4 individual participants being selected.
--- The 4 selected contestants form 2 pairs by random selection and compete, leading to 2 individual participants selected for the final round.
--- The two individuals who emerged victorious in the semi-finals compete in the final round of the Integration Bee.
--- Time limits for rounds vary: 5 minutes per question in the first round to 10 minutes for the question in the final round.
+The top 8 scorers from the prelims advance to the finals, where the format involves multiple rounds:
+- Initially, 4 pairs (8 participants) are randomly chosen to compete against each other, resulting in 4 individual participants being selected.
+- The 4 selected contestants form 2 pairs by random selection and compete, leading to 2 individual participants selected for the final round.
+- The two individuals who emerged victorious in the semi-finals compete in the final round of the Integration Bee.
+- Time limits for rounds vary: 5 minutes per question in the first round to 10 minutes for the question in the final round.
 
 ## Prize
 - 1st prize – Rs. 3000/-
