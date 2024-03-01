@@ -1,2 +1,2 @@
 # Triple Trouble
-Triple Trouble: Where games meet math for ultimate fun!
+Dive into Triple Trouble, put your mathematical knowledge to test by solving problems and auctioning.
