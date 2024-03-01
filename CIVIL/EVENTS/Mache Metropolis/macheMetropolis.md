@@ -16,7 +16,7 @@ Test your ingenuity and inventiveness! Construct the sturdiest structures using 
 ## Rules  
   
 - Recycle used paper, combine it with water and fevicol, and mold it into slabs to create your innovative paper mache.
-- A team must consist of a maximum of 5 members.
+- A team must consist of a maximum of five members.
 - Participants will receive the required materials on April 4th.
 - A 3-day construction period from April 4th to April 6th is allocated.
 - On April 6th, the constructed paper mache will undergo testing.
