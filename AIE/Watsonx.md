@@ -1,7 +1,7 @@
 ﻿# WATSONX
   
 ## Description
-Discover the transformative capabilities of IBM's revolutionary platform, WATSONX, tailored to empower businesses with cutting-edge AI and data solutions. Delve into its essential elements: an intuitive AI and machine learning studio, a robust data store built on an open data Lakehouse architecture, and a comprehensive toolkit designed to streamline responsible AI workflows. Led by an IBM expert, participants will be guided through the seamless end-to-end AI workflow that WATSONX provides, unlocking unprecedented potential for innovation and growth.
+Discover the transformative capabilities of IBM's revolutionary platform, WATSONX, tailored to empower businesses with cutting-edge AI and data solutions. Delve into its essential elements: an intuitive AI and machine learning studio, a robust data store built on an open data Lakehouse architecture, and a comprehensive toolkit designed to streamline responsible AI workflows. Led by an IBM expert, participants will be guided through end-to-end AI workflow that WATSONX provides, unlocking potential for innovation and growth.
 
 ## Speaker
 Name: Ravi Kumar Srirangam
