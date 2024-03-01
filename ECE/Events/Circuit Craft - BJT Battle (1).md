@@ -1,10 +1,9 @@
 ﻿# Circuit craft - BJT Battle
 
-Step into the world of electronic brilliance with the BJT Challenge – where innovation flows through every circuit! Round 1 kicks off with the Rapid Fire Crossword, an exciting blend of education and entertainment. Solve an electronic-themed crossword while racing against the clock! In Round 2: BJT Trouble, an electrifying circuit debugging showdown begins! After clearing Round 1, participants become electronic detectives, unraveling mysteries in a faulty circuit with BJT transistors. Equipped with SPICE software, they diagnose and rectify the circuit within a tight time frame, merging theory with hands-on expertise. Participants are expected to bring their own laptops for simulations.
+Step into the world of electronic brilliance with the BJT Challenge – where innovation flows through every circuit! Round 1 kicks off with the Rapid Fire Crossword, an exciting blend of education and entertainment. Solve an electronic-themed crossword while racing against the clock! In Round 2, BJT Trouble, participants become circuit investigators, fixing issues in a circuit with BJT transistors. Equipped with SPICE software, they diagnose and rectify the circuit within a tight time frame, merging theory with hands-on expertise. Participants are expected to bring their own laptops for simulations.
 
 ## Registration fee
 Registration fee of **Rs. 150** per team
-
 
 ## Event Schedule   
 | Date     | Time | Venue |
@@ -27,3 +26,6 @@ complexity with which the task is completed.
 1<sup>st </sup> Prize - Rs. 2500
 
 2<sup>nd </sup> Prize - Rs.  1000
+
+## Organised by
+Department of Electronics and Communication Engineering
