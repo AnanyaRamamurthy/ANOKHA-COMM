@@ -1,26 +1,22 @@
-﻿<!-- # Tech Track Thriller: The Robo Racer -->
-Unleash the beast in your team's robotic car in this high energy clash of the champions of the miniature tracks. As futuristic robots built to specific dimensions and maneuvered skillfully fly down an electrifying course orchestrated by cutting edge microcontrollers, only the toughest stand to see the checkered flag in the **TechTrack Thriler**.
+﻿# Tech Track Thriller: The Robo Racer 
+ 
+Unleash the beast in your team's robotic car in this high energy clash of the champions of the miniature tracks. In the electrifying TechTrack Challenge, futuristic robots, skillfully maneuvered by cutting-edge microcontrollers, race down an exciting course. Only the toughest make it to the checkered flag!
 
 ## Registration fee
 Registration fee of **Rs. 800** per team
 
-## Duration
-1 day
-3 hours
 
 ## Event Schedule   
-| Date     | Time | Content |
-| -------- | ---- | ------- |
-| 0x-04-24 | TBD  | TBD     |
+| Date     | Time | Content | Duration |
+| -------- | ---- | ------- | -------- |
+| 0x-04-24 | TBD  | TBD     | 3 hours  |
 
 ## Bot Specifications
-- The Bot must be not exceed the dimensions 30 * 30 * 30cm excluding the remote control.
-- The Bot must be completely controllable using a wired/wireless remote control.
-- Any kind of motor can be used, but all power supply must be placed within the bot.
-- Any Bots containing weapon system like saw blades, guns, canons, flame throwers etc. that 
-can cause damage to other bots will be immediately disqualified.
-- The Bot must be completely electrically powered and usage of any other type of power 
-source i.e., using IC Engines etc. is not allowed.
+- The arena's layout will be disclosed to teams only at the event's commencement.
+- The bot is required to traverse various terrains with added obstacles for heightened difficulty.
+- The arena includes surfaces with mud, slipperiness, and oiliness.
+- The track incorporates gravel, small rocks, broken glass pieces, etc.
+- The bot must successfully navigate and overcome all these diverse obstacles.
 
 ## Arena Specifications
 - The Arena will be shown to the teams only at the start of the event.
@@ -47,3 +43,6 @@ exceeding 5 minutes will result in the disqualification of the bot from the curr
 ## Prizes
 1<sup>st </sup> Prize - Rs. 10000
 2<sup>nd </sup> Prize - Rs.  500
+
+## Organised by
+Department of Electronics and Communication Engineering
