@@ -5,6 +5,7 @@ Embark on a captivating journey where the mysteries of non-destructive testing (
 
 ## Speaker
 Name: Dr. Prashant Motwani
+
 Company: GAP Structural Solutions
 
 ## Outcomes 
