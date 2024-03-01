@@ -1,6 +1,6 @@
 ﻿# Circuit craft - BJT Battle
 
-Step into the world of electronic brilliance with the BJT Challenge – where the juice of innovation pumps through every circuit! In Round 1, ignite your intellect with the Rapid Fire Crossword, a thrilling fusion of education and entertainment followed by a brain teasing crossword puzzle infused with Electronic wisdom, racing against time to conquer the challenge. In Round 2: BJT Trouble, an electrifying circuit debugging showdown begins! Participants clearing round 1 become electronic detectives, unraveling mysteries within a faulty circuit adorned with BJT transistors. Armed with SPICE software, they diagnose, rectify, and breathe life back into the circuit within a tight time frame, merging theory with hands-on expertise. Participants are expected to be armed with their own laptops for simulations.
+Step into the world of electronic brilliance with the BJT Challenge – where innovation flows through every circuit! Round 1 kicks off with the Rapid Fire Crossword, an exciting blend of education and entertainment. Solve an electronic-themed crossword while racing against the clock! In Round 2: BJT Trouble, an electrifying circuit debugging showdown begins! After clearing Round 1, participants become electronic detectives, unraveling mysteries in a faulty circuit with BJT transistors. Equipped with SPICE software, they diagnose and rectify the circuit within a tight time frame, merging theory with hands-on expertise. Participants are expected to bring their own laptops for simulations.
 
 ## Registration fee
 Registration fee of **Rs. 150** per team
@@ -13,17 +13,14 @@ Registration fee of **Rs. 150** per team
 
 ## Rules and Guidelines
 - Maximum team size of **3**.
-- Participants have to carry their own laptops with spice softwares for simulation of circuit in 
-round 2
-- For boys, the shirts should be neatly tucked in, and for girls hair should be neatly tied up. 
-- They should NOT be wearing clothes which could get entangled in the circuits. They should 
-compulsorily wear shoes, which are laced-up or tied, preferably rubber soled. Floaters, 
-Slippers, Slip-ons, any other sort of casual footwear are not permitted.
+- Participants must bring their own laptops with Spice software for simulating circuits in Round 2.
+- Boys are required to have neatly tucked-in shirts, while girls should have their hair neatly tied up.
+- Participants must avoid clothing that may become entangled in circuits. It is mandatory to wear securely laced shoes with rubber soles.
+- Floaters, slippers, slip-ons, or any other casual footwear are not allowed.
 - Only the teams clearing round 1 will be moved on to round 2.
-- The teams will be assessed based on the time taken to complete the task, accuracy and 
+- The teams will be assessed based on the time taken to complete the task, accuracy, and 
 complexity with which the task is completed.
-- In the event of any discrepancies, the determinations made by the Judges shall be deemed 
-conclusive.
+- In case of discrepancies, the Judges' decisions will be considered final.
 - Engaging in any unfair conduct will lead to immediate disqualification.
 
 ## Prizes
