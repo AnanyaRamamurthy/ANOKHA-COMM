@@ -13,7 +13,7 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 ## Registration
 
 - Registration fee: Rs. 350/- per team (4 members per team).
-- Limited spots arre available.
+- Limited spots are available.
 
 ## Event Schedule
 
@@ -27,8 +27,8 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
   
   **Become the Circuit and Quest Champion in 2 Rounds:**
 
--   **Round 1: Quiz:** Think fast and answer **25 challenging questions** related to circuits. The top 25% teams will only make it to round 2.
--   **Round 2: Treasure Hunt:** Become a super sleuth! Use QR codes, to find the clues to complete the last circuit in MATLAB. The team with the **most reliable** circuit takes home all the glory! 
+-   **Round 1: Quiz:** Think fast and answer **25 challenging questions** related to circuits. The top 25% of teams will only make it to round 2.
+-   **Round 2: Treasure Hunt:** Become a super sleuth! Use QR codes to find the clues to complete the last circuit in MATLAB. The team with the **most reliable** circuit takes home all the glory! 
 
 ## Prize Money
 - 1st Place: Rs. 1500/-
