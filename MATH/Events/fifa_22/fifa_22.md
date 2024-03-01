@@ -4,10 +4,12 @@ Step onto the virtual pitch and dive into the excitement of FIFA '22! With contr
 ## Registration Fee
 Rs. 150/- per person
 
-## Event Schedule 
-| Date | Time | 
-| --- | ---| 
-| 04, 05, 06 April 2024| 9 AM - 4 PM |
+## Event Schedule   
+| Date     | Time      |
+| -------- | --------- |
+| 04-04-24 | 9AM - 4PM |
+| 05-04-24 | 9AM - 4PM |
+| 06-04-24 | 9AM - 4PM |
 
 ## Rules
 - The tournament will follow a Knock-Out format, featuring Semi-Finals played over two legs, except for the tournament finals, which will be a one-off match.
@@ -25,5 +27,5 @@ Rs. 3000/-
 first - 2000
 second - 1000
 
-organizer 
-contact vishnu:8220152817
+## Contact
+Vishnu: 8220152817
