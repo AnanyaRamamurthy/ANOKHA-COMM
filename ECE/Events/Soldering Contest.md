@@ -1,7 +1,6 @@
 ﻿# Soldering Contest
 
-Unleash your soldering skills as you embark on a thrilling journey to craft 
-flawless electrical connections. Participants, armed with soldering irons, will race against the clock to solder a given circuit onto the board. Judges will scrutinize each work, assessing the craftsmanship based on neatness, precision, speed, and overall excellence. 
+Unleash your soldering skills on a thrilling journey to craft flawless electrical connections. Participants, equipped with soldering irons, will race against the clock to solder a given circuit onto the board. Judges will scrutinize each work, assessing craftsmanship based on the neatness, precision, speed, and overall excellence.
 
 ## Registration fee
 Registration fee of **Rs. 100** per individual
@@ -21,11 +20,14 @@ the given duration.
 attempt the challenge.
 
 ## Safety Precautions
-- The Soldering iron gets hot, participants must practice caution.
-- Avoid touch the element or tip of the soldering iron.
-- Wash your hands after using solder. 
+- The soldering iron gets hot, so participants must exercise caution.
+- Avoid touching the element or tip of the soldering iron.
+- Wash your hands after using the solder.
 
 ## Prizes
 1<sup>st </sup> Prize - Rs. 2000
 
 2<sup>nd </sup> Prize - Rs.  1000
+
+## Organised by
+Department of Electronics and Communication Engineering
