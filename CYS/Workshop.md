@@ -8,7 +8,7 @@ Through hands-on activities, real-world simulations, and expert insights, partic
 the nuances of hardware security. Grab your curiosity and delve into a journey where the 
 foundations of technology converge with the imperative need for cyber resilience. This is your 
 gateway to understanding and mastering the dynamic landscape of hardware security in the ever-evolving cyber domain.
-  
+
 ##  Speaker
 
 **Ms. Varshini** has work experience of 4+ years in different cyber security 
