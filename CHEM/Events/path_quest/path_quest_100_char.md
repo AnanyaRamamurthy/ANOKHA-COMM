@@ -1,3 +1,3 @@
 # Path Quest Challenge
 
-Dive into the alchemy of processes and products with Path Quest!
+Path Quest challenges teams to showcase problem-solving and creativity in two thrilling rounds, testing ingenuity at every step.
