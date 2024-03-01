@@ -4,19 +4,21 @@ Step into the thrilling realm of our escape room, where you will engage your min
 ## Registration Fee
 Rs. 280/-
 
-## Event Schedule 
-| Date | Time | 
-| --- | ---| 
-| 04th, 5th and 6th April 2024| 9 AM - 4 PM |
+## Event Schedule   
+| Date     | Time      |
+| -------- | --------- |
+| 04-04-24 | 9AM - 4PM |
+| 05-04-24 | 9AM - 4PM |
+| 06-04-24 | 9AM - 4PM |
 
 
 ## Rules
 - Participants will tackle puzzles within a themed room.
 - There is a 15-minute countdown for solving the puzzles.
-- Four in a team.
+- Four members in a team.
 
 ## Prize
 It will be revealed on the last day of the event.
 
-Contact Balaaparjitha: 7418044592
-
+## Contact 
+Balaaparjitha: 7418044592
