@@ -13,40 +13,34 @@ Unlock networking mysteries with our exhilarating workshop, 'Computer Networks P
   Company: TETCOS LLP, Bangalore 
 
 ## Objectives
-* Understand digital communications:
-Attendees will gain conceptual clarity on fundamental enablers of modern digital communication links, including sampling, modulation, channel coding, equalization, synchronization techniques and wireless channel impairments. 
+* Comprehensive Understanding of Networking Fundamentals: Delve deeply into the core principles of networking to build a strong foundation.
 
-* Design communication systems: 
-By modeling and simulating an end-to-end system flowgraph, participants will learn how to analyze, troubleshoot, and optimize the performance of complex transmission chains. 
+* Insights into Diverse Protocols Across Layers: Explore a myriad of protocols utilized across different layers of network architecture, gaining valuable insights into their functionalities and interactions.
 
-* Master Software Defined Radio: 
-Participants will get an in-depth understanding of SDR architectures leveraging programmable logic and software libraries to prototype cutting-edge waveform technologies rapidly. 
+* Effective Analysis of OSI Layers: Navigate through the OSI layers, understanding their individual functions and how they contribute to overall network performance. Develop analytical skills to assess network structures effectively.
 
-* Hands-on SDR platform skills: 
-Through practical exercises on ADALM-PLUTO, attendees will acquire applied competency in areas like RF spectrum analysis, measuring channel response, SNR, BER and customizing wireless standards using GNU Radio blocks. 
+* Proficiency in Traditional Forwarding and SDN: Acquire entry-level knowledge in both traditional forwarding methods and cutting-edge Software-Defined Networking (SDN) technologies, providing a comprehensive understanding of networking paradigms.
 
+* Hands-on Learning with Netsim and Wireshark: Engage in immersive, hands-on experiences through practical networking projects. Utilize industry-standard software tools like Netsim and Wireshark to reinforce theoretical concepts and develop practical skills indispensable in real-world networking scenarios.
+ 
 
 ## Outcomes 
-* Communication fundamentals: 
-Participants will gain strong conceptual foundations on digital modulation, channel coding, synchronization techniques underpinning modern wireless systems. 
+* Comprehension of OSI Layers: Develop the ability to distinguish and comprehend the functions of different OSI layers, enabling a deeper understanding of network architecture and operation.
 
-* Simulation and modeling: 
-Attendees will acquire skills to model and simulate end-to-end communication links using tools like GNU Radio Companion to analyze system performance. 
+* Profound Understanding of Networking Principles and Protocols: Acquire a profound understanding of fundamental networking principles and diverse protocols, laying a solid groundwork for comprehensive network comprehension and design.
 
-* SDR architecture: 
-Participants will understand inherent capabilities and limitations of SDR platforms comprising RF front-end, programmable logic and embedded software. 
+* Proficiency in Designing Networks to Industry Standards: Demonstrate proficiency in designing networks adhering to industry standards and protocols, ensuring robust and reliable network infrastructures.
 
-* Waveform development skill: 
-On completing lab exercises, participants will gain competency to customize and optimize wireless standards on SDRs leveraging GNU Radio resources. 
+* Application of Routing Algorithms for Efficiency: Apply routing algorithms to determine the most efficient routes within networks, optimizing network performance and resource utilization.
 
-* Debugging proficiency: 
-Attendees will learn techniques to profile live over-the-air transmission links measuring metrics like frequency response, SNR, BER to troubleshoot issues. 
+* Practical Skills with NetSim and Wireshark: Gain practical skills in designing, implementing, and analyzing networks using software tools such as NetSim and Wireshark. Engage in hands-on experiences to reinforce theoretical knowledge and develop practical expertise in network management and troubleshooting.
 
 ## Participant Engagement 
-* Instructor-led theory sessions
-* Lab exercises on simulation platforms
-* Entertaining and interactive quizzes 
-* Group project to design system using GNU Radio
+* Engaging Quizzes: Participate in entertaining quizzes to reinforce learning and test comprehension.
+
+* Interactive Games: Engage in interactive games that make learning networking concepts enjoyable and memorable.
+
+* Model Building: Develop practical skills through model building exercises, allowing hands-on application of theoretical knowledge.
 
 ## Registration Fee
 Rs.1200/- per person
@@ -55,8 +49,8 @@ Rs.1200/- per person
 
 | Date | Time | Duration | Venue |
 | --- | ---| ---|---|
-|04-04-2024|TBD| 5.5 hours|TBD|
-|05-04-2024|TBD|5.5 hours|TBD|
+|04-04-2024|9:00 am - 4:00 pm| 5.5 hours|TBD|
+|05-04-2024|9:00 am - 4:00 pm|5.5 hours|TBD|
 
 ## Organized By
 Department of Electronics and Communication Engineering
