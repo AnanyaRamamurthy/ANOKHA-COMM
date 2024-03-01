@@ -40,7 +40,7 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 Department of Electrical and Electronics Engineering
 
 ## Contact Information
-- Nikhil 9095550737
-- Hemasri 9597681226
+- Nikhil: 9095550737
+- Hemasri: 9597681226
 
 ---
