@@ -23,8 +23,8 @@ Rs. 150/- per person
 - Players are encouraged to bring their own controllers. While controllers will be available at the venue, participants are advised to handle them with care.
 
 ## Prize
-1st Place - Rs. 2000/-
-2nd Place - Rs. 1000/-
+- 1st Place - Rs. 2000/-
+- 2nd Place - Rs. 1000/-
 
 ## Contact
 Vishnu: 8220152817
