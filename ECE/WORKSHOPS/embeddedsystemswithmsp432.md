@@ -1,7 +1,7 @@
 # Embedded Systems with MSP432
   
 ## Description
-Explore the world of embedded systems in our workshop, 'Embedded Systems with MSP432: Applications and Embedded C.' Learn hands-on with the MSP432 platform and Embedded C language. From fundamentals to real-world applications, gain proficiency in developing efficient solutions, whether you're a curious beginner or a seasoned developer, this workshop equips you with the tools for success in embedded programming. Join us on a journey of exploration, innovation, and skill-building
+Explore the world of embedded systems in our workshop, 'Embedded Systems with MSP432: Applications and Embedded C.' Gain hands-on experience with the MSP432 platform and Embedded C language. From fundamentals to real-world applications, gain proficiency in developing efficient solutions. Whether you're a curious beginner or a seasoned developer, this workshop equips you with the tools for success in embedded programming. Join us on a journey of exploration, innovation, and skill-building!
 
 ## Speaker
 Name: Sushma S
