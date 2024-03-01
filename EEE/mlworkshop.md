@@ -2,7 +2,7 @@
 
 
 ## Description
-   This is a workshop to provide participants with an overall idea to use MATLAB to create and improve their ML models. The workshop covers a basic idea of topics such as data analytics and machine learning techniques in MATLAB using functionality within Statistics and Machine Learning Toolbox and Deep Learning Toolbox. 
+   This is a workshop to provide participants with an overall idea of how to use MATLAB to create and improve their ML models. The workshop covers a basic idea of topics such as data analytics and machine learning techniques in MATLAB using functionality within Statistics, Machine Learning Toolbox, and Deep Learning Toolbox. 
 
 ## Objectives
 - Introduction to the basics of machine learning.
@@ -15,7 +15,7 @@
 
 - Gain proficiency in utilizing MATLAB for creating regression, classification, and clustering models in diverse electrical applications.
   
-- Acquire the ability to create and train neural networks specifically for clustering and predictive modeling purposes.
+- Acquire the ability to create and train neural networks specifically for clustering and predictive modelling purposes.
 
 ## Participant Engagement
 
