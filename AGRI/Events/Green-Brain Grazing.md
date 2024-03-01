@@ -36,6 +36,9 @@ Rs. 200 per team
 
 3<sup>rd </sup> Prize - Rs. 500
 
+## Organised by
+School of Agricultural Sciences
+
 
 
 
