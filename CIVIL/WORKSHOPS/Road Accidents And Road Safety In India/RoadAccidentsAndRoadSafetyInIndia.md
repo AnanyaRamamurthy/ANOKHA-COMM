@@ -13,11 +13,11 @@ Dr. Sandeep Singh is an Assistant Professor in the Department of Civil Engineeri
 
 
 ## Outcomes 
-- Increased awareness of road safety issues specific to India
+- Increased awareness of road safety issues specific to India.
 
-- Proficiency in traffic engineering techniques for improving road safety
+- Proficiency in traffic engineering techniques for improving road safety.
 
-- Professional advancement in the field of transportation and traffic management
+- Professional advancement in the field of transportation and traffic management.
 
 ## Participant Engagement 
 Engage in dynamic group discussions, interactive workshops, and collaborative problem-solving sessions to foster teamwork and idea exchange. Through hands-on activities and case studies, participants will delve into real-world scenarios, applying traffic engineering principles to devise innovative solutions for safer streets across India.
@@ -36,7 +36,7 @@ Rs.250/- per person
 Department of Civil Engineering 
 Student Coordinator: 
 - Ilavenil : 9751073123
--  Lekha Harshni : 9345226033
+- Lekha Harshni : 9345226033
 
 
 
