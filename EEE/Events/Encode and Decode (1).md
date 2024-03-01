@@ -7,7 +7,7 @@ Calling all visionary engineers and code-wielding wizards! Are you ready to emba
 
  **Test your decoding skills in Round 1:**
 
--   Crack **5 logic gate riddles** hidden within binary sequences.
+-   Crack **five logic gate riddles** hidden within binary sequences.
 -   Decode each 5-bit answer into letters to **unravel a secret word**.
 -   Present your solution and impress the judges to advance to Round 2.
 
@@ -22,8 +22,8 @@ Calling all visionary engineers and code-wielding wizards! Are you ready to emba
 
 
 -   **Team size:** 3 members
--   **Registration fee:** ₹250 per team
--   **Limited spots available:** 10 teams only
+-   **Registration fee:** ₹250 per team.
+-   **Limited spots available:** 10 teams only.
 -   **Round 1 duration:** 90 minutes
 -   **Round 2 duration:** 90 minutes
 
@@ -48,12 +48,12 @@ Calling all visionary engineers and code-wielding wizards! Are you ready to emba
 -    **1st Place:** ₹1100
 -    **2nd Place:** ₹600
 
-## Organized By
+## Department
 
 Department of Electrical and Electronics Engineering
 
 ## Contact Information
-- Nikhil 9095550737
-- Hemasri 9597681226
+- Nikhil: 9095550737
+- Hemasri: 9597681226
 
 
