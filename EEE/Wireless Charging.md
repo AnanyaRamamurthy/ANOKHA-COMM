@@ -1,7 +1,5 @@
 # Wireless Charging using LTspice
 
-## Department: Electrical and Electronics Engineering
-
 ## Description
 This workshop ignites your journey into the world of wireless charging, empowering you to design and simulate your own systems using the industry-standard LTspice software.
 
@@ -36,6 +34,9 @@ Registration Fee: Rs. 800/-
 Dr. Ananth Bharadwaj
 Faculty EEE
 
+## Department
+Electrical and Electronics Engineering
+
 ## Contact Information
-- Kavin Chandhrru 9514399111
-- Kowsik S 9843682217
+- Kavin Chandhrru: 9514399111
+- Kowsik S: 9843682217
