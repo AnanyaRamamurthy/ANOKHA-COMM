@@ -18,4 +18,11 @@ Rs.50/-
 ## Prize Money
 Rs. 500/-
 
+
+## Organised by
+
+Department of Social Work
+
+Student Coordinator:
+
 Jyothilakshmi : 6238925722
