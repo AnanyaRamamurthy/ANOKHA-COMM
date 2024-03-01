@@ -9,11 +9,11 @@ Name: Dr. Prashant Motwani
 Company: GAP Structural Solutions
 
 ## Outcomes 
-* Hands-on proficiency
+* Hands-on proficiency.
 
-* Industry relevant knowledge
+* Industry relevant knowledge.
 
-* Understanding of NDT principles
+* Understanding of NDT principles.
 
 ## Participant Engagement 
 Case studies and real-world examples that highlight the application of NDT in different industries will be discussed, and students will be prompted to think critically and apply their knowledge to solve problems.
