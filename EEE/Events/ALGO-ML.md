@@ -9,9 +9,9 @@ The ALGO-ML challenge awaits your genius!
 
 **This event is perfect for:**
 
--   Students looking to showcase their skills
--   Individuals passionate about algorithms and ML
--   Teams seeking a fun and rewarding challenge
+-   Students looking to showcase their skills.
+-   Individuals passionate about algorithms and ML.
+-   Teams seeking a fun and rewarding challenge.
 
   
   **Challenge Yourself in 2 Rounds:**
