@@ -34,7 +34,7 @@ Attention engineering masterminds and circuit sorcerers! Are you ready to conjur
 
 
 -   **Register for just ₹300 per team.** (4 members per team)
--   **Limited spots are available (15 teams only)**
+-   **Limited spots are available (15 teams only).**
 
 ## Event Schedule
 
