@@ -22,3 +22,6 @@ round.
 1<sup>st </sup> Prize - Rs. 2500
 
 2<sup>nd </sup> Prize - Rs.  1500
+
+## Organised by
+Department of Electronics and Communication Engineering
