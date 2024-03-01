@@ -35,7 +35,7 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 - 2nd Place: Rs. 1000/-
 - Participation certificates will be provided for every registered participant.
 
-## Organized By
+## Department
 
 Department of Electrical and Electronics Engineering
 
