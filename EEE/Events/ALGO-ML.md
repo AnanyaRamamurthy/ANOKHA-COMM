@@ -54,7 +54,7 @@ The ALGO-ML challenge awaits your genius!
 -   **2nd Place:** ₹800
 - Participation certificates will be provided for every registered participant.
 
-## Organized By
+## Department
 
 Department of Electrical and Electronics Engineering
 
