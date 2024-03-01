@@ -1,5 +1,5 @@
 ﻿# Green-Brain Grazing 
-Green Brain Grazing is a memory and cognition competition designed to engage participants in various challenging rounds, testing their ability to recall and connect information. The event is structured into three rounds, each with its unique format.  From arranging vegetables to decoding picture puzzles and mastering Karuto, it's a rollercoaster of cognitive challenges. Join us for an event that challenges the mind and sparks excitement!
+Green Brain Grazing is a memory and cognition competition designed to engage participants in various challenging rounds, testing their ability to recall and connect information. The event is structured into three rounds, each with its unique format.  From arranging vegetables, decoding picture puzzles to mastering Karuto, it's a rollercoaster of cognitive challenges. Join us for an event that challenges the mind and sparks excitement!
 
 ## Registration fee
 Rs. 100 per participant
