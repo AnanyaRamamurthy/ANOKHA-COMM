@@ -37,6 +37,7 @@ Registration Fee: Rs. 800/-
 
 ## Resource Person
 Mr. Karthikeyan Palanisamy
+
 Managing Director: Zion Charging
 
 ## Department
