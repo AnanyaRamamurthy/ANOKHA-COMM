@@ -1,8 +1,8 @@
 # Circuit and Quest
   
-How well do you know your circuits? How well can you wrangle with puzzles under pressure? Test your mettle, your knowledge, and your luck, at Circuit and Quest! Answer quizzes, find treasures, and battle your way all the way up to claim your rightful title as Amrita's best at circuits! 
+How well do you know your circuits? How well can you wrangle with puzzles under pressure? Test your mettle, your knowledge, and your luck at Circuit and Quest! Answer quizzes, find treasures, and battle your way all the way up to claim your rightful title as Amrita's best at circuits! 
 
-With 2 electrifying rounds, Circuit and Quest is sure to tickle your inner circuit-tackling prodigy.
+With two electrifying rounds, Circuit and Quest is sure to tickle your inner circuit-tackling prodigy.
 
 **This event is perfect for:**
 
@@ -12,8 +12,8 @@ With 2 electrifying rounds, Circuit and Quest is sure to tickle your inner circu
 
 ## Registration
 
--   **Register for just 16 AED per team.** (4 Members per Team)
--   **Limited spots available**
+- Registration fee: Rs. 350/- per team (4 Members per Team).
+- Limited spots available.
 
 ## Event Schedule
 
@@ -31,12 +31,8 @@ With 2 electrifying rounds, Circuit and Quest is sure to tickle your inner circu
 -   **Round 2: Treasure Hunt:** Become a super sleuth! Use QR codes, to find the clues to complete the last circuit in MATLAB. The team with the **most reliable** circuit takes home all the glory! 
 
 ## Prize Money
-
-  
-**Top Prizes Await:**
-
--   **1st Place:** 66 AED
--   **2nd Place:** 44 AED
+- 1st Place: Rs. 1500/-
+- 2nd Place: Rs. 1000/-
 - Participation certificates will be provided for every registered participant.
 
 ## Organized By
