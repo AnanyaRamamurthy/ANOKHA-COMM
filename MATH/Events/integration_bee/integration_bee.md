@@ -32,4 +32,4 @@ The top 8 scorers from the prelims advance to the finals, where the format invol
 - 3rd prize – Rs. 1000/-
 
 ## Contact
-vishnu : 8220152817
+Vishnu: 8220152817
