@@ -1,5 +1,5 @@
 # Escape Room
-Step into the thrilling realm of our escape room, where you will engage your mind with various mathematical brainteasers and challenges! With just 15 minutes on the clock, you will be tasked to rally your team, solve puzzles, and unlock secrets before time runs out.  It promises to be an immersive adventure that will test your teamwork, quick thinking, and leave you with unforgettable memories. So, gather your friends and embark on the ultimate blend of entertainment and mental engagement!
+Step into the thrilling realm of our escape room, where you will engage your mind with various mathematical brainteasers and challenges! With just 15 minutes on the clock, you will be tasked with rallying your team, solving puzzles, and unlocking secrets before time runs out. It promises to be an immersive adventure that will test your teamwork and quick thinking and leave you with unforgettable memories. So gather your friends and embark on the ultimate blend of entertainment and mental engagement!
 
 ## Registration Fee
 Rs. 280/-
