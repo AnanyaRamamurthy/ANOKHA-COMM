@@ -1,3 +1,3 @@
 ﻿# Micro Mouse Contest
 
-Embark on a maze of innovation and precision at the **Micro Mouse Contest** where small wonders take center stage!
+Join the excitement of the 'Micro Mouse Contest,' where small robots tackle a maze with speed and precision.
