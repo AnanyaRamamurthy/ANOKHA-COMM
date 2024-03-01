@@ -1,5 +1,5 @@
 ﻿# Green-Brain Grazing 
-Green Brain Grazing is a thrilling competition where memory meets cognition. Over three rounds, teams will have to go head-to-head, testing their recall and connection skills. From arranging veggies to decoding picture puzzles and mastering Karuto, it's a whirlwind of mental agility. Join us for an event that challenges the mind and sparks excitement!
+Green Brain Grazing is a memory and cognition competition designed to engage participants in various challenging rounds, testing their ability to recall and connect information. The event is structured into three rounds, each with its unique format.  From arranging vegetables to decoding picture puzzles and mastering Karuto, it's a rollercoaster of cognitive challenges. Join us for an event that challenges the mind and sparks excitement!
 
 ## Registration fee
 Rs. 100 per participant
@@ -12,14 +12,14 @@ Rs. 100 per participant
 ## Rules
 **Round 1: Memory Harvest**
 - In this round, 20 teams, each consisting of 2 participants, compete against each other.
-- The objective is to test the participants' memory and ability to recall the order of displayed vegetable images.
+- The objective is to test the participants' memory and ability to recall the order of the displayed vegetable images.
 - Each team faces 5 questions, with 2 points awarded for each correct answer.
 - Participants are shown pictures of vegetables for a specific duration, after which they must arrange the vegetables in the correct order based on their memory within the given time limit.
 - There are no pass questions, and the winners are determined by the team with the highest score. 
 
 **Round 2: Bioscope**
-- This round feature 10 selected teams, and each team faces 5 questions, each carrying 2 points.
-- Participants are presented with pictures, and they must identify a specific word represented by the connecting two or more pictures within a given time limit.
+- This round features 10 selected teams, and each team faces 5 questions, each carrying 2 points.
+- Participants are presented with pictures, and they must identify a specific word represented by connecting two or more pictures within a given time limit.
 - No pass questions are allowed, and the winners are declared based on the highest score achieved by each team. 
 
 **Round 3: Karuto Cultivation** 
