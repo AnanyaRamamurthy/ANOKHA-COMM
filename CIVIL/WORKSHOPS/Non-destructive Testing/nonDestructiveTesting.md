@@ -16,7 +16,7 @@ Company: GAP Structural Solutions
 * Understanding of NDT principles
 
 ## Participant Engagement 
-Case studies and real-world examples that highlight the application of NDT in different industries will be discussed and students will be prompted to think critically and apply their knowledge to solve problems.
+Case studies and real-world examples that highlight the application of NDT in different industries will be discussed, and students will be prompted to think critically and apply their knowledge to solve problems.
 
 ## Registration Fee
 Rs.250/- per person
