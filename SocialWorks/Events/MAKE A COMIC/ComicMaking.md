@@ -25,4 +25,5 @@ In this one-of-a-kind event, participants will be given a theme the moment they 
 ## Organised by
 
 Department of Social Works
-Student Coordinator: Athira - 8304928204
+Student Coordinator: 
+Athira - 8304928204
