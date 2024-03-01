@@ -1,8 +1,5 @@
-﻿
-
-
 # CIRCUIT CONUNDRUM	
-Be prepared to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying challenge that will push your logic gates to the limit! Are you ready to answer the call of the current and become a CIRCUIT CONUNDRUM champion? he CIRCUIT CONUNDRUM awaits your brilliance!
+Be prepared to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying challenge that will push your logic to the limit! This event is the perfect opportunity for you to put your knowledge about circuits and logic gates to test. Step up to the opportunity and try to navigate your way out of this conundrum.
 
 **Unleash your teamwork in Round 1:**
 
