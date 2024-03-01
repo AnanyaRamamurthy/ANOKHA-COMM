@@ -24,4 +24,7 @@ Each match will be headed by a referee who will decide the winner based on the n
 - First Prize: Rs.1800
 - Second Prize: Rs.1000 
 
-Ebin: 8547892943
+## Organised by
+
+Department of Social Work
+Student Coordinator: Ebin: 8547892943
