@@ -2,12 +2,12 @@
 
 
 ## Description
-Workshop to provide participants with some idea on designing and fabricating Printed Circuit Boards (PCBs) from scratch. The workshop covers designing symbols, schematics, packages, components, and PCB layouts using software tools. 
+Workshop to provide participants with some ideas on designing and fabricating Printed Circuit Boards (PCBs) from scratch. The workshop covers designing symbols, schematics, packages, components, and PCB layouts using software tools. 
 
 ## Objectives
-- Understand the significance of PCB design in electrical and electronics.
+- Understand the significance of PCB design in electrical and electronic applications.
 
-- Introduction to the fundamentals of PCB designing.
+- Introduction to the fundamentals of PCB design.
 
 - Explore the software tools commonly used for PCB design.
 
@@ -41,16 +41,16 @@ Workshop to provide participants with some idea on designing and fabricating Pri
 ## Registration
 Rs 1200 /-
 
-## Resource person
+## Resource Person
 Name: 
 
-Organisation: Reliamotive Labs, Banglore
+Organisation: Reliamotive Labs, Bangalore
 
-## Organised by
+## Department
 
-The department of Electrical and Electronics Engineering
+Electrical and Electronics Engineering
 
-## Contact Information
-- Kavin Chandhrru 9514399111
-- Kowsik S 9843682217
+## Contact
+- Kavin Chandhrru: 9514399111
+- Kowsik S: 9843682217
 
