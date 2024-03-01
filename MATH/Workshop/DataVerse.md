@@ -2,7 +2,7 @@
 
 ## Description
 
-DataVerse Workshop, organized by the Department of Mathematics, aims to provide participants with a comprehensive introduction to the fundamentals of AI, Machine Learning, and Data Science. Through engaging sessions, attendees will delve into key concepts in data analysis and modeling, gaining insights into the latest trends and real-world applications in the field.
+The DataVerse Workshop, organized by the Department of Mathematics, aims to provide participants with a comprehensive introduction to the fundamentals of AI, Machine Learning, and Data Science. Through engaging sessions, attendees will delve into key concepts in data analysis and modeling, gaining insights into the latest trends and real-world applications in the field.
 
 ## Speaker
 
@@ -25,7 +25,7 @@ Rs. 100 /- per head
 ## Event Schedule
 | Date | Time | Duration |
 |--|--|--|
-| 5th April 2024 |  11:00 Am - 12:30 PM | 1 Hour|
+| 5th April 2024 |  11:00 Am - 12:30 PM | 1 hour 30 mins|
 
 
 ## Organized By
