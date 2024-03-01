@@ -12,7 +12,7 @@ Rs. 150/- per person
 | 06-04-24 | 9AM - 4PM |
 
 ## Rules
-- The tournament will follow a Knock-Out format, featuring Semi-Finals played over two legs, except for the tournament finals, which will be a one-off match.
+- The tournament will follow a knockout format, featuring semi-finals played over two legs, except for the tournament finals, which will be a one-off match.
 
 - The selection of football teams will be determined through a coin toss, with the winner choosing their desired team first.
 
