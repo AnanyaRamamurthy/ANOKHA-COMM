@@ -1,9 +1,5 @@
 ## Navigating Hardware Security
- Join us for an immersive workshop where traditional hardware meets cutting-edge security technology. Equip yourself with knowledge as we unravel the complexities of safeguarding digital systems against potential threats. 
-Through hands-on activities, real-world simulations, and expert insights, participants will decipher 
-the nuances of hardware security. Grab your curiosity and delve into a journey where the 
-foundations of technology converge with the imperative need for cyber resilience. This is your 
-gateway to understanding and mastering  hardware security in the ever-evolving cyber domain.
+Dive into a workshop where old-school hardware shakes hands with the latest in security tech. Get ready to pack your brain with knowledge as we dive deep into the world of keeping digital systems safe from the bad guys. We've got hands-on activities, real-life scenarios, and tips from experts to help you get the hang of hardware security. So, bring your curiosity and let's embark on this adventure where tech foundations meet the must-have of cyber safety. This is your chance to get up to speed and really nail hardware security in our constantly changing cyber landscape.
 
 ##  Speaker
 
