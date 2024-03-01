@@ -24,7 +24,7 @@ The ALGO-ML challenge awaits your genius!
 ## Registration
 
 - Registration fee: Rs. 200/- (2 members per team)
-- Limited spots available (15 teams only)
+- Limited spots are available (15 teams only).
 
 
 ## Event Schedule
@@ -36,9 +36,9 @@ The ALGO-ML challenge awaits your genius!
 
 ## Rules
 
-*  Team up with **2 members**.
+*  Team up with **two members**.
 
-* **Round 1** - 90 minutes ; **Round 2** - 180 minutes
+* **Round 1**: 90 minutes; **Round 2**: 180 minutes
 
 
 
