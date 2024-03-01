@@ -1,5 +1,5 @@
 # CodeBot 2.0
-Immerse yourself in the elegance of Codebot2.0, where teams of three refine Large Language Models with finesse. Master the art of choosing datasets and implementing code, crafting models tailored to specific needs. It's akin to customizing the brains of computer programs in a sophisticated yet understandable manner! Join us in this realm of refinement and innovation, enhancing your expertise in language modeling.
+Immerse yourself in the elegance of Codebot2.0, where teams of three refine Large Language Models with finesse. Master the art of choosing datasets and implementing code, crafting models tailored to specific needs. It customizes the brains of computer programs in a sophisticated yet understandable manner! Join us in this realm of refinement and innovation, enhancing your expertise in language modeling.
 
 ## Registration Fee
  Rs.300 per team
