@@ -21,4 +21,8 @@ Rs.40/-
 
  Rs. 500/-
 
+## Organised by
+
+Department of Social Work
+Student Coordinator:
 Sriram : 8075530529
