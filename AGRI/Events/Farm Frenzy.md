@@ -22,3 +22,6 @@ Rs. 100 per participant
 2<sup>nd </sup> Prize - Rs.  750
 
 3<sup>rd </sup> Prize - Rs. 500
+
+## Organised by
+School of Agricultural Sciences
