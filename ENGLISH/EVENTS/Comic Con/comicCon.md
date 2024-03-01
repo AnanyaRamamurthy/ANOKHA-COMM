@@ -1,7 +1,7 @@
 # Comic Con  
 
 ## Description:
-Comic Con, widely celebrated for its extravagant celebrations of pop culture, has taken an innovative twist by focusing on two unique attractions: face painting and elocution competitions. This specialized edition strips back the usual array of cosplays and merchandise stalls to create a more intimate, albeit vibrant, atmosphere. Participants have the opportunity to transform into their favorite characters through the art of face painting, showcasing the creativity and talent of artists who bring fantasies to life with exquisite detail and color. Meanwhile, the elocution competition adds a dynamic layer of engagement, inviting fans to embody the essence of iconic comic book heroes and villains through speech. This unique combination of visual and verbal art forms fosters a community spirit, encouraging attendees to connect over shared passions while experiencing the magic of Comic Con in a new light.
+Comic Con is shaking things up with a special edition that ditches the usual costumes for a focus on face painting and elocution competitions. Step into a more intimate, vibrant atmosphere where fans can transform into their favorite characters with stunning face paint art. Get ready for an exciting elocution competition where fans bring comic book heroes and villains to life through speech. It's a unique blend of visual and verbal art forms, creating a community vibe for everyone to connect over their shared love for pop culture in a whole new way.
 
 ## Objectives:
 To provide a platform for Comic universe admirers to represent their favorite characters and be rewarded for the best representation (through face painting along with a speaking session on the said character) 
