@@ -12,9 +12,9 @@ Join us for an exciting event where creativity meets engineering! Dive into the 
 | 06-04-24 | 11AM - 12PM  | Submission Day        | W-309 (AB1) |
 
 ## Rules:
-- Each team must consist of 5 members.
+- Each team must consist of five members.
 - Participants will receive materials on April 4th.
-- Three-day construction period is allocated from April 4th to 6th.
+- A three-day construction period is allocated from April 4th to 6th.
 - The bamboo buildings will be reviewed on April 6th.
 - Winners will be announced on the same day, April 6th.
 
