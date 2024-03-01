@@ -4,7 +4,7 @@
 # ALGO ML
   
 
-Calling all circuit-sculpting wizards, and AI-alchemists! Are you ready to unlock the hidden potential lurking within the intersection of algorithms and machine learning? Then ALGO-ML is your electrifying battleground!
+Calling all circuit-sculpting wizards and AI-alchemists! Are you ready to unlock the hidden potential lurking within the intersection of algorithms and machine learning? Then ALGO-ML is your electrifying battleground!
 The ALGO-ML challenge awaits your genius!
 
 **This event is perfect for:**
@@ -16,19 +16,16 @@ The ALGO-ML challenge awaits your genius!
   
   **Challenge Yourself in 2 Rounds:**
 
--   **Round 1: Brain Teasers:** Think fast and answer **5 challenging questions** related to algorithms and machine learning. Top teams advance based on their scores.
--   **Round 2: Coding Showdown:** Unleash your coding skills! Analyze a provided dataset and develop an algorithm to solve the given problem. The team with the **highest accuracy score wins!**
+- **Round 1: Brain Teasers:** Think fast and answer **five challenging questions** related to algorithms and machine learning. The top teams advance based on their scores.
+- **Round 2: Coding Showdown:** Unleash your coding skills! Analyze the provided dataset and develop an algorithm to solve the given problem. The team with the **highest accuracy score wins!**
   
 
 
 ## Registration
 
+- Registration fee: Rs. 200/- (2 members per team)
+- Limited spots available (15 teams only)
 
--   **Register for just ₹200 per team.** (2 Members per Team)
--   **Limited spots available (15 teams only)**
-
-
-  
 
 ## Event Schedule
 
@@ -38,8 +35,6 @@ The ALGO-ML challenge awaits your genius!
   
 
 ## Rules
-
-  
 
 *  Team up with **2 members**.
 
