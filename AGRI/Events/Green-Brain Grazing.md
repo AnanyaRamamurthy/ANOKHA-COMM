@@ -20,12 +20,12 @@ Rs. 200 per team
 - There are no pass questions, and the winners are determined by the team with the highest score. 
 
 **Round 2: Bioscope**
-- This round features 10 selected teams, and each team faces 5 questions, each carrying 2 points.
+- This round features 10 selected teams. Each team faces 5 questions. Each question carries 2 points.
 - Participants are presented with pictures, and they must identify a specific word represented by connecting two or more pictures within a given time limit.
 - No pass questions are allowed, and the winners are declared based on the highest score achieved by each team. 
 
 **Round 3: Karuto Cultivation** 
-- The final round involves 5 selected teams, with each team facing 5 questions, each worth 2 points.
+- The final round involves 5 selected teams. Each team faces 5 questions. Each question carries 2 points.
 - The round is based on the Japanese game Karuto, where one team member reads out a provided description, and the other team member must pick the appropriate card matching the description within the given time.
 - There are no pass questions, and the team with the highest score is declared the winner. 
 
