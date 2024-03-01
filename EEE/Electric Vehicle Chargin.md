@@ -1,8 +1,5 @@
 # Electric Vehicle Charging and Battery Management
 
-## Department
-Electrical and Electronics Engineering
-
 ## Description
 This workshop offers a comprehensive exploration of electric vehicle (EV) charging infrastructure, covering key aspects of design, implementation, and practical applications. Tailored for individuals interested in the growing field of electric mobility, it equips participants with essential knowledge for contributing to the development of EV charging solutions. 
 
@@ -38,10 +35,13 @@ By the end of the workshop, participants will:
 ## Registration
 Registration Fee: Rs. 800/-
 
-## Resource person
-Mr Karthikeyan Palanisamy
-Managing Directoe - Zion Charging
+## Resource Person
+Mr. Karthikeyan Palanisamy
+Managing Director: Zion Charging
+
+## Department
+Electrical and Electronics Engineering
 
 ## Contact Information
-- Kavin Chandhrru 9514399111
-- Sheetal Anand   8778742752
+- Kavin Chandhrru: 9514399111
+- Sheetal Anand: 8778742752
