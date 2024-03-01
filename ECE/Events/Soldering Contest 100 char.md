@@ -1,3 +1,3 @@
 ﻿# Soldering Contest
 
-Dive into the heat of competition at our **Soldering Challenge: Sparks of Precision.**
+Soldering race: Craft precision circuits against the clock, judged on speed, neatness, and excellence. Ready, set, solder!
