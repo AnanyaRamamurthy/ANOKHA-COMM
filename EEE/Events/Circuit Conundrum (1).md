@@ -3,7 +3,7 @@
 
 # CIRCUIT CONUNDRUM	
  
-Attention engineering masterminds and circuit sorcerers! Are you ready to conjure electrifying solutions and wrangle the power of current ? Prepare to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying challenge that will push your logic gates to the limit! Are you ready to answer the call of the current and become a CIRCUIT CONUNDRUM champion? The CIRCUIT CONUNDRUM awaits your brilliance!
+Attention engineering masterminds and circuit sorcerers! Are you ready to conjure electrifying solutions and wrangle the power of current? Prepare to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying challenge that will push your logic gates to the limit! Are you ready to answer the call of the current and become a CIRCUIT CONUNDRUM champion? The CIRCUIT CONUNDRUM awaits your brilliance!
 
 **Unleash your teamwork in Round 1:**
 
@@ -33,8 +33,8 @@ Attention engineering masterminds and circuit sorcerers! Are you ready to conjur
   ## Registration
 
 
--   **Register for just ₹300 per team.** (4 Members per Team)
--   **Limited spots available (15 teams only)**
+-   **Register for just ₹300 per team.** (4 members per team)
+-   **Limited spots are available (15 teams only)**
 
 ## Event Schedule
 
@@ -53,12 +53,12 @@ Attention engineering masterminds and circuit sorcerers! Are you ready to conjur
 -   **2nd Place:** ₹1000
 
 
-  ## Organized By
+  ## Department
 
 Department of Electrical and Electronics Engineering
 
 ## Contact Information
-- Nikhil 9095550737
-- Hemasri 9597681226
+- Nikhil: 9095550737
+- Hemasri: 9597681226
 
 
