@@ -22,6 +22,7 @@ In this one-of-a-kind event, participants will be given a theme the moment they 
 ## Prize Money
  Rs.500/- 
 
-##Organised by
+## Organised by
+
 Department of Social Works
 Student Coordinator: Athira - 8304928204
