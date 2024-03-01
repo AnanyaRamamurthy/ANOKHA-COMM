@@ -36,15 +36,14 @@
 ## Registration
 Rs. 1200 /-
 
-## Resource person
+## Resource Person
 Name: Mr Jayanth Balaji A
 
 Organisation: Senior Application Engineer at MathWorks. 
 
-## Organised by
+## Department
+Electronics and Electrical Engineering
 
-Department of Electronics and Electrical Engineering
-
-## Contact Information
+## Contact
 - Kavin Chandhrru: 9514399111
 - Kowsik S: 9843682217
