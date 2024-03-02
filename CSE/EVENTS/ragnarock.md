@@ -19,7 +19,6 @@ Cheating, exploiting glitches, or any form of unfair advantage is strictly prohi
 - Equipment:
 
 Participants are responsible for their own gaming devices, peripherals, and stable internet connections.
-
 All devices must comply with game-specific requirements.
 
 ## Event Schedule   
