@@ -6,7 +6,7 @@ Embark on this journey of problem solving and coding to test your understanding 
 
 
 ## Ragnarock
-Team up with trusted allies and step up to strategize and survive in the exhilarating event at Ragnarock!
+Team up with trusted allies and step up to strategize and survive in the exhilarating gaming event of Ragnarock!
 
 ## Web Craft
 Web Craft Quest: HTML, CSS, JavaScript, SVG - Unleash creativity in a thrilling coding adventure!
