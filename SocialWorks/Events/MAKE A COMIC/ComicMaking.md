@@ -1,6 +1,5 @@
 # Make Your Comic
-Calling all comic enthusiasts and aspiring artists! Get ready for an exhilarating challenge that will put your creativity to the test at our Comic Creation Challenge event. Prepare to unleash your imagination as you embark on a journey of spontaneous storytelling and artistic expression.
-In this one-of-a-kind event, participants will be given a theme the moment they step foot into the venue. With adrenaline pumping and minds racing, artists will have a limited time to conceptualize and create their own original comic masterpiece based on the theme provided.
+Calling all comic enthusiasts and aspiring artists! Get ready for an exhilarating challenge that will put your creativity to the test at our Comic Creation Challenge event. In this one-of-a-kind event, participants will be given a theme the moment they step foot into the venue. With adrenaline pumping and minds racing, artists will have a limited time to conceptualize and create their own original comic masterpiece based on the theme provided. Prepare to unleash your imagination as you embark on a journey of spontaneous storytelling and artistic expression!
 
 ## Registration Fee
 
