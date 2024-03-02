@@ -1,5 +1,5 @@
 # Poster Making - Event
-Express, Inspire, Create: Join the Poster Making Challenge at Anokha 2024, presented by the Social Work Department of Amrita Vishwa Vidyapeetham. With a theme provided at the venue, participants will have the opportunity to showcase their artistic talents on canvas. Embrace the challenge and let your creativity shine, as we celebrate the power of visual storytelling. Get ready to unleash your inner artist and create a masterpiece that will captivate and inspire. 
+Express, Inspire, Create! Join the Poster Making Challenge at Anokha 2024, presented by the Social Work Department of Amrita Vishwa Vidyapeetham. With a theme provided at the venue, participants will have the opportunity to showcase their artistic talents on canvas. Embrace the challenge and let your creativity shine, as we celebrate the power of visual storytelling. Get ready to unleash your inner artist and create a masterpiece that will captivate and inspire! 
 
 ## Registration Fee
 Rs.50/-
@@ -24,5 +24,4 @@ Rs. 500/-
 Department of Social Work
 
 Student Coordinator:
-
-Jyothilakshmi : 6238925722
+Jyothilakshmi - 6238925722
