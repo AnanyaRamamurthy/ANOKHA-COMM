@@ -1,13 +1,11 @@
 # Code Connect Challenge
 
-## Description
-Embark on a journey to showcase your coding prowess and tech expertise at the Code Connect Challenge. This competition spans four engaging rounds, each designed to test your proficiency in the expansive realm of computer science. From a coding quiz that explores various tech topics to a campus-wide treasure hunt challenging your code-cracking skills, participants will navigate real-world data structure challenges and delve into the intricacies of machine learning. Join this immersive challenge!
+Embark on a journey to showcase your coding prowess and tech expertise at the Code Connect Challenge. This competition spans four engaging rounds, each designed to test your proficiency in the expansive realm of computer science. From a coding quiz that explores various tech topics to a campus-wide treasure hunt challenging your code-cracking skills, participants will navigate real-world data structure challenges and delve into the intricacies of machine learning. Join this immersive !
 
 ## Registration 
 - Rs. 149/- per head
 
 ## Rules
-**Code Connect Challenge Rules:**
 
 **General Rules:**
 1. Each participating team must consist of a maximum of three members.
@@ -21,7 +19,8 @@ Embark on a journey to showcase your coding prowess and tech expertise at the Co
 
 **Round 2: Treasure Hunt**
 - Teams become code-cracking detectives in a campus-wide scavenger hunt.
-- Clues, presented as encrypted messages, lead to fundamental computer science concepts.
+- The race begins at a central point, with each team armed with their unique decryptor.
+- To advance, teams must successfully decode a series of encrypted messages, each related to fundamental computer science questions.
 - Deciphering each clue provides a QR code to the next location, with the first team to reach the final destination winning the round.
 
 **Round 3: Real World Data Structure Challenge**
@@ -46,5 +45,5 @@ Participate in the Code Connect Challenge, follow these rules, and showcase your
 - Second prize: Rs. 1250/-
 - Third prize: Rs. 750/-
 
-## Organized By
+## Organised By
 Department: Department of Computer Science Engineering
