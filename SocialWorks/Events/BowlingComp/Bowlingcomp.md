@@ -12,6 +12,7 @@ Rs.40/-
 | TBA | TBA |TBA |
  
 ## Rules
+- It is an individual event.
 - The first round consists of three attempts to hit the wicket.
 - Participants who successfully completed three attempts will be qualified to the second round.
 - The participants should hit the wicket in all four attempts.
@@ -24,5 +25,6 @@ Rs.40/-
 ## Organised by
 
 Department of Social Work
+
 Student Coordinator:
-Sriram : 8075530529
+Sriram - 8075530529
