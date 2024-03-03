@@ -1,0 +1,3 @@
+﻿## Immerse yourself in a dynamic learning opportunity at our Process and Control Automation Workshop, dedicated to SCADA, HMI, and VFD technologies! 
+
+Dive into interactive sessions and hands-on exercises tailored to empower you with the expertise to efficiently configure and optimize these systems. Whether you're a seasoned industry pro or just stepping into the field, this workshop provides invaluable insights and practical skills to elevate your proficiency in industrial automation. Seize the chance to broaden your horizons and stay at the forefront of the ever-evolving industrial terrain. Don't let this opportunity pass—embrace the future of automation with us!
