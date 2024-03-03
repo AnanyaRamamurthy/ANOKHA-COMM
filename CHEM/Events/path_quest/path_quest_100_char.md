@@ -1,3 +1,3 @@
 # Path Quest Challenge
 
-Path Quest challenges teams to showcase problem-solving and creativity in two thrilling rounds, testing ingenuity at every step.
+"Embark on Path Quest: Where teams solve real-world challenges with creativity and test their ingenuity at every step of the PFD!"
