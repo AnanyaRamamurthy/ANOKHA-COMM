@@ -5,6 +5,7 @@ Discover the transformative capabilities of IBM's revolutionary platform, WATSON
 
 ## Speaker
 Name: Ravi Kumar Srirangam
+
 Company: IBM
 
 ## Outcomes 
