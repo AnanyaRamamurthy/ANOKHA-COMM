@@ -23,7 +23,7 @@ Hands-on work on Ethereum platform or any other blockchain platform can be used.
 | xx-04-24 | TBD  | TBD     |
 
 ## Registration Fee
-18 AED/- per person
+Rs. 400/- per person
 
 ## Organized By
 Department of Computer Science and Engineering 
