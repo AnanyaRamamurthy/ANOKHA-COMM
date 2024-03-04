@@ -5,7 +5,7 @@ Get ready to test your scientific knowledge and wit at the Chem Cross Challenge!
 Rs. 150/-
 
 ## Event Schedule 
-| Date | Time | Content |
+| Date | Time | Venue |
 | --- | ---| ---|
 | TBA|TBA | TBA |
 
@@ -22,3 +22,12 @@ Rs. 150/-
 2nd prize – Rs. 750/-
 
 3rd prize – Rs. 500/-
+
+## Organised by:
+Department of Chemical Engineering and Materials Science
+
+Student Coordinators:
+
+Nandagovind T N - 8595126599
+
+Vasinthiya Tej A - 8072732261
