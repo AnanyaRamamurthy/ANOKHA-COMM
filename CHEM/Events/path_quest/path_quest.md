@@ -1,11 +1,11 @@
 # Path Quest Challenge
-Path Quest challenges teams of three students to showcase their problem-solving skills and creativity. With two thrilling rounds - Flow Craft and Triumph Trail - teams will have to craft solutions to real-world problems. From creating comprehensive process flow diagrams to devising innovative solutions, every step is a test of your ingenuity. Top teams advance to present their solutions to a panel of faculty judges, while others bid on proposed solutions for a chance to win. 
+Path Quest challenges teams of three students to showcase their problem-solving skills and creativity. With two thrilling rounds - Flow Craft and Triumph Trail - teams will have to craft solutions to real-world problems. From creating comprehensive process flow diagrams to devising innovative solutions, every step is a test of your ingenuity. Top teams advance to present their solutions to a panel of faculty judges, while others bid on proposed solutions for a chance to win. Gear up for an exhilarating adventure where innovation meets competition!
 
 ## Registration Fee
 Rs. 150/-
 
 ## Event Schedule 
-| Date | Time | Content |
+| Date | Time | Venue |
 | --- | ---| ---|
 | TBA|TBA | TBA |
 
@@ -24,4 +24,12 @@ Rs. 150/-
 2nd prize – Rs. 1000/-
 
 3rd prize – Rs. 750/-
+
+## Organised by:
+Department of Chemical Engineering and Materials Science
+
+Student Coordinators:
+
+- Nandagovind T N - 8595126599
+- Vasinthiya Tej A - 8072732261
 
