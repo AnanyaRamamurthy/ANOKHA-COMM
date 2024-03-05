@@ -1,11 +1,10 @@
 ﻿# Micro Mouse Contest
 
-Join the fun at the 'Micro Mouse Contest,' where small wonders take center stage! In this thrilling competition, participants and their miniature robotic marvels compete to navigate a complex maze with unmatched speed and accuracy. The game requires cleverly designed autonomous robots, each no larger than a small mouse, to solve a maze challenge without any manual control from the player.
-The goal is pretty straight forward too! Reach the destination in the shortest time possible. But don't be fooled, speed is not all you'd need here. Strategic thinking is key! 
-Before the race begins, each micro mouse undergoes meticulous checks to ensure compliance with event specifications and rules. Judges evaluate each entry based on factors such as speed, efficiency, and the ability to navigate the maze with precision. See you at the Maze for the **Micro Mouse Contest !**
+Join the fun at the 'Micro Mouse Contest,' where small wonders take center stage! In this thrilling competition, participants and their miniature robotic marvels compete to navigate a complex maze with unmatched speed and accuracy. The game requires cleverly designed autonomous robots, each no larger than a small mouse, to solve a maze challenge without any manual control from the player. The goal? To reach
+the destination in the shortest time possible, showcasing not only speed but also strategic decision-making. Before the race begins, each micro mouse undergoes meticulous checks to ensure compliance with event specifications and rules. Judges evaluate each entry based on factors such as speed, efficiency, and the ability to navigate the maze with precision. See you at the Maze for the **Micro Mouse Contest !**
 
 ## Registration fee
-Registration fee of **Rs. 500** per team.
+Rs. 500/- per team
 
 
 ## Event Schedule   
