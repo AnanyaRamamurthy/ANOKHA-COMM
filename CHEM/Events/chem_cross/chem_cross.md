@@ -7,7 +7,7 @@ Rs. 150/-
 ## Event Schedule 
 | Date | Time | Venue |
 | --- | ---| ---|
-| TBA|TBA | TBA |
+| 04-04-24|09:30AM to 4:30PM| AB2 - C401,C402,C403 |
 
 ## Rules
 -   Mobile phones are strictly prohibited during the rounds.
