@@ -12,14 +12,15 @@ Register for Rs. 315 /- (individual or team not specified)
 TBA
 
 ## Rules
-- Teams of two should make the glider within the time limit and fly test it.
-- The event consists of two rounds, and gliders will be ranked based on the distance they fly.
-- A wind vane will be arranged so the participants can adjust the direction of release accordingly for maximum range.
-- Design ideas can be thought of beforehand, but templates with measurements cannot be brought to the event.
-- Taking help from the internet (YouTube) during the event isn't permitted.
-- Gliders should be made with the materials provided; improvisations can be done.
-- The judges' decision is final in cases of discrepancies or conflicts.
-- To determine the winners, two rounds of flying will be conducted. This ensures fair competition and provides an opportunity for teams to learn from their initial attempts and make improvements in the subsequent rounds. The gliders will be judged based on the distance flown, rewarding teams that can achieve impressive distances with their glider designs.
+- Each team, comprising two members, must construct a glider within the designated time limit.
+- The competition consists of two rounds, with gliders evaluated based on the distance they achieve during flight.
+- A wind vane will be provided to enable participants to adjust the release direction of the glider for optimal range.
+- While premeditated design concepts are permitted, physical templates containing precise measurements are prohibited from being brought to the event.
+- Participants are prohibited from accessing external resources, including online platforms such as YouTube, for assistance DURING the event.
+- Gliders must be crafted exclusively from the materials provided, although improvisations are permissible.
+- Participants stand to win prize money, with the victor claiming a grand prize of Rs 1250, while the runner-up will be awarded Rs 850.
+- In the event of discrepancies or conflicts, the decision of the judge shall be deemed final.
+
 
 ## Prize Money
 - First Place: Rs. 2100/- (and food stall coupons)
