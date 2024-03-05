@@ -23,9 +23,11 @@ complexity with which the task is completed.
 - Engaging in any unfair conduct will lead to immediate disqualification.
 
 ## Prizes
-1<sup>st </sup> Prize - Rs. 2500
+1<sup>st </sup> Prize - Rs. 2500/-
 
-2<sup>nd </sup> Prize - Rs.  1000
+2<sup>nd </sup> Prize - Rs.  1000/-
+
+Certificates will be awarded to both participants and winners.
 
 ## Organised by
 Department of Electronics and Communication Engineering
