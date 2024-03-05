@@ -3,7 +3,8 @@ The workshop provides a comprehensive introduction to the fundamental principles
   
 ##  Speaker
 - Dr. Udaya Bhaskar Reddy Ragula
-- Amrita Vishwa Vidyapeetham
+- Dr. Udaya joined as a faculty at Amrita in 2011. He finished his Ph. D. from Florida USA in 2010. Prior to obtaining his doctoral degree, Dr. Udaya worked as a Research Specialist at AKZO NOBEL Coatings, Bangalore, India. He worked on projects funded by Department of Defense (DoD), Department of Energy (DoE) USA. During his doctoral studies, he also worked as a consultant for RENTECH Clean Energy Solutions, Colorado, USA for separating sub-micron catalyst particles from wax-catalyst slurry. Dr. Udaya has expertise in Reaction Engineering (Especially microreactor design
+and fabrication), Solid-Fluid Separations, Process Modeling, Simulation and Control. He has two Patents on Microchannel Reactors. He also Designed, Modeled and Simulated a DYNAMIC Settler for RENTECH.
 
 
 ## Outcomes
@@ -18,10 +19,14 @@ The workshop provides a comprehensive introduction to the fundamental principles
 Rs. 500/-
 
 ## Event Schedule
-| Date | Time | Duration
+| Date | Time | Venue |
 | --- | ---| --- |
-| TBD| TBD | TBD |
+| TBD| TBD | AB II - IT Lab |
  
 ## Organized By
 Department of Chemical Engineering
+
+Student Coordinators: 
+- Prasad Prathibha - 9491550825
+- V Sugesan - 8248958935
 
