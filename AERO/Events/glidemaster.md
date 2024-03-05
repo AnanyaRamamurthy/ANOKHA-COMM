@@ -18,9 +18,9 @@ TBA
 - While premeditated design concepts are permitted, physical templates containing precise measurements are prohibited from being brought to the event.
 - Participants are prohibited from accessing external resources, including online platforms such as YouTube, for assistance DURING the event.
 - Gliders must be crafted exclusively from the materials provided, although improvisations are permissible.
-- Participants stand to win prize money, with the victor claiming a grand prize of Rs 1250, while the runner-up will be awarded Rs 850.
 - In the event of discrepancies or conflicts, the decision of the judge shall be deemed final.
 
 
 ## Prize Money
-- First Place: Rs. 2100/- (and food stall coupons)
+- First Prize: Rs 1250
+- Runner-Up: Rs 850.
