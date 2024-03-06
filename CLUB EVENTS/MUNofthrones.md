@@ -16,8 +16,14 @@
 *  Critical Evaluation of Arguments
 
 
-## Registration Fee
+## Registration 
 Rs.150/- per person
+Participant Count: 40
+
+## Prize Money
+1st place- Rs. 1000
+2nd place- Rs. 500
+1st place- Rs.500 (if no one is a clear winner)
 
 ## Event Schedule
 
