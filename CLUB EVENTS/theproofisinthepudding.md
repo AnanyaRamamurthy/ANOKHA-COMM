@@ -33,6 +33,9 @@ familiarize the participants with the format of the debate, how to present an ar
 ## Registration Fee
 Rs.250/- per person
 
+## Prize Money
+Prize Pool of Rs. 2500
+
 ## Event Schedule
 
 | Date | Time | Duration |
