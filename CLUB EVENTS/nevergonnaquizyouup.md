@@ -8,6 +8,9 @@ Quizkrieg, the official quiz club of Amrita, in collaboration with Multiverse Qu
 ## Registration Fee
 Rs.150/- per person
 
+## Prize Money
+1st place- Rs. 2500 2nd place- Rs. 1500 3rd place- Rs. 1000
+
 ## Event Schedule
 
 | Date | Time | Duration |
