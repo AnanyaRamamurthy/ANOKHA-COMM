@@ -1,21 +1,31 @@
-# <Name>
+# Do It with Duet: Duet AI, Your Partner in Innovation!
 
 ## Description
 Immerse yourself in an enriching workshop experience crafted in two distinct segments. The first half is dedicated to an insightful exploration of Generative AI, providing a comprehensive understanding of its principles and hands-on applications. The second half focuses on the intriguing realm of Duet AI, a 2024 sensation in AI collaboration. Delve into the intricacies of this groundbreaking technology, gaining practical insights and fostering a deeper appreciation for the forefront of artificial intelligence innovation.
 
 ## Objectives
-
+- Explore the principles and applications of Generative AI.
+- Gain practical insights into Duet AI and its collaborative capabilities.
+- Foster a deeper understanding of the innovative advancements in artificial intelligence.
 
 ## Outcomes
-
+- Acquire a comprehensive understanding of Generative AI.
+- Gain hands-on experience with Duet AI, exploring its applications.
+- Develop insights into the potential impact of AI collaboration on various industries.
 
 ## Participant Engagement
-
+- Interactive sessions exploring Generative AI and Duet AI applications.
+- Hands-on labs for practical learning experiences.
+- Real-world examples showcasing the impact of AI collaboration.
+- Networking opportunities with like-minded individuals.
 
 ## Duration
 7 hours (1 Day)
 
 ## Event Schedule
+| Date     | Time | Content |
+| -------- | ---- | ------- |
+| TBD | 10AM - 5PM  | TBD     |
 
 
 ## Registration
@@ -26,4 +36,4 @@ We are honored to welcome Mr. Kiran S Raj, an esteemed alumnus who graduated wit
 
 
 ## Organised by
-Intel IOT Club
+Intel IOT Club and Google Developer Students Club
