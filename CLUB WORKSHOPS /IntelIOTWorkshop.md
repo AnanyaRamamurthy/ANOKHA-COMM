@@ -20,12 +20,12 @@ Immerse yourself in an enriching workshop experience crafted in two distinct seg
 - Networking opportunities with like-minded individuals.
 
 ## Duration
-7 hours (1 Day)
+10 hours (2 days)
 
 ## Event Schedule
 | Date     | Time | Content |
 | -------- | ---- | ------- |
-| TBD | 10AM - 5PM  | TBD     |
+| TBD | TBD  | TBD  |
 
 
 ## Registration
