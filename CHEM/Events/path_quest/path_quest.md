@@ -7,7 +7,7 @@ Rs. 150/-
 ## Event Schedule 
 | Date | Time | Venue |
 | --- | ---| ---|
-| 05-04-24|09:30AM to 4:30PM | AB2 - C401, C402, C403 |
+| 05-04-24|09:30AM to 4:30PM | TBA |
 
 ## Rules
 -   The event comprises two rounds: the Selection Round - Flow Craft, and the Final Round - Triumph Trail.  A panel of judges will evaluate submissions in both rounds to ensure fairness and impartiality.
