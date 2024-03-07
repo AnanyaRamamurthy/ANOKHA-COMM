@@ -19,7 +19,7 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 
 | Date | Time | Venue |
 |--|--|--|
-| TBD | TBD  | TBD|
+| 4th April, 2024 | 1:30 pm to 4:30 pm  | TBD|
 
   
 ## Rules
@@ -28,7 +28,7 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
   **Become the Circuit and Quest Champion in 2 Rounds:**
 
 -   **Round 1: Quiz:** Think fast and answer **25 challenging questions** related to circuits. The top 25% of teams will only make it to round 2.
--   **Round 2: Treasure Hunt:** Become a super sleuth! Use QR codes to find the clues to complete the last circuit in MATLAB. The team with the **most reliable** circuit takes home all the glory! 
+-   **Round 2: Treasure Hunt:** Become a detective extraordinaire! Use QR codes to find the clues to complete the last circuit in MATLAB. The team with the **most reliable** circuit takes home all the glory! 
 
 ## Prize Money
 - 1st Place: Rs. 1500/-
