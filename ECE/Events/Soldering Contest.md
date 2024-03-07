@@ -6,9 +6,9 @@ Unleash your soldering skills on a thrilling journey to craft flawless electrica
 Rs. 100/- per individual
 
 ## Event Schedule   
-| Date     | Time | Venue |
-| -------- | ---- | ------- |
-| 06-04-24 | 09:00AM - 11:30AM | ECE Lab   |
+| Date     | Time | Venue | Duration |
+| -------- | ---- | ------- | ------ |
+| TBA | TBA| TBA  | 2.5 Hours |
 
 ## Rules
 - It's an individual participation challenge.
@@ -31,3 +31,7 @@ attempt the challenge.
 
 ## Organised by
 Department of Electronics and Communication Engineering
+
+For any queries, Contact:
+Harshini M - 9884245441
+Sri Abhishek Kulkarni - 7989387517
