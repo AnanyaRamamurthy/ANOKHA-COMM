@@ -33,5 +33,5 @@ attempt the challenge.
 Department of Electronics and Communication Engineering
 
 For any queries, Contact:
-Harshini M - 9884245441
-Sri Abhishek Kulkarni - 7989387517
+- Harshini M - 9884245441
+- Sri Abhishek Kulkarni - 7989387517
