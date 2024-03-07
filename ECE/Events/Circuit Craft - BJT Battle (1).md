@@ -8,7 +8,7 @@ Registration fee of **Rs. 150** per team
 ## Event Schedule   
 | Date     | Time | Venue |
 | -------- | ---- | ------- |
-| 04-04-24 | 9:30AM - 12:00PM  | AB2 (A101, A103) |
+| TBA | TBA | TBA |
 
 ## Rules and Guidelines
 - Maximum team size of **3**.
