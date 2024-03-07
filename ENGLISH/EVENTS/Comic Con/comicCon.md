@@ -7,17 +7,15 @@ Comic Con is shaking things up with a special edition that ditches the usual cos
 To provide a platform for Comic Universe admirers to represent their favourite characters and be rewarded for the best representation (through face painting along with a speaking session on the said character).
 
 ## Outcomes:
-To provide a platform for the exploration and mingling of comic enthusiasts, regardless of their genre. The winner of the competition would receive a cash prize, which includes a refund of their registration fee as well.
-
+To provide a platform for the exploration and mingling of comic enthusiasts, regardless of their genre. The winner of the competition would receive a cash prize.
 ## Registration:
-- Registration Fee: Rs. 200/-
+- Registration Fee: Rs. 250/-
 
 ## Event Schedule   
-| Date     | Time | Content |
+| Date     | Time | Venue |
 | -------- | ---- | ------- |
-| 04-04-24 | TBD  | TBD     |
-| 05-04-24 | TBD  | TBD     |
-| 06-04-24 | TBD  | TBD     | 
+| 4th April, 2024 | 11:00 am to 12:30 pm  | TBD     |
+
 
 ## Prize Money  
 - First prize: Rs. ?/-
@@ -26,3 +24,7 @@ To provide a platform for the exploration and mingling of comic enthusiasts, reg
 ## Organized By
 
 Department of English and Humanities 
+
+## Contact Information
+- Ananya Ajay - 6238289174
+- Gopika Nambissan - 9778215175
