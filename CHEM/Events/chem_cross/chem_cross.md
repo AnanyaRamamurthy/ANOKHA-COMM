@@ -2,12 +2,12 @@
 Get ready to test your scientific knowledge and wit at the Chem Cross Challenge! Teams of three will dive into various science-and-technology based crossword battles, racing against the clock for one-word solutions. Strategize, flip bottles, throw darts, and act out clues during intermission games to earn crucial bonus points and extend your puzzle-solving time. The ultimate champions will have to master accuracy, speed, and teamwork to clinch victory. Join the exciting fray where brains, strategy, and laughter merge in the ultimate science showdown!
 
 ## Registration Fee
-Rs. 150/-
+Rs. 100/-
 
 ## Event Schedule 
 | Date | Time | Venue |
 | --- | ---| ---|
-| 04-04-24|09:30AM to 4:30PM| AB2 - C401,C402,C403 |
+| 04-04-24|09:30AM to 4:30PM| TBA |
 
 ## Rules
 -   Mobile phones are strictly prohibited during the rounds.
