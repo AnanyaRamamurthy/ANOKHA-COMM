@@ -6,9 +6,9 @@
 Registration fee of **Rs. 150** per team
 
 ## Event Schedule   
-| Date     | Time | Content |
+| Date     | Time | Venue | Duration |
 | -------- | ---- | ------- |
-| 05-04-24 |  9:00AM - 11:30AM | VLSI PG Lab(Round 1), D301(Round 2) |
+| TBA |  TBA | TBA | 2.5 Hours |
 
 ## Rules
 - A team will consist of 3 members.
@@ -25,3 +25,7 @@ round.
 
 ## Organised by
 Department of Electronics and Communication Engineering
+
+For any queries, Contact:
+- Harshini M - 9884245441
+- Sri Abhishek Kulkarni - 7989387517
