@@ -30,13 +30,13 @@ Be prepared to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying ch
 
 
 -   **Registration fee: Rs. 300/- per team.** (4 members per team)
--   **Limited spots are available (15 teams only).**
+-   **Limited spots are available.**
 
 ## Event Schedule
 
-| Date | Time | Venue |
-|--|--|--|
-| TBD  |  TBD | TBD|
+| Date | Time | Venue | Duration |
+|--|--|--|--|
+| 5th April, 2024  | 1:30 pm  | TBD| 5 Hours |
   
 
   
@@ -48,8 +48,7 @@ Be prepared to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying ch
 -   **1st Place:** ₹1500
 -   **2nd Place:** ₹1000
 
-
-  ## Department
+## Department
 
 Department of Electrical and Electronics Engineering
 
