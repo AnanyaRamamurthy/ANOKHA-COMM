@@ -7,7 +7,7 @@ Registration fee of **Rs. 150** per team
 
 ## Event Schedule   
 | Date     | Time | Venue | Duration |
-| -------- | ---- | ------- |
+| -------- | ---- | ------- | ------ |
 | TBA |  TBA | TBA | 2.5 Hours |
 
 ## Rules
