@@ -52,4 +52,6 @@ final.
 
 ## Organised by
 Department of Electronics and Communication Engineering
+For any queries, Contact:
+
 
