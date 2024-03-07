@@ -4,13 +4,13 @@ Join the fun at the 'Micro Mouse Contest,' where small wonders take center stage
 the destination in the shortest time possible, showcasing not only speed but also strategic decision-making. Before the race begins, each micro mouse undergoes meticulous checks to ensure compliance with event specifications and rules. Judges evaluate each entry based on factors such as speed, efficiency, and the ability to navigate the maze with precision. See you at the Maze for the **Micro Mouse Contest !**
 
 ## Registration fee
-Rs. 500/- per team
+Rs. 650/- per team
 
 
 ## Event Schedule   
-| Date     | Time | Venue |
-| -------- | ---- | ------- |
-| 04-04-24 | 01:00pm - 03:30pm  | AB-2   |
+| Date     | Time | Venue | Duration |
+| -------- | ---- | ------- | ------- |
+| TBA | TBA  | TBA  | 3 hours |
 
 ## Rules & Guidelines
 - Team can have a maximum of **5** members.
@@ -46,9 +46,10 @@ disqualification.
 final.
 
 ## Prizes
-1<sup>st </sup> Prize - Rs. 3000
+1<sup>st </sup> Prize - Rs. 7000
 
-2<sup>nd </sup> Prize - Rs.  1500
+2<sup>nd </sup> Prize - Rs.  3000
 
 ## Organised by
 Department of Electronics and Communication Engineering
+
