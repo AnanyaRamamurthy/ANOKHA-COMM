@@ -14,38 +14,24 @@ Prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where b
 -   Design a **circuit that outputs the encoded binary representation**.
 -   Showcase your logic mastery and compete for the top prize!
 
-## EVENT DETAILS
-
-
-
--   **Team size:** 3 members
--   **Registration fee:** ₹250 per team.
--   **Limited spots available:** 10 teams only.
--   **Round 1 duration:** 90 minutes
--   **Round 2 duration:** 90 minutes
-
-
-  
+## Registration 
+- **Registration Fees:** ₹250 per team
+- **Team size:** 3 members
+- **Limited spots available**
 
 ## Event Schedule
 
 | Date | Time | Venue |
 |--|--|--|
-| TBD |  TBD | TBD|
+| 4th April, 2024 |  9:30 am to 12:30 pm | TBD|
 
   
-
-  
-
 ## Prize Money
-
-  
-**Top Prizes Await:**
 
 -    **1st Place:** ₹1100
 -    **2nd Place:** ₹600
 
-## Department
+## Organised by
 
 Department of Electrical and Electronics Engineering
 
