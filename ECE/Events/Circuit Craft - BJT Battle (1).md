@@ -6,9 +6,9 @@ Step into the world of electronic brilliance with the BJT Challenge – where in
 Registration fee of **Rs. 150** per team
 
 ## Event Schedule   
-| Date     | Time | Venue |
-| -------- | ---- | ------- |
-| TBA | TBA | TBA |
+| Date     | Time | Venue | Duration |
+| -------- | ---- | ------- | ------ |
+| TBA | TBA | TBA | 2.5 hours |
 
 ## Rules and Guidelines
 - Maximum team size of **3**.
@@ -31,3 +31,7 @@ Certificates will be awarded to both participants and winners.
 
 ## Organised by
 Department of Electronics and Communication Engineering
+
+For any queries, Contact:
+- Harshini M - 9884245441
+- Sri Abhishek Kulkarni - 7989387517
