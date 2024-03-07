@@ -24,14 +24,14 @@ The ALGO-ML challenge awaits your genius!
 ## Registration
 
 - Registration fee: Rs. 200/- (2 members per team)
-- Limited spots are available (15 teams only).
+- Limited spots are available 
 
 
 ## Event Schedule
 
 | Date | Time | Venue |
 |--|--|--|
-| 4th April | TBD  | TBD|
+| 5th April | 9:30 am to 12:30 am  | TBD|
   
 
 ## Rules
