@@ -2,8 +2,13 @@
 
 Embark on a journey to showcase your coding prowess and tech expertise at the Code Connect Challenge. This competition spans four engaging rounds, each designed to test your proficiency in the expansive realm of computer science. From a coding quiz that explores various tech topics to a campus-wide treasure hunt challenging your code-cracking skills, participants will navigate real-world data structure challenges and delve into the intricacies of machine learning. Join this immersive !
 
-## Registration 
+## Registration Fee
 - Rs. 149/- per head
+
+## Event Schedule   
+| Date     | Time | Venue       |
+| -------- | ---- | ----------- |
+| 06-04-24 | TBD  | C-104, AB-3 |
 
 ## Rules
 
@@ -35,10 +40,7 @@ Embark on a journey to showcase your coding prowess and tech expertise at the Co
 
 Participate in the Code Connect Challenge, follow these rules, and showcase your coding excellence to emerge as the ultimate champion!
 
-## Event Schedule   
-| Date     | Time | Content |
-| -------- | ---- | ------- |
-| xx-04-24 | TBD  | TBD     |
+
 
 ## Prize money
 - First prize: Rs. 2500/-
@@ -46,4 +48,4 @@ Participate in the Code Connect Challenge, follow these rules, and showcase your
 - Third prize: Rs. 750/-
 
 ## Organised By
-Department: Department of Computer Science Engineering
+The Department of Computer Science Engineering
