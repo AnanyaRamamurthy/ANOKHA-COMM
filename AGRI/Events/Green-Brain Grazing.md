@@ -2,12 +2,13 @@
 Green Brain Grazing is a memory and cognition competition designed to engage participants in various challenging rounds, testing their ability to recall and connect information. The event is structured into three rounds, each with its unique format.  From arranging vegetables, decoding picture puzzles to mastering Karuto, it's a rollercoaster of cognitive challenges. Join us for an event that challenges the mind and sparks excitement!
 
 ## Registration fee
-Rs. 200 per team 
+Rs. 100 per team 
 
 ## Event Schedule
-| Date | Time | 
-| --- | ---| 
-| TBA| TBA |
+| Date | Time | Venue | Duration |
+| --- | ---| --- | --- |
+| 04-04-2024 | 10:00 am - 12:00 pm  | TBA | 2 hours|
+| 04-04-2024 | 2:00 pm - 4:00 pm   | TBA | 2 hours|
 
 ## Rules
 - Each team must consist of 2 members.
@@ -38,6 +39,9 @@ Rs. 200 per team
 
 ## Organised by
 School of Agricultural Sciences
+
+Student Coordinator:
+
 
 
 
