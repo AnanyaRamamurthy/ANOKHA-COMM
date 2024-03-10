@@ -8,7 +8,7 @@ Rs.50/-
 
 | Date | Time | Venue | Duration |
 |--|--|--|--|
-| 04-04-2024 | 10:30 am - 11:00 am | Classroom,E-Block,AB1 | 1 hour |
+| 04-04-2024 | 10:30 am - 11:00 am | TBA | 1 hour |
 
 ## Rules
 - The poster should be made in A4 sheets.
