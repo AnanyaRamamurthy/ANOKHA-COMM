@@ -8,7 +8,7 @@ In the essence of life lies a mantra: eat, sleep, play football! Step into the w
 ## Event Schedule 
 | Date | Time | Venue | Duration |
 |--|--|--|--|
-| 05-04-2024 |  10am - 12pm | Main Ground | 2 hrs |
+| 05-04-2024 |  10am - 12pm | TBA | 2 hrs |
 
 ## Rules
 
