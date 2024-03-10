@@ -7,9 +7,9 @@ Calling all comic enthusiasts and aspiring artists! Get ready for an exhilaratin
 
 ## Event Schedule 
 
-| Date | Time | Venue |
-|--|--|--|
-| TBA | TBA |TBA |
+| Date | Time | Venue | Duration |
+|--|--|--|--|
+| 04-04-2024 | 2:00 pm - 3:00 pm | Classroom , E-block ,AB1 | 1 hour |
 
 ## Rules
 - The cartoon should be made in A4 sheets.
