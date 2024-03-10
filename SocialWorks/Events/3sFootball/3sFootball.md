@@ -6,9 +6,9 @@ In the essence of life lies a mantra: eat, sleep, play football! Step into the w
  Rs.350 per team
 
 ## Event Schedule 
-| Date | Time | Venue |
-|--|--|--|
-| TBA |  TBA | TBA |
+| Date | Time | Venue | Duration |
+|--|--|--|--|
+| 05-04-2024 |  10am - 12pm | Main Ground | 2 hrs |
 
 ## Rules
 
