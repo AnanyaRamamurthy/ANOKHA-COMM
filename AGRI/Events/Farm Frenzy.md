@@ -5,9 +5,9 @@ Welcome to Farm Frenzy, where players embark on an adventurous journey as imagin
 Rs. 100 per participant
 
 ## Event Schedule
-| Date | Time | 
-| --- | ---| 
-| TBA| TBA |
+| Date | Time | Venue | Duration |
+| --- | ---| --- | --- |
+| 05-04-2024 | 10:00 am - 4:00 pm | TBA | 1 day |
 
 ## Rules
 - Individual Game: Each participant operates independently, making strategic decisions to optimize their farming practices and maximize yields. 
@@ -25,3 +25,5 @@ Rs. 100 per participant
 
 ## Organised by
 School of Agricultural Sciences
+
+
