@@ -4,9 +4,9 @@ Calling all student innovators! Dive into the Junkyard Challenge, where you'll t
 ## Registration Fee 
 ₹600/- per team
 ## Event Schedule 
-| Date | Time | Venue|
- | --- | ---| ---|
-  | TBA| TBA | TBA|
+| Date | Time | Venue| Duration |
+ | --- | ---| ---| --- |
+  | TBA| TBA | TBA| 2 days|
 ## Rules and Regulations 
 - Each team will have 4 members. 
 ## Prize Money 
