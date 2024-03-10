@@ -30,4 +30,5 @@ Gear up for an adrenaline-fueled challenge presented by the Mechanical Engineeri
 Department of Mechanical Engineering
 
 Student coordinator:
+
 Penugonda Sumanth - 7382636096
