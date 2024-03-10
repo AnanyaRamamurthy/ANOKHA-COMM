@@ -6,9 +6,9 @@ Rs.50/-
 
 ## Event Schedule 
 
-| Date | Time | Venue |
-|--|--|--|
-| TBA | TBA |TBA |
+| Date | Time | Venue | Duration |
+|--|--|--|--|
+| 04-04-2024 | 10:30 am - 11:00 am | Classroom,E-Block,AB1 | 1 hour |
 
 ## Rules
 - The poster should be made in A4 sheets.
