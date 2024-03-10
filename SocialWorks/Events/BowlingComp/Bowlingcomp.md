@@ -9,7 +9,7 @@ Rs.40/-
 
 | Date | Time | Venue | Duration |
 |--|--|--|--|
-| 05-04-2024 | 2:30 pm - 4:30 pm | Main Ground | 2 hours |
+| 05-04-2024 | 2:30 pm - 4:30 pm | TBA | 2 hours |
  
 ## Rules
 - It is an individual event.
