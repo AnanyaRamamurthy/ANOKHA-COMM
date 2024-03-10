@@ -7,9 +7,9 @@ Rs.40/-
 
 ## Event Schedule 
 
-| Date | Time | Venue |
-|--|--|--|
-| TBA | TBA |TBA |
+| Date | Time | Venue | Duration |
+|--|--|--|--|
+| 05-04-2024 | 2:30 pm - 4:30 pm | Main Ground | 2 hours |
  
 ## Rules
 - It is an individual event.
