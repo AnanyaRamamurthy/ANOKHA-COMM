@@ -16,7 +16,8 @@ Calling all student innovators! Dive into the Junkyard Challenge, where you'll t
 ## Organised by 
 Department of Mechanical Engineering
 
- Student Coordinator:
+ Student Coordinator: 
+ 
  Penugonda Sumanth - 7382636096
 
 
