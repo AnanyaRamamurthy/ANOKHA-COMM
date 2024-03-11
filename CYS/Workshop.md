@@ -3,7 +3,9 @@ Dive into a workshop where old-school hardware shakes hands with the latest in s
 
 ##  Speaker
 
-**Ms. Varshini** has work experience of over four years in different cyber security 
+**Ms. Varshini P**
+**Organization: Wabtec**
+Ms. Varshini has a work experience of over four years in different cyber security 
 domains including implementation and standardization of existing processes, vulnerability 
 assessment of web applications, API, mobile applications, network infrastructure, AI/ML 
 algorithms, hardware, firmware, BLE, and Wi-Fi communication. She has vast experience in the security 
@@ -17,23 +19,19 @@ This workshop promises a distinctive and enjoyable experience for participants,
 designed to foster teamwork and elevate problem-solving skills. Engage in hands-on 
 activities, simulations, and in-depth discussions as you delve into the realm of Hardware Security.
 
-## Participant Engagement
-
-TBD
 
 ## Registration Fee
 Rs.  100/-
 
 ## Event Schedule
-| Date | Time | Duration
-| --- | ---| --- |
-| 05-04-2024| 2 PM | 2 hours |
+| Date | Time | Duration | Venue |
+| --- | ---| --- | --- |
+| TBD| TBD | 2 hours | TBD |
  
 ## Organized By
-Department of Cyber Security
+The Department of Cyber Security
 
-For any queries, Contact:
-
+## Contact
 Suganth Sarvesh S 
 
 Workshop Lead, Cyber Security Department 
