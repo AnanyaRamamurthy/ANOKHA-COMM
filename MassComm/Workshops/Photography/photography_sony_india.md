@@ -18,13 +18,13 @@ Discover various aspects and latest trends in photography with guidance from Son
 * Q&A sections. 
 
 ## Registration Fee
-Free
+Rs. 100/-
 
 ## Event Schedule
 
 | Date | Time | Duration | Venue |
 | --- | ---| ---|---|
-|05-04-2024| TBD | 4 hours | TBD |
+|TBD| TBD | 4 hours | TBD |
 
 ## Organized By
 Department of Mass Communication
