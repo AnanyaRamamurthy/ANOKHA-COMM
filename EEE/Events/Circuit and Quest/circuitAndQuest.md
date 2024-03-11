@@ -24,10 +24,8 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 
   
 ## Rules
-- A team must consist of 4 members.
 
-  
-  **Become the Circuit and Quest Champion in 2 Rounds:**
+   **Become the Circuit and Quest Champion in 2 Rounds:**
 
 -   **Round 1: Quiz:** Think fast and answer **25 challenging questions** related to circuits. The top 25% of teams will only make it to round 2.
 -   **Round 2: Treasure Hunt:** Become a detective extraordinaire! Use QR codes to find the clues to complete the last circuit in MATLAB. The team with the **most reliable** circuit takes home all the glory! 
