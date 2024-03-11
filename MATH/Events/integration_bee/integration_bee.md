@@ -6,9 +6,8 @@ Rs. 100/- per person
 ## Event Schedule   
 | Date     | Time |
 | -------- | ---- |
-| 04-04-24 | TBA  |
-| 05-04-24 | TBA  |
-| 06-04-24 | TBA  |
+| 04-04-24 | 10AM - 4PM  |
+| 05-04-24 | 10AM - 4PM  |
 
 # Rules
 ## Prelims: DAY-1
