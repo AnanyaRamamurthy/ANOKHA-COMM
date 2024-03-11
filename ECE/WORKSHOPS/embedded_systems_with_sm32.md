@@ -46,8 +46,8 @@ Rs.1200/- per person
 
 | Date | Time | Duration | Venue |
 | --- | ---| ---|---|
-|04-04-2024|10AM TO 1PM – SESSION 1, 2 PM TO 4.30 PM – SESSION 2 | 5.5 hours|TBD|
-|05-04-2024|10AM TO 1PM – SESSION 1, 2 PM TO 4.30 PM – SESSION 2 | 5.5 hours|TBD|
+|TBD|TBD | 5.5 hours|TBD|
+|TBD|TBD| 5.5 hours|TBD|
 
 ## Organized By
 Department of Electronics and Communication Engineering
