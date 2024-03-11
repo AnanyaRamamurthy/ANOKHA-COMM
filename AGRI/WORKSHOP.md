@@ -7,7 +7,7 @@ The workshop will emphasize hands-on learning, providing participants with pract
 
 
 ## Speaker
-Mr. S.R. Sunadraman
+Mr. S.R. Sundararaman
 
 Renowned award-winning organic farmer
 
