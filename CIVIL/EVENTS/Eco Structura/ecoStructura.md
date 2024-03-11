@@ -8,8 +8,8 @@ Join us for an exciting event where creativity meets engineering! Dive into the 
 ## Event Schedule:
 | Date    | Time | Content               | Venue | 
 | ------- | ---- | --------------------- | ----------------- |
-| 04-04-24 | 11AM - 12PM  | Material Distribution | Construction materials Laboratory |
-| 06-04-24 | 11AM - 12PM  | Submission Day        | W-309 (AB1) |
+| TBD | TBD  | Material Distribution | TBD |
+| TBD | TBD  | Submission Day        | TBD |
 
 ## Rules:
 - Each team must consist of five members.
