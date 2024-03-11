@@ -3,7 +3,7 @@
 Unleash the beast in your team's robotic car in this high energy clash of the champions of the miniature tracks. In the electrifying TechTrack Challenge, futuristic robots, skillfully maneuvered by cutting-edge microcontrollers, race down an exciting course. Only the toughest make it to the checkered flag!
 
 ## Registration fee
-Registration fee of **Rs. 400** per team
+Rs. 400/- per team
 
 
 ## Event Schedule   
