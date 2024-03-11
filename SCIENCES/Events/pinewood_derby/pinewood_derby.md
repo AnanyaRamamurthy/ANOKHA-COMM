@@ -1,13 +1,13 @@
 # Pinewood Derby
- It's the ultimate racing extravaganza where creativity meets speed on our gravity-assisted racetrack. Design and race your  mini pinewood cars, then watch in awe as they zoom down the track, showcasing their aerodynamic power. With thrilling battles for the winning title and exciting cash prizes , this is an event you won't want to miss. So, rev up your engines and join us for a day packed with excitement and competitive fun!
+ It's the ultimate racing extravaganza where creativity meets speed on our gravity-assisted racetrack. Design and race your  mini pinewood cars, then watch in awe as they zoom down the track, showcasing their aerodynamic power. With thrilling battles for the winning title and exciting cash prizes , this is an event you won't want to miss. Rev up your engines and join us for a day packed with excitement and competitive fun!
  
 ## Registration Fee
 Rs. 550/- per team
 
 ## Event Schedule 
-| Date | Time | 
-| --- | ---| 
-| TBA| TBA |
+| Date | Time | Venue |
+| --- | ---| --- |
+| TBD| TBD | TBD |
 
 ## Rules
 - Each team must consist of 2 or 3 participants.
