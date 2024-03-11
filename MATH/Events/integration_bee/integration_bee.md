@@ -4,10 +4,10 @@ Step up to the challenge and showcase your integration mastery! Our two-day comp
 Rs. 100/- per person
 
 ## Event Schedule   
-| Date     | Time |
-| -------- | ---- |
-| 04-04-24 | 10AM - 4PM  |
-| 05-04-24 | 10AM - 4PM  |
+| Date     | Time | venue |
+| -------- | ---- | --- |
+| TBD | TBD  | TBD |
+
 
 # Rules
 ## Prelims: DAY-1
