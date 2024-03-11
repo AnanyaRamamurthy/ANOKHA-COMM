@@ -26,11 +26,13 @@ Embark on an intellectual journey with the Path Tracking Workshop, designed to i
 Rs. 400/-
 
 ## Event Schedule
-| Date | Time | 
-| --- | ---| 
-| 04, 05, 06 April 2024| 9 AM to 3 PM | 
+| Date | Time | Duration | 
+| --- | ---|  ---|
+| TBD|TBD | 2 Days
 
 ## Organized By
 Department of Mechanical Engineering
 
 For any queries, Contact:
+
+
