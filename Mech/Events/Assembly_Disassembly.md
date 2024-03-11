@@ -16,7 +16,7 @@ Gear up for an adrenaline-fueled challenge presented by the Mechanical Engineeri
 ## Event Schedule
 | Date | Time | Venue | Duration |
 | --- | ---| --- | --- |
-| TBA| 11 AM - 2 PM |TBA | 3 hrs |
+| TBA| TBA |TBA | 3 hrs |
 
 ## Rules and Regulations
 - A team will consist of 4 members.
