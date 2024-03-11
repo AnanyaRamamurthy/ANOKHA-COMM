@@ -6,10 +6,10 @@ Dive into the world of coding with TypoThrill!  Join us for two days of fun and 
 Rs. 249/- per team
 
 ## Event Schedule   
-| Date     | Time | Content |
+| Date     | Time | Venue | Duration |
 | -------- | ---- | ------- |
-| xx-04-24 | TBD  | TBD     |
-| xx-04-24 | TBD  | TBD     |
+| TBD | TBD  | TBD     | 2 Days |
+
 
 ## Rules 
 - TypoThrill is a two-day coding challenge open to participants of all skill levels.
@@ -34,3 +34,8 @@ Rs. 249/- per team
 
 ## Organised by
 The Department of Computer Science and Engineering
+
+Event coordinators
+- Yellina Sribhargav - 6300057149
+- Jaswanth - 9849994698
+
