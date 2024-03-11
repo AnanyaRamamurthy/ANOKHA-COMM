@@ -6,14 +6,14 @@ Embark on a journey to showcase your coding prowess and tech expertise at the Co
 - Rs. 149/- per head
 
 ## Event Schedule   
-| Date     | Time | Venue       |
-| -------- | ---- | ----------- |
-| 06-04-24 | TBD  | C-104, AB-3 |
+| Date     | Time | Venue       | Duration |
+| -------- | ---- | ----------- | ---- |
+| TBD | TBD  | TBD | 1 Day |
 
 ## Rules
 
 **General Rules:**
-1. Each participating team must consist of a maximum of three members.
+1. This event is for individual participants.
 2. Participants must adhere to fair play and sportsmanship throughout the competition.
 3. Any form of plagiarism or use of unauthorized resources is strictly prohibited.
 
@@ -49,3 +49,7 @@ Participate in the Code Connect Challenge, follow these rules, and showcase your
 
 ## Organised By
 The Department of Computer Science Engineering
+
+Event coordinators
+- Yellina Sribhargav - 6300057149
+- Jaswanth - 9849994698
