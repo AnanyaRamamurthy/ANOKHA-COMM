@@ -8,16 +8,16 @@ Rs.50/-
 
 | Date | Time | Venue | Duration |
 |--|--|--|--|
-| 04-04-2024 | 10:30 am - 11:00 am | TBA | 1 hour |
+| TBA | TBA | TBA | 1 hour |
 
 ## Rules
+- This event is for individual participants.
 - The poster should be made in A4 sheets.
 - The participants should carry all the required materials for the competition.
 - The participants will be given a time of 60 minutes to complete the poster.
 
 ## Prize Money
-Rs. 500/-
-
+- First prize : Rs. 500/-
 
 ## Organised by
 
