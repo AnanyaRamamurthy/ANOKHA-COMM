@@ -4,9 +4,9 @@
  The Lifting of Buildings Workshop is an immersive event designed to explore advanced techniques and methodologies involved in the elevation of structures. Participants will delve into topics such as foundation strengthening, hydraulic lifting technologies, and structural reinforcement. Insights into the engineering intricacies and safety protocols associated with building lifting projects will be shared. Diverse case studies will be analysed to highlight challenges and successful strategies in building elevation projects. Whether you're a construction professional, engineer, or enthusiast, this workshop promises a comprehensive understanding of the challenges and solutions in the dynamic realm of building elevation. 
 
 ## Speaker
-Name: Ms. Roopa
+Name: Prof. K. Divakar	 
 
-Company: Microsoft
+Institution:  Department of Civil Engineering, Coimbatore Institute of Technology 
 
 ## Objectives
 - To deepen the participants’ understanding of structural engineering, foundation modifications and cutting edge lifting technologies.  
