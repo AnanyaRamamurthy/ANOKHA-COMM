@@ -25,7 +25,7 @@ Rs. 100 /- per head
 ## Event Schedule
 | Date | Time | Duration |
 |--|--|--|
-| 5th April 2024 |  11:00 Am - 12:30 PM | 1 hour 30 mins|
+| TBD | TBD | 1 hour |
 
 
 ## Organized By
