@@ -7,7 +7,7 @@ Join the Design Artistry Challenge where the panel assigns a theme to participan
 ## Event Schedule 
 | Date | Time | Venue |
 |--|--|--|
-| 4th April, 2024| TBD | TBD |
+| 6th April, 2024| 10:30AM - 12:30PM | A402, AB3 |
 
 ## Rules
 1)Participants must be in teams of 2.
