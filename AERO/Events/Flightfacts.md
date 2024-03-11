@@ -5,11 +5,14 @@ Flight Facts is an incredibly exciting and engaging trivia competition that is r
 
 
 ## Registration 
-- Rs. 200 /- (individual or team not specified)
+- Rs. 200 /- 
 
 
 ## Event Schedule 
-TBA
+## Event Schedule 
+| Date | Time | Venue | Duration |
+| ---- | ---- | ---- | ---- |
+| TBD | TBD | TBD | 4 Hours |
 
 ## Rules
 - Each team must consist of 2 members.
@@ -37,6 +40,8 @@ TBA
 
 ## Organised by
 
-The department of AEROSPACE ENGINEERING 
+The department of Aerospace Engineering
 
 For any queries, contact: 
+- Aditya TR - 9361770145
+- Varun K -  70109 87363
