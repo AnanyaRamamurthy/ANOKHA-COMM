@@ -20,7 +20,7 @@ Do you want to embark on a thrilling adventure that blends tradition with the cu
 
 ## Rules and Regulations
 
-* 1-3 members in a team.  
+* Maximum 3 members in a team.  
 * Every team should have their own unique team’s name.  
 * Single Round event.  
 * Only individual registrations are allowed; team members will be finalized before the event starts.
