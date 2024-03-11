@@ -10,6 +10,7 @@ Rs. 100/- per person
 
 
 # Rules
+- This is an individual event.
 ## Prelims: DAY-1
 
 - The prelims consist of integration-based questions with varying difficulties and scores according to them.
