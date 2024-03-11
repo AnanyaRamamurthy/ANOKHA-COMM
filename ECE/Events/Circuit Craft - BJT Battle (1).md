@@ -11,7 +11,7 @@ Registration fee of **Rs. 150** per team
 | TBA | TBA | TBA | 2.5 hours |
 
 ## Rules and Guidelines
-- Maximum team size of **3**.
+- Each team must consist of 3 members.
 - Participants must bring their own laptops with Spice software for simulating circuits in Round 2.
 - Boys are required to have neatly tucked-in shirts, while girls should have their hair neatly tied up.
 - Participants must avoid clothing that may become entangled in circuits. It is mandatory to wear securely laced shoes with rubber soles.
