@@ -3,12 +3,12 @@
 **Get ready for a day of digital adventure with Digi Quiz!** Engage in a **knowledge showdown** across **two rounds** filled with mind-bending questions from the world of digital electronics. Clear the first online round and brace yourself for the **lightning-fast finale**. Join us to decode the mysteries of circuits together!
 
 ## Registration fee
-Registration fee of **Rs. 150** per team
+Rs. 150/- per team
 
 ## Event Schedule   
 | Date     | Time | Venue | Duration |
 | -------- | ---- | ------- | ------ |
-| TBA |  TBA | TBA | 2.5 Hours |
+| TBD |  TBD | TBD | 2.5 Hours |
 
 ## Rules
 - A team will consist of 3 members.
@@ -19,9 +19,9 @@ round.
 - Engaging in any unfair conduct will lead to immediate disqualification.
 
 ## Prizes
-1<sup>st </sup> Prize - Rs. 2500
+1<sup>st </sup> Prize - Rs. 2,500
 
-2<sup>nd </sup> Prize - Rs.  1500
+2<sup>nd </sup> Prize - Rs.  1,500
 
 ## Organised by
 Department of Electronics and Communication Engineering
