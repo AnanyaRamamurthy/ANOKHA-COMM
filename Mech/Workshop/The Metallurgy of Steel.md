@@ -16,13 +16,13 @@ This workshop will provide an interactive session with the participants on the m
 
 ## Registration Fee
 
-Rs. 300/-
+Rs. 800/-
 
 ## Event Schedule
 
-| Date | Time | 
-| --- | ---| 
-| 6th April 2020 | 9:30 am to 4:30 pm | 
+| Date | Time |  Duration |
+| --- | ---| ---| 
+| TBD | TBD | 1 Day 
 
 ## Organized By
 
