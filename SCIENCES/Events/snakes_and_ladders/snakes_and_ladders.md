@@ -5,9 +5,9 @@ Do you aspire to take a short but fascinating journey through the realms of scie
 Rs. 50/- per person
 
 ## Event Schedule 
-| Date | Time | 
-| --- | ---| 
-| TBA| TBA |
+| Date | Time | Venue | Duration |
+| --- | ---| --- | --- |
+| TBD| TBD | TBD | 10 Hours |
 
 ## Prize
 - 1st prize – Rs. 200/-
