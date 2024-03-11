@@ -1,12 +1,12 @@
 # Blockchain Application in Industries
 
 ## Description
-Explore the real-world applications of blockchain technology across various industries, from finance to supply chain management, in this insightful discussion. Discover how blockchain revolutionises traditional processes, enhances security, and fosters transparency in today's business landscape.
+This workshop explores real-world applications of blockchain technology across various industries, highlighting its impact on processes like finance and supply chain management. Participants will gain insights into how blockchain enhances security and transparency in business. By the end, attendees should be able to develop applications using smart contracts, engaging in hands-on activities on Ethereum or other blockchain platforms
 
 ## Speaker
-Name: Not yet confirmed
+Name(s): Mahima Lolla and Darshan Jain (Alumni)
 
-Company: Not yet confirmed
+Company: Oracle
 
 ## Objectives
 To provide an in-depth understanding of blockchain application, security aspects and practical use cases associated with Ethereum using smart contract languages like Solidity and Vyper. 
@@ -20,10 +20,16 @@ Hands-on work on Ethereum platform or any other blockchain platform can be used.
 ## Event Schedule   
 | Date     | Time | Duration |
 | -------- | ---- | ------- |
-| xx-04-24 | TBD  | TBD     |
+| 05-04-24 | TBD  | TBD     |
 
 ## Registration Fee
-Rs. 400/- per person
+Rs. 800/- per person
 
 ## Organized By
 Department of Computer Science and Engineering 
+
+For further details, contact:
+
+Yellina Sribhargav - 6300057149
+
+Sri Haran - 8939284909
