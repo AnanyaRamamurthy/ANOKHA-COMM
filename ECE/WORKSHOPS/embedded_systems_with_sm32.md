@@ -46,8 +46,8 @@ Rs.1200/- per person
 
 | Date | Time | Duration | Venue |
 | --- | ---| ---|---|
-|TBD|TBD | 5.5 hours|TBD|
-|TBD|TBD| 5.5 hours|TBD|
+|TBD|TBD | 1 day|TBD|
+|TBD|TBD| 1 day|TBD|
 
 ## Organized By
 Department of Electronics and Communication Engineering
