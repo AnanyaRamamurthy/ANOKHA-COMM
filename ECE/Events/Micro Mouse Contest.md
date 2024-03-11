@@ -9,7 +9,7 @@ Rs. 650/- per team
 ## Event Schedule   
 | Date     | Time | Venue | Duration |
 | -------- | ---- | ------- | ------- |
-| TBA | TBA  | TBA  | 3 hours |
+| TBD | TBD  | TBD  | 3 hours |
 
 ## Rules & Guidelines
 - Team can have **4** or **5** members.
