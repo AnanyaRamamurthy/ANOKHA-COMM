@@ -7,7 +7,7 @@ Rs. 100 per participant
 ## Event Schedule
 | Date | Time | Venue | Duration |
 | --- | ---| --- | --- |
-| 05-04-2024 | 10:00 am - 4:00 pm | TBA | 1 day |
+| TBA| TBA | TBA | 1 day |
 
 ## Rules
 - Individual Game: Each participant operates independently, making strategic decisions to optimize their farming practices and maximize yields. 
@@ -25,5 +25,10 @@ Rs. 100 per participant
 
 ## Organised by
 School of Agricultural Sciences
+
+Student Coordinators:
+- Mehaa S - 9047362323
+- Ajay Praveen V - 8940486750
+
 
 
