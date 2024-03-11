@@ -24,16 +24,15 @@ By the end of the workshop, participants will:
 - Appreciate the significance of reliability and sustainability in the development of electric vehicle charging infrastructure. 
 
 ## Duration 
-1 day
-3-4 hours
+3 Hours
 
 ## Event Schedule   
 | Date     | Time | Content |
 | -------- | ---- | ------- |
-| xx-04-24 | TBD  | TBD     |
+| TBD | TBD  | TBD     |
 
 ## Registration
-Registration Fee: Rs. 800/-
+Registration Fee: Rs. 350/-
 
 ## Resource Person
 Mr. Karthikeyan Palanisamy
