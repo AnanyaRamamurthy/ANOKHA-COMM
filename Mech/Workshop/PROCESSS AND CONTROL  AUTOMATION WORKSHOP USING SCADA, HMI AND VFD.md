@@ -20,13 +20,13 @@ The workshop fosters engagement through interactive discussions, group activitie
 
 ## Registration Fee
 
-Rs. 600/-
+Rs. 1200/-
 
 ## Event Schedule
 
 | Date | Time | Duration |
 | --- | ---| --------- |
-| April 4,5,6 | 9 AM - 3PM | 3 days |
+| TBD |TBD | 2 days |
 
 ## Organized By
 
