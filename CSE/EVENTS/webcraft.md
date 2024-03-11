@@ -21,3 +21,7 @@ Get ready for Web Craft, a thrilling one-day coding extravaganza hosted by the D
 
 ## Organised by
 The Department of Computer Science and Engineering
+
+Event coordinators
+- Yellina Sribhargav - 6300057149
+- Jaswanth - 9849994698
