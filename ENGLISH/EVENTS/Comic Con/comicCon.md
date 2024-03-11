@@ -11,10 +11,13 @@ To provide a platform for the exploration and mingling of comic enthusiasts, reg
 ## Registration:
 - Registration Fee: Rs. 250/-
 
+## Rules
+- This event is for individual participants.
+
 ## Event Schedule   
-| Date     | Time | Venue |
-| -------- | ---- | ------- |
-| 4th April, 2024 | 11:00 am to 12:30 pm  | TBD     |
+| Date     | Time | Venue | Duration |
+| -------- | ---- | ------- | ---- |
+| TBD| TBD | TBD     | 1.5 Hours |
 
 
 ## Prize Money  
