@@ -1,12 +1,12 @@
 # Kubernetes
   
 ## Description
-This workshop provides a comprehensive introduction to Kubernetes, covering its architecture, key components, and practical applications in container orchestration.
+The workshop will provide an in-depth introduction to its architecture, pivotal components, and practical applications in container orchestration. Participants will acquire hands-on experience in fundamental containerization, delving into tools like K9s or Helm. By the conclusion, attendees will be adept at establishing and configuring a fundamental Kubernetes cluster, deploying applications, efficiently managing resources, and adeptly troubleshooting common issues.
 
 ## Speaker
-Name: Not yet confirmed
+Name: Ms. Roopa
 
-Company: Not yet confirmed `
+Company: Microsoft
 
 ## Objectives
 To provide a practical, hands-on experience guiding participants to understand the fundamentals of containerization and its role in modern software development. Explore best tools: K9s or Helm.
@@ -28,8 +28,13 @@ Interactive sessions, hands-on labs, and Q&A sessions will ensure active partici
 
 | Date       | Time | Duration |
 | ---------- | ---- | -------- |
-| 04-04-2024 | TBD  | TBD      |
+| 06-04-2024 | TBD  | TBD      |
 
 
 ## Organized By
 Department of Computer Science and Engineering 
+
+For further details, contact:
+Yellina Sribhargav - 6300057149
+
+Sri Haran - 8939284909
