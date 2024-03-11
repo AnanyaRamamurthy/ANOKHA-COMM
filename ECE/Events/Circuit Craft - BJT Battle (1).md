@@ -3,12 +3,12 @@
 Step into the world of electronic brilliance with the BJT Challenge – where innovation flows through every circuit! Round 1 kicks off with the Rapid Fire Crossword, an exciting blend of education and entertainment. Solve an electronic-themed crossword while racing against the clock! In Round 2, BJT Trouble, participants become circuit investigators, fixing issues in a circuit with BJT transistors. Equipped with SPICE software, they diagnose and rectify the circuit within a tight time frame, merging theory with hands-on expertise. Participants are expected to bring their own laptops for simulations.
 
 ## Registration fee
-Registration fee of **Rs. 150** per team
+Rs. 150/- per team
 
 ## Event Schedule   
 | Date     | Time | Venue | Duration |
 | -------- | ---- | ------- | ------ |
-| TBA | TBA | TBA | 2.5 hours |
+| TBD | TBD | TBD | 2.5 hours |
 
 ## Rules and Guidelines
 - Each team must consist of 3 members.
