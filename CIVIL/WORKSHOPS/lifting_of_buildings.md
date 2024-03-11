@@ -30,7 +30,7 @@ Active participation in analyzing real-world case studies, fostering dynamic dis
 
 | Date       | Time | Duration |
 | ---------- | ---- | -------- |
-| 05-04-2024 | 11:30 AM to 12:30 PM    | 1 hour |
+| TBD | TBD    | 1 hour |
 
 
 ## Organized By
