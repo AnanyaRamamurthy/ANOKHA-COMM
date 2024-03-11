@@ -1,15 +1,13 @@
-# FIFA '22 Tournament
+# Ragnarok FIFA '22 Tournament
 Step onto the virtual pitch and dive into the excitement of FIFA '22! With controllers at the ready and the stage set for a showdown, get ready for an electrifying battle that'll crown the ultimate FIFA champion. It doesn't matter whether you're a seasoned pro or a casual gamer, as this promises to be an event brimming with competitive action. With skills on full display and the prestigious title waiting to be claimed, this tournament is more than just a mere showdown. So, grab your controller, bring your A-game, and let the games begin!
 
 ## Registration Fee
 Rs. 150/- per person
 
 ## Event Schedule   
-| Date     | Time      |
-| -------- | --------- |
-| 04-04-24 | 9AM - 4PM |
-| 05-04-24 | 9AM - 4PM |
-| 06-04-24 | 9AM - 4PM |
+| Date     | Time      | Venue |
+| -------- | --------- | --- |
+| TBD | TBD | TBD |
 
 ## Rules
 - The tournament will follow a knockout format, featuring semi-finals played over two legs, except for the tournament finals, which will be a one-off match.
