@@ -21,7 +21,7 @@ Rs. 500/-
 ## Event Schedule
 | Date | Time | Venue |
 | --- | ---| --- |
-| TBD| TBD | AB II - IT Lab |
+| TBD| TBD | TBD |
  
 ## Organized By
 Department of Chemical Engineering
