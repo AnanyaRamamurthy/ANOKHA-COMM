@@ -56,5 +56,7 @@ Rs.1200/- per person
 Department of Electronics and Communication Engineering
 
 For any queries, Contact:
+
 Shivamanikkavasakam S - 9363198612
+
 Guru Prasad S K - 7305674440
