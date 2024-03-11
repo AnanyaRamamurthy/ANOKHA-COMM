@@ -8,11 +8,11 @@ In the essence of life lies a mantra: eat, sleep, play football! Step into the w
 ## Event Schedule 
 | Date | Time | Venue | Duration |
 |--|--|--|--|
-| 05-04-2024 |  10am - 12pm | TBA | 2 hrs |
+| TBA |  TBA | TBA | 2 hrs |
 
 ## Rules
 
-- Five is the maximum number of players on a team; three players will be on the field at a time.
+- Each team must consist of 5 members. 3 players will be on the field at a time.
 - All players in a team must be registered in the registration form before the tournament begins.
 - All FIFA rules apply with a few exceptions which will be notified to the players by the on-field referee.
 - Sportsmanship: 
