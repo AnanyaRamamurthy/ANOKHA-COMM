@@ -27,8 +27,8 @@ Rs.1200/- per person
 
 | Date | Time | Duration (per session) | Venue |
 | --- | ---| ---|---|
-|04-04-2024 (2 Sessions) | TBD | 3 hours |TBD|
-|05-04-2024 (1 Session)| TBD | 3 hours |TBD|
+|TBD | TBD | 3 hours |TBD|
+|TBD| TBD | 3 hours |TBD|
 
 ## Organized By
 Department of Electronics and Communication Engineering
