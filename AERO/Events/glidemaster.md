@@ -28,3 +28,10 @@ Register for Rs. 315 /-
 ## Prize Money
 - First Prize: Rs 1250
 - Second Prize: Rs 850
+
+## Organised by
+- The department of Aerospace Engineering
+
+For any queries, contact: 
+- Aditya TR - 9361770145
+- Varun K -  70109 87363
