@@ -19,9 +19,9 @@ round.
 - Engaging in any unfair conduct will lead to immediate disqualification.
 
 ## Prizes
-1<sup>st </sup> Prize - Rs. 2,500
+1<sup>st </sup> Prize - Rs. 2500
 
-2<sup>nd </sup> Prize - Rs.  1,500
+2<sup>nd </sup> Prize - Rs.  1500
 
 ## Organised by
 Department of Electronics and Communication Engineering
