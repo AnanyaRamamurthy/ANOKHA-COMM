@@ -10,10 +10,10 @@ Embark on a thrilling cyber odyssey at our exclusive Jeopardy-style Capture The 
 
 ## Registration Fee
 
- - ₹ 300/-
+₹ 300/-
   
 ## Event Schedule
-| Date | Time | Di=uration |
+| Date | Time | Duration |
 | --- | ---| --- |
 | TBD| TBD | 12 Hours |
 
@@ -51,6 +51,6 @@ Embark on a thrilling cyber odyssey at our exclusive Jeopardy-style Capture The 
 Department: TIFAC-CORE in Cyber Security
 
 Event Coordinators:
-- Lakshmi Narayan P, 9840650312
-- Sree Sharvesh S S, 6374204647
+- Lakshmi Narayan P: 9840650312
+- Sree Sharvesh S S: 6374204647
 
