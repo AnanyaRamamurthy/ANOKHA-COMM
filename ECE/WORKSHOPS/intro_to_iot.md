@@ -13,7 +13,7 @@ Company: Volvo
 Company:Volvo  
 
 ## Objectives
-The key concepts will be covered include introduction and evolution of IoT, introduction to the Raspberry Pi Hardware and its importance, introduction to associated peripherals, importance of IoT projects in real life, popular and useful IoT projects in practice, concept of IoT Access Technologies, areaa of application: Smart cities and smart grids, Sensors and Actuators, Edge and Fog.
+The key concepts that will be covered include introduction and evolution of IoT, introduction to the Raspberry Pi Hardware and its importance, introduction to associated peripherals, importance of IoT projects in real life, popular and useful IoT projects in practice, concept of IoT Access Technologies, areas of application: smart cities and smart grids, sensors and actuators, edge and fog.
 
 ## Outcomes 
 * Participants will understand the importance of different peripheral devices and their interfacing to RPI board.
