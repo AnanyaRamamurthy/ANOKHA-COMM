@@ -1,12 +1,7 @@
 # The Art and Craft of Film Preservation 
   
 ## Description
-Embark on a thrilling journey through film preservation: unravel the secrets of identifying, repairing, and restoring cinematic gems. Dive deep into 35mm and 16mm films, gaining invaluable insights and practical skills to safeguard these treasures. Engage in hands-on conservation techniques and experience the magic of cinema with captivating screenings on vintage projectors.
-
-## Speaker
-Name: Mr. Johnson Rajkumar
-
-Company: Manipur State Film Archive
+Embark on a thrilling journey through film preservation: unravel the secrets of identifying, repairing, and restoring cinematic gems. Dive deep into 35mm and 16mm films, gaining invaluable insights and practical skills to safeguard these treasures as participants witness 4 shows, each spanning 40 minutes. Engage in hands-on conservation techniques and experience the magic of cinema with captivating screenings on vintage projectors.
 
 ## Objectives
 Explore industry best practices covering Film Identification, meticulous Film Repair techniques, and the intricate process of restoration.
@@ -19,7 +14,7 @@ Explore industry best practices covering Film Identification, meticulous Film Re
 * Screening of a captivating 16mm short documentary in old projector.
 
 ## Registration Fee
-Rs. 500/-
+Rs. 70/-
 
 ## Event Schedule
 
