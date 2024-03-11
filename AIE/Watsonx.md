@@ -15,14 +15,13 @@ Participants will gain insights into how WATSONX can drive innovation and effici
 Engage participants through hands-on exercises and demonstrations to reinforce learning objectives.
 
 ## Registration Fee
-Rs.150/- per person
+Rs. 1200/- per person
 
 ## Event Schedule
 
 | Date | Time | Duration |
 | --- | ---| ---|
-|05th April|  |5-6 hours |
-|06th April |
+| TBD | TBD | 2 days |
 
 ## Organized By
 School of Artificial Intelligence 
