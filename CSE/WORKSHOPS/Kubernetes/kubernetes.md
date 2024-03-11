@@ -35,6 +35,7 @@ Interactive sessions, hands-on labs, and Q&A sessions will ensure active partici
 Department of Computer Science and Engineering 
 
 For further details, contact:
+
 Yellina Sribhargav - 6300057149
 
 Sri Haran - 8939284909
