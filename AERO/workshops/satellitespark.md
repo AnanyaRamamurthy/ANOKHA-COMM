@@ -31,11 +31,9 @@ The three-day NanoSat Design Workshop is a hands-on event designed to provide pa
 18 hours (3-day event) 
  
 ## Event Schedule   
-| Date     | Time | Content |
-| -------- | ---- | ------- |
-| 04-04-24 | TBD  | TBD     |
-| 05-04-24 | TBD  | TBD     |
-| 06-04-24 | TBD  | TBD     |
+| Date     | Time | Content | Duration |
+| -------- | ---- | ------- | -------- |
+| xx-04-24 | TBD  | TBD     | TBD      |
 
 ## Registration
 Rs 1870 /-
@@ -47,4 +45,4 @@ Organisation: Jet Aerospace Group of Companies
 
 ## Organised by
 
-The department of Aerospace Engineering
+The Department of Aerospace Engineering
