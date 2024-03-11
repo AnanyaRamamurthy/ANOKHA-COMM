@@ -40,7 +40,7 @@ Rs. 100 per team
 ## Organised by
 School of Agricultural Sciences
 
-Student Coordinator:
+Student Coordinators:
 - Mehaa S - 9047362323
 - Ajay Praveen V - 8940486750
 
