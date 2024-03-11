@@ -36,7 +36,9 @@ Do you want to embark on a thrilling adventure that blends tradition with the cu
 ## Organized By
 Department: TIFAC-CORE in Cyber Security
 
-Event Coordinator: Lakshmi Narayan P, 9840650312 
+Event Coordinator: 
+
+Lakshmi Narayan P: 9840650312 
 
 
 
