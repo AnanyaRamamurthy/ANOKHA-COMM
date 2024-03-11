@@ -7,8 +7,8 @@ Rs. 100 per team
 ## Event Schedule
 | Date | Time | Venue | Duration |
 | --- | ---| --- | --- |
-| 04-04-2024 | 10:00 am - 12:00 pm  | TBA | 2 hours|
-| 04-04-2024 | 2:00 pm - 4:00 pm   | TBA | 2 hours|
+| TBA | TBA | TBA | 4 Hours|
+
 
 ## Rules
 - Each team must consist of 2 members.
@@ -40,7 +40,10 @@ Rs. 100 per team
 ## Organised by
 School of Agricultural Sciences
 
-Student Coordinator:
+- Student Coordinator:
+- Mehaa S - 9047362323
+- Ajay Praveen V - 8940486750
+
 
 
 
