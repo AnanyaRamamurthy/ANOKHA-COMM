@@ -7,15 +7,14 @@ Join us to explore the vibrant world of photography with Sony India's expert gui
 Team of Sony India  
 
 ## Objectives
-Explore the different aspects and latest trends in Photography with the guidance of Professional team from Sony India. As an Industry leading Mirrorless camera manufacture, they will be using their latest camera technologies to showcase the current trends and capabilities of Photography. 
+Discover various aspects and latest trends in photography with guidance from Sony India's professional team. As a leading mirrorless camera manufacturer, they'll showcase current trends and capabilities using their latest technologies.
  
-
 ## Outcomes 
-* The participants will get to know the current challenges, trends and to develop their artistic creativity. 
+* The participants will get to know the current challenges and trends in photography and develop their artistic creativity. 
 * Certificate from Sony. 
   
 ## Participant Engagement 
-* Hands on training and demo sections using latest Sony mirrorless cameras. 
+* Hands on training and demo sections using the latest Sony mirrorless cameras. 
 * Q&A sections. 
 
 ## Registration Fee
