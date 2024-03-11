@@ -26,7 +26,7 @@ Institution:  NIT Calicut
 - Interactive sessions on corrosion mechanism and prevention techniques 
 
 - Case study analysis to apply learned concepts in real world scenarios
-- 
+  
 ## Registration Fee
 ₹250/- per person
 
