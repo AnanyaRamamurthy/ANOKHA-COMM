@@ -4,6 +4,13 @@
 ## Description
 The three-day NanoSat Design Workshop is a hands-on event designed to provide participants with a comprehensive understanding of NanoSat satellite technology. Through practical sessions, participants will learn the physics behind CubeSats, delve into the design process, engage in fabrication, and explore simulation techniques, ultimately gaining the skills needed to design, build, and simulate their own NanoSat prototypes. 
 
+
+## Resource person
+Name: Ms. Krithiga RS
+
+Organisation: Jet Aerospace Group of Companies
+
+
 ## Objectives
 - To provide strong foundation on how to Design and Analysis of a NanoSat right from scratch. 
 
@@ -27,21 +34,14 @@ The three-day NanoSat Design Workshop is a hands-on event designed to provide pa
 
 - Immersive Learning through Advanced Simulation and Testing Of Nanosat. 
  
-## Duration
-18 hours (3-day event) 
- 
+
 ## Event Schedule   
 | Date     | Time | Content | Duration |
 | -------- | ---- | ------- | -------- |
-| xx-04-24 | TBD  | TBD     | TBD      |
+| xx-04-24 | TBD  | TBD     | 3 days      |
 
 ## Registration
 Rs 1870 /-
-
-## Resource person
-Name: Ms. Krithiga RS
-
-Organisation: Jet Aerospace Group of Companies
 
 ## Organised by
 
