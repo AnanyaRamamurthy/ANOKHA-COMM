@@ -7,7 +7,7 @@ Registration fee of **Rs. 400** per team
 
 
 ## Event Schedule   
-| Date     | Time | Content | Duration |
+| Date     | Time | Venue | Duration |
 | -------- | ---- | ------- | -------- |
 | TBD | TBD  | TBD     | 4 hours  |
 
@@ -42,8 +42,8 @@ exceeding 5 minutes will result in the disqualification of the bot from the curr
 - The safety of the bot is the complete responsibility of the team. 
 
 ## Prizes
-1<sup>st </sup> Prize - Rs. 10000
-2<sup>nd </sup> Prize - Rs. 5000
+- 1<sup>st </sup> Prize - Rs. 10000
+- 2<sup>nd </sup> Prize - Rs. 5000
 
 ## Organised by
 Department of Electronics and Communication Engineering
