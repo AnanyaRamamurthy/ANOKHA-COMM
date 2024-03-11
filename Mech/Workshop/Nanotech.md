@@ -21,14 +21,17 @@ Embark on a journey into the cutting-edge realm of nanotechnology applications i
 - Synthesis of theoretical knowledge and practical insights, enabling participants to grasp the intricacies of nanotechnology and its revolutionary impact on the future of medical practices.
 
 ## Registration Fee
-Rs. 250/-
+Rs. 800/-
 
 ## Event Schedule
-| Date | Time | 
-| --- | ---| 
-| TBA | TBA | 
+| Date | Time | Duration |
+| --- | ---| ---|
+| TBD | TBD | 1 Day
 
 ## Organized By
 Department of Mechanical Engineering
 
 For any queries, Contact
+
+Lakshan S: 7790042004
+Santhosh Sharma SS: 8056592997
