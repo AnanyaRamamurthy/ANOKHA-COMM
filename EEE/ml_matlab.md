@@ -20,7 +20,7 @@ Senior Application Engineer at MathWorks
 ## Event Schedule   
 | Date     | Time | Duration |
 | -------- | ---- | ------- |
-| 05-04-24 | TBD  | TBD     |
+| TBD | TBD  | 1 Day     |
 
 ## Registration
 Rs. 800/-
