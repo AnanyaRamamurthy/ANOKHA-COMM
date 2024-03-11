@@ -40,8 +40,8 @@ Rs.1200/- per person
 
 | Date | Time | Duration | Venue |
 | --- | ---| ---| ---|
-|04-04-2024|9:00 am - 5:00 pm|4 hours+3 hours|TBD|
-|05-04-2024|9:00 am - 5:00 pm|4 hours+3 hours|TBD|
+|TBD|TBD|4 hours+3 hours|TBD|
+|TBD|TBD|4 hours+3 hours|TBD|
 
 ## Organized By
 Department of Electronics and Communication Engineering
