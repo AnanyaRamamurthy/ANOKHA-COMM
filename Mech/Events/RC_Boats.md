@@ -17,7 +17,6 @@ Are you ready to ride the waves? Then join us at the RC Boats Competition, hoste
 ## Prize Money
 - 1st prize - Rs.4000/-
 - 2nd prize - Rs.2000/-
-- 3rd prize - 
 
 ## Organised by
 Department of Mechanical Engineering
