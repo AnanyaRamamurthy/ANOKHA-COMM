@@ -9,17 +9,17 @@ Calling all comic enthusiasts and aspiring artists! Get ready for an exhilaratin
 
 | Date | Time | Venue | Duration |
 |--|--|--|--|
-| 04-04-2024 | 2:00 pm - 3:00 pm | TBA | 1 hour |
+| TBA | TBA | TBA | 1 hour |
 
 ## Rules
+- This event is for individual participants.
 - The cartoon should be made in A4 sheets.
 - The participants should carry all the required materials for the competition.
 - The participants will be given a time of 60 minutes to complete the cartoon. 
 
 
-
 ## Prize Money
- Rs.500/- 
+ First prize: Rs.500/- 
 
 ## Organised by
 
