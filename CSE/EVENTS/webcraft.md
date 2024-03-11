@@ -6,9 +6,9 @@ Get ready for Web Craft, a thrilling one-day coding extravaganza hosted by the D
 - Rs. 449/- per team
 
 ## Event Schedule   
-| Date     | Time | Content |
-| -------- | ---- | ------- |
-| xx-04-24 | TBD  | TBD     |
+| Date     | Time | Venue| Duration |
+| -------- | ---- | ----- | ---- |
+|TBD | TBD  | TBD  | 1 Day |
 
 ## Rules
 - Each team must consist of 4 members.
