@@ -5,16 +5,17 @@ Get ready to test your scientific knowledge and wit at the Chem Cross Challenge!
 Rs. 100/-
 
 ## Event Schedule 
-| Date | Time | Venue |
+| Date | Time | Venue | 
 | --- | ---| ---|
-| 04-04-24|09:30AM to 4:30PM| TBA |
+| TBA|TBA| TBA |
 
 ## Rules
--   Mobile phones are strictly prohibited during the rounds.
--   Any malpractice, including the use of mobile phones, leads to immediate disqualification.
--   Incorrect answers result in bonus point deductions.
--   The overall result is based on completion time, correct answers, and bonus points.
--   The team with the shortest cumulative time and the highest total points emerges as the winner.
+- Each team must consist of 3 members.
+- Mobile phones are strictly prohibited during the rounds.
+- Any malpractice, including the use of mobile phones, leads to immediate disqualification.
+- Incorrect answers result in bonus point deductions.
+- The overall result is based on completion time, correct answers, and bonus points.
+- The team with the shortest cumulative time and the highest total points emerges as the winner.
 
 ## Prize Money
 1st prize – Rs. 1000/-
@@ -24,7 +25,7 @@ Rs. 100/-
 3rd prize – Rs. 500/-
 
 ## Organised by:
-Department of Chemical Engineering and Materials Science
+Department of Chemical Engineering and Material Sciences
 
 Student Coordinators:
 
