@@ -5,11 +5,10 @@ Triple Trouble brings teams together for a series of five rounds filled with cha
 Rs. 150/- per team
 
 ## Event Schedule   
-| Date     | Time      |
-| -------- | --------- |
-| 04-04-24 | 9AM - 11AM, 2PM - 4PM |
-| 05-04-24 | 9AM - 11AM, 2PM - 4PM |
-| 06-04-24 | 9AM - 11AM |
+| Date     | Time      | Venue |
+| -------- | --------- | ---- |
+| TBD | TBD | TBD |
+
 
 ## Rules
 -  Each team contains three members.
