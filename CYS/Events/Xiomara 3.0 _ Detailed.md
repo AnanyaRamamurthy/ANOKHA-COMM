@@ -13,11 +13,12 @@ Embark on a thrilling cyber odyssey at our exclusive Jeopardy-style Capture The 
  - ₹ 300/-
   
 ## Event Schedule
-| Date | Time | 
-| --- | ---| 
-| 4th April, 2024| 6 PM - 6 AM |
+| Date | Time | Di=uration |
+| --- | ---| --- |
+| TBD| TBD | 12 Hours |
 
 ## Rules and Regulations
+- Participants must form a team of 4 members. 
 - The contest will be a 12-hour online contest designed in the Jeopardy style.
   
 - Participants will encounter a wide array of challenges spanning categories such as cryptography, web security, forensics, steganography, reverse engineering, and binary exploits.
