@@ -20,15 +20,15 @@ This workshop ignites your journey into the world of wireless charging, empoweri
 - Emphasize the practical application of theoretical concepts in the field of wireless power transfer. 
 
 ## Duration
-1 day
+3 Hours
 
 ## Event Schedule   
 | Date     | Time | Content |
 | -------- | ---- | ------- |
-| xx-04-24 | TBD  | TBD     |
+| TBD | TBD  | TBD     |
 
 ## Registration
-Registration Fee: Rs. 800/-
+Registration Fee: Rs. 350/-
 
 ## Resource Person
 Dr. Ananth Bharadwaj
