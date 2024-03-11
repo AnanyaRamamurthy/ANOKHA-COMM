@@ -16,7 +16,6 @@ Rev up your engines and buckle up for the RC Cars event, where high-speed thrill
 ## Prize Money
 - 1st prize - Rs.4000/-
 - 2nd prize - Rs.2000/-
-- 3rd prize - Rs./-
 
 ## Organised by
 Department of Mechanical Engineering
