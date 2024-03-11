@@ -21,9 +21,9 @@ Prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where b
 
 ## Event Schedule
 
-| Date | Time | Venue |
-|--|--|--|
-| 4th April, 2024 |  9:30 am to 12:30 pm | TBD|
+| Date | Time | Venue | Duration |
+|--|--|--| -- |
+| TBD |  TBD | TBD| 3 Hours |
 
   
 ## Prize Money
