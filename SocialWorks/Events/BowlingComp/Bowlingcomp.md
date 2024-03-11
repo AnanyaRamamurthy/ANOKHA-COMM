@@ -9,7 +9,7 @@ Rs.40/-
 
 | Date | Time | Venue | Duration |
 |--|--|--|--|
-| 05-04-2024 | 2:30 pm - 4:30 pm | TBA | 2 hours |
+| TBA| TBA | TBA | 2 hours |
  
 ## Rules
 - It is an individual event.
@@ -20,7 +20,7 @@ Rs.40/-
 
 ## Prize Money
 
- Rs. 500/-
+ First prize: Rs. 500/-
 
 ## Organised by
 
