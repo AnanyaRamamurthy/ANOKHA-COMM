@@ -12,12 +12,13 @@ Calling all student innovators! Dive into the Junkyard Challenge, where you'll t
 ## Prize Money 
 - 1st Prize - ₹3000/-
  - 2nd Prize - ₹2000/- 
- - 3rd Prize - ₹1000/- 
+ - 3rd Prize - ₹1000/-
+ - 
 ## Organised by 
 Department of Mechanical Engineering
 
- Student Coordinator: 
+- Student Coordinator: 
  
- Penugonda Sumanth - 7382636096
+- Penugonda Sumanth - 7382636096
 
 
