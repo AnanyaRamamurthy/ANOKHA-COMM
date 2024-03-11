@@ -19,13 +19,11 @@ This workshop ignites your journey into the world of wireless charging, empoweri
 
 - Emphasize the practical application of theoretical concepts in the field of wireless power transfer. 
 
-## Duration
-3 Hours
 
 ## Event Schedule   
-| Date     | Time | Content |
-| -------- | ---- | ------- |
-| TBD | TBD  | TBD     |
+| Date     | Time | Content | Duration |
+| -------- | ---- | ------- | -------- |
+| TBD | TBD  | TBD     | 3 hours |
 
 ## Registration
 Registration Fee: Rs. 350/-
