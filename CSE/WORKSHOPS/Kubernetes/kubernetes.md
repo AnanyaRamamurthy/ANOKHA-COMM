@@ -22,13 +22,13 @@ To provide a practical, hands-on experience guiding participants to understand t
 Interactive sessions, hands-on labs, and Q&A sessions will ensure active participation and practical understanding.
 
 ## Registration Fee
-₹400/- per person
+₹800/- per person
 
 ## Event Schedule
 
 | Date       | Time | Duration |
 | ---------- | ---- | -------- |
-| 06-04-2024 | TBD  | TBD      |
+| TBD | TBD  |1 Day|
 
 
 ## Organized By
