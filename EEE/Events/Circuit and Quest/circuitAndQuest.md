@@ -12,17 +12,19 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 
 ## Registration
 
-- Registration fee: Rs. 350/- per team (4 members per team).
+- Registration fee: Rs. 350/- per team
+- 4 members per team
 - Limited spots are available.
 
 ## Event Schedule
 
-| Date | Time | Venue |
-|--|--|--|
-| 4th April, 2024 | 1:30 pm to 4:30 pm  | TBD|
+| Date | Time | Venue | Duration |
+|--|--|--|--|
+| TBD | TBD  | TBD| 2.5 Hours |
 
   
 ## Rules
+- A team must consist of 4 members.
 
   
   **Become the Circuit and Quest Champion in 2 Rounds:**
