@@ -3,7 +3,7 @@
 ## Description
 Delve into the realm of machine learning with MATLAB through our comprehensive workshop designed to provide participants with invaluable insights and practical skills. Led by industry experts, this workshop offers an in-depth exploration of data analytics and machine learning techniques using the sophisticated functionalities within MATLAB's Statistics and Machine Learning Toolbox and Deep Learning Toolbox. Gain the knowledge and expertise needed to create and enhance machine learning models, empowering you to tackle real-world challenges with confidence.
 
-## Spekaer
+## Speaker
 Mr Jayanth Balaji A 
 
 Senior Application Engineer at MathWorks
