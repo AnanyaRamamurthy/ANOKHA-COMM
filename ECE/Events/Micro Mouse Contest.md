@@ -1,7 +1,6 @@
 ﻿# Micro Mouse Contest
 
-Join the fun at the 'Micro Mouse Contest,' where small wonders take center stage! In this thrilling competition, participants and their miniature robotic marvels compete to navigate a complex maze with unmatched speed and accuracy. The game requires cleverly designed autonomous robots, each no larger than a small mouse, to solve a maze challenge without any manual control from the player. The goal? To reach
-the destination in the shortest time possible, showcasing not only speed but also strategic decision-making. Before the race begins, each micro mouse undergoes meticulous checks to ensure compliance with event specifications and rules. Judges evaluate each entry based on factors such as speed, efficiency, and the ability to navigate the maze with precision. See you at the Maze for the **Micro Mouse Contest !**
+Join the fun at the 'Micro Mouse Contest,' where small wonders take center stage! In this thrilling competition, participants and their miniature robotic marvels compete to navigate a complex maze with unmatched speed and accuracy. The game requires cleverly designed autonomous robots, each no larger than a small mouse, to solve a maze challenge without any manual control from the player. The goal? To reach the destination in the shortest time possible, showcasing not only speed but also strategic decision-making. Before the race begins, each micro mouse undergoes meticulous checks to ensure compliance with event specifications and rules. Judges evaluate each entry based on factors such as speed, efficiency, and the ability to navigate the maze with precision. See you at the Maze for the **Micro Mouse Contest!**
 
 ## Registration fee
 Rs. 650/- per team
@@ -13,7 +12,7 @@ Rs. 650/- per team
 | TBA | TBA  | TBA  | 3 hours |
 
 ## Rules & Guidelines
-- Team can have a maximum of **5** members.
+- Team can have **4** or **5** members.
 - The Micromouse must be controlled autonomously with no human aid. A MicroMouse shall 
 not use an energy source employing a combustion process.
 - A MicroMouse shall not leave any part of its body behind while navigating the maze.
