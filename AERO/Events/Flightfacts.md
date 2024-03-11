@@ -7,8 +7,6 @@ Flight Facts is an incredibly exciting and engaging trivia competition that is r
 ## Registration 
 - Rs. 200 /- 
 
-
-## Event Schedule 
 ## Event Schedule 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ---- | ---- |
