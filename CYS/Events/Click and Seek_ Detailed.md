@@ -6,7 +6,7 @@
 
 # Click and Seek : A Scavenger Hunt for the Connected Age
 
-Do you want to embark on a thrilling adventure that blends tradition with the cutting-edge? Join us for Click and Seek: A Scavenger Hunt for the Connected Age! This isn't your typical scavenger hunt; get ready for a digital journey filled with clues, challenges, and surprises. Armed with your trusty smartphone, you'll decipher riddles, tackle puzzles, and unearth hidden treasures scattered across our campus. It's a promising unforgettable experience that'll test your teamwork and problem-solving skills. So, tap into your inner explorer and join us for this extraordinary odyssey!
+Do you want to embark on a thrilling adventure that blends tradition with the cutting-edge? Join us for Click and Seek: A Scavenger Hunt for the Connected Age! This isn't your typical scavenger hunt; get ready for a digital journey filled with clues, challenges, and surprises. Armed with your trusty smartphone, you'll decipher riddles, tackle puzzles, and unearth hidden treasures scattered across our campus. It's an unforgettable experience that'll test your teamwork and problem-solving skills. Tap into your inner explorer and join us for this extraordinary odyssey!
   
 
 ## Registration Fee
@@ -14,9 +14,9 @@ Do you want to embark on a thrilling adventure that blends tradition with the cu
 
   
 ## Event Schedule
-| Date | Time | 
-| --- | ---| 
-| 5th April, 2024| 11 AM - 2 PM |
+| Date | Time | Venue | Duration |
+| --- | ---| --- | --- |
+| TBD| TBD | TBD | 3 Hours |
 
 ## Rules and Regulations
 
