@@ -8,7 +8,7 @@ Explore the world of embedded systems in our workshop, 'Embedded Systems with ST
 
 Company: Manfree Technologies 
 
-(Manfree Technologies provides Industrial Automation Training & Embedded and Software Solutions Training,with vast experience in the field of Industrial Automation and Embedded Solutions, Manfree Technologies enters into Education field to stimulate and excel students in Core industries such as Process Industries, Manufacturing Industries, and Service Industries etc. It provides training on Industrial Automation, PLC Programming, Embedded Systems and Software Solutions for College Students) 
+(Manfree Technologies provides Industrial Automation Training and Embedded and Software Solutions Training. With vast experience in the field of Industrial Automation and Embedded Solutions, Manfree Technologies enters the education field to stimulate and excel students in core industries such as Process Industries, Manufacturing Industries, and Service Industries. It provides training on Industrial Automation, PLC Programming, Embedded Systems, and Software Solutions for college students.) 
  
 
 * Name: Sushma S 
