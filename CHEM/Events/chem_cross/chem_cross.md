@@ -25,7 +25,7 @@ Rs. 100/-
 3rd prize – Rs. 500/-
 
 ## Organised by:
-Department of Chemical Engineering and Material Sciences
+Department of Chemical Engineering and Materials Science
 
 Student Coordinators:
 
