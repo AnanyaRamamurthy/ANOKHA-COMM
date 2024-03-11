@@ -20,7 +20,7 @@ Hands-on work on Ethereum platform or any other blockchain platform can be used.
 ## Event Schedule   
 | Date     | Time | Duration |
 | -------- | ---- | ------- |
-| 05-04-24 | TBD  | TBD     |
+| TBD | TBD  | 1 Day     |
 
 ## Registration Fee
 Rs. 800/- per person
