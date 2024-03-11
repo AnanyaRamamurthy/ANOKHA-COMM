@@ -1,5 +1,5 @@
-# CIRCUIT CONUNDRUM	
-Be prepared to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying challenge that will push your logic to the limit! This event is the perfect opportunity for you to put your knowledge about circuits and logic gates to test. Decode clues, build puzzles, troubleshoot and display your understanding of circuits in this event. Step up to the opportunity and try to navigate your way out of this conundrum!
+# Circuit Conundrum
+Be prepared to spark your ingenuity in the Circuit Conundrum, an electrifying challenge that will push your logic to the limit! This event is the perfect opportunity for you to put your knowledge about circuits and logic gates to test. Decode clues, build puzzles, troubleshoot, and display your understanding of circuits in this event. Grab this opportunity and try to navigate your way out of this conundrum!
 
 **Round 1:**
 
@@ -29,22 +29,19 @@ Be prepared to spark your ingenuity in the CIRCUIT CONUNDRUM, an electrifying ch
   ## Registration
 
 
--   **Registration fee: Rs. 300/- per team.** (4 members per team)
+-   **Registration fee: Rs. 300/- per team.**
+-   4 members per team
 -   **Limited spots are available.**
 
 ## Event Schedule
 
 | Date | Time | Venue | Duration |
 |--|--|--|--|
-| 5th April, 2024  | 1:30 pm  | TBD| 5 Hours |
+| TBD  | TBD  | TBD| 5 Hours |
   
 
-  
+  ## Prize Money
 
-## Prize Money
-
-  
-**Top Prizes Await:**
 -   **1st Place:** ₹1500
 -   **2nd Place:** ₹1000
 
