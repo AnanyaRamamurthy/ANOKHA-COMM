@@ -7,8 +7,8 @@ Rs. 249/- per team
 
 ## Event Schedule   
 | Date     | Time | Venue | Duration |
-| -------- | ---- | ------- |
-| TBD | TBD  | TBD     | 2 Days |
+| -------- | ---- | ------- | ----- |
+| TBD | TBD | TBD | 2 Days |
 
 
 ## Rules 
