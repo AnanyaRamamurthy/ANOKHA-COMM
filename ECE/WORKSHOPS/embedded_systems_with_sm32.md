@@ -4,9 +4,7 @@
 Explore the world of embedded systems in our workshop, 'Embedded Systems with STM32: Applications and Embedded C.' Learn hands-on with STM32 platform and Embedded C language. From fundamentals to real-world applications, gain proficiency in developing efficient solutions,whether you're a curious beginner or seasoned developer, this workshop equips you with the tools for success in embedded programming. Join us on a journey of exploration, innovation, and skill-building!
 
 ## Speaker
-* Name: Gugan Kumar 
-
- Director of the Manfree Technologies 
+* Name: Gugan Kumar, Director of the Manfree Technologies 
 
 Company: Manfree Technologies 
 
