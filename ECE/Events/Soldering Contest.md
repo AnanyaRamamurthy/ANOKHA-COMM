@@ -8,7 +8,7 @@ Rs. 100/- per individual
 ## Event Schedule   
 | Date     | Time | Venue | Duration |
 | -------- | ---- | ------- | ------ |
-| TBA | TBA| TBA  | 2.5 Hours |
+| TBD | TBD| TBD  | 2.5 Hours |
 
 ## Rules
 - It's an individual participation challenge.
