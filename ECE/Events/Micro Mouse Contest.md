@@ -53,7 +53,7 @@ final.
 Department of Electronics and Communication Engineering
 
 For any queries, Contact:
-- Harshini M - 9884245441
+- Harshini K - 8778897896
 - Sri Abhishek Kulkarni - 7989387517
 
 
