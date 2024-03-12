@@ -1,3 +1,3 @@
 # Glide Master Challenge - Duos create and test gliders in this event, the victors will be crowned by the flight distance.
 
-Prepare for the Glide Master Challenge, where teams of two showcase their engineering finesse by crafting and testing small gliders. This hands-on experience lets participants apply aerodynamics and physics knowledge to design gliders aiming for maximum flight distance. Within a set timeframe, teams face the thrilling challenge, enhancing excitement and urgency. After construction, gliders undergo fine-tuning through adjusting release direction with a wind vane, aiming for optimal angles to ensure peak performance and longest flight range. Join us for an adrenaline-fueled event where creativity meets engineering, and the skies become the canvas for innovation!
+Calling all innovators! Design and test gliders in a team competition. Apply science, unleash creativity & see how far your glider soars. Prepare for the Glide Master Challenge!
