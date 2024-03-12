@@ -7,7 +7,7 @@ Rs. 50/- per person
 ## Event Schedule 
 | Date | Time | Venue | Duration |
 | --- | ---| --- | --- |
-| TBD| TBD | TBD | 10 Hours |
+| TBD| TBD | TBD | 5 Hours |
 
 ## Prize
 - 1st prize – Rs. 200/-
