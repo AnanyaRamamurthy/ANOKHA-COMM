@@ -16,7 +16,7 @@ This workshop will provide an interactive session with the participants on the m
 
 ## Registration Fee
 
-Rs. 800/-
+Rs. 1200/-
 
 ## Event Schedule
 
