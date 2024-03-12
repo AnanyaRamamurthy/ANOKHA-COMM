@@ -24,7 +24,7 @@ Rs. 500/-
 | TBD| TBD | TBD |
  
 ## Organized By
-Department of Chemical Engineering
+Department of Chemical Engineering and Materials Science
 
 Student Coordinators: 
 - Prasad Prathibha - 9491550825
