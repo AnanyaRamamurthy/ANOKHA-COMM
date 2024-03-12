@@ -18,7 +18,7 @@ Embark on a thrilling cyber odyssey at our exclusive Jeopardy-style Capture The 
 | TBD| TBD | 12 Hours |
 
 ## Rules and Regulations
-- Participants must form a team of 4 members. 
+- Participants must form a team of 2 members. 
 - The contest will be a 12-hour online contest designed in the Jeopardy style.
   
 - Participants will encounter a wide array of challenges spanning categories such as cryptography, web security, forensics, steganography, reverse engineering, and binary exploits.
@@ -44,8 +44,9 @@ Embark on a thrilling cyber odyssey at our exclusive Jeopardy-style Capture The 
 -   Posting queries in IRC, channels, or public forums will not be addressed.
 
 ## Prize Money
- - 1st Place: ₹ 3000
- - 2nd Place: ₹ 1500 
+ - 1st Place: ₹ 5000
+ - 2nd Place: ₹ 2000
+ - 3rd Place: ₹ 1500
 
 ## Organized By
 Department: TIFAC-CORE in Cyber Security
