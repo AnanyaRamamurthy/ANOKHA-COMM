@@ -13,11 +13,15 @@ Rs.150/- per person
 
 ## Event Schedule
 
-| Date | Time | Duration |
+| Date | Time | Venue |
 | --- | ---| ---|
-|06-04-2024|TBD|4 hours|
+|TBD|TBD|TBD|
 
 
 
 ## Organized By
-Quizkrieg, Amrita QUiz Club
+Quizkrieg - The Amrita Quiz Club, Quiz Wing of Srishti
+
+## Contact
+Adithya Anish Nair: 9544978899
+Saraf Harith Sai: 8277060202
