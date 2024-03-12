@@ -20,7 +20,7 @@ Organisation: Jet Aerospace Group of Companies
 
 ## Outcomes 
 
-- Ability to articulate and apply mission objectives in the design process of Nanosat 
+- Ability to articulate and apply mission objectives in the design process of Nanosat.
 
 - Ability to implement seamless integration and programming for efficient NanoSat operation. 
 
