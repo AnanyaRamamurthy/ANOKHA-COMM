@@ -23,7 +23,7 @@ Embark on an intellectual journey with the Path Tracking Workshop, designed to i
 - Immersive, bridging theory and practice for confident navigation of technology challenges
 
 ## Registration Fee
-Rs. 400/-
+Rs. 1200/-
 
 ## Event Schedule
 | Date | Time | Duration | 
