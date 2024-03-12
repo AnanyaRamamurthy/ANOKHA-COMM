@@ -7,7 +7,7 @@ Rs. 100/-
 ## Event Schedule 
 | Date | Time | Venue | 
 | --- | ---| ---|
-| TBA|TBA| TBA |
+| 04-04-24|09:30AM - 04:30PM| TBA |
 
 ## Rules
 - Each team must consist of 3 members.
