@@ -1,6 +1,6 @@
 # Junk to Joules
 
-Get ready to turn waste into Watts with our exciting event, Junk to Joules, brought to you by the Chemical Engineering and Material Sciences department! Join us for a day filled with 
+Get ready to turn waste into Watts with our exciting event, Junk to Joules, brought to you by the Chemical Engineering and Materials Science department! Join us for a day filled with 
 exploration and innovation as we delve into cutting-edge technologies and sustainable practices. With expert guidance, you'll witness the magic of transforming waste materials into 
 renewable energy sources. In the afternoon, gear up for the I2I (Idea to Incubation) event, where your engineering skills meet entrepreneurial spirit! Form teams, brainstorm ideas, a
 nd pitch your innovative business proposals leveraging waste-to-energy conversion concepts. With prizes for the top three proposals, this event aims to ignite creativity and inspire practical 
