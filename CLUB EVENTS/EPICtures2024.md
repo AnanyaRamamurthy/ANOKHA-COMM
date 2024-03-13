@@ -5,12 +5,12 @@ Unleash your creativity and skill with
 EPICtures 2024! This is a juried short film competition, open to any student filmmaker. 
 
 ## Registration Fee
-Rs.  /- 
+Rs. 500/- per head
 
 ## Event Schedule:
 | Date    | Time | Venue | 
 | ------- | ---- | --------------------- | 
-| -04-24 | TBD |Amriteshwari Hall| 
+| TBD | TBD |TBD| 
 
 
 ## Rules:
@@ -32,4 +32,5 @@ Rs.  /-
 ## Organised by
 Team Media
 
-
+## Contact
+M K Eniyan - 8870154133
