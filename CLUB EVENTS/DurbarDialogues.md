@@ -6,13 +6,13 @@ Ever wondered how Sethu Lakshmi Bayi of Travancore would deal with unemployment?
 Come, join us in 'Durbar Dialogues', and turn a historical gaze to modern problems. Sharpen your imagination and research skills and convince our judges that the minds of yore are keen enough for the problems of today.
 
 ## Registration Fee
-Rs. 100/- per person
+Rs. 100/- per head
 
 ## Event Schedule
 
-| Date | Time | Duration |
-| --- | ---| ---|
-|06-04-2024|TBD|3 hours|
+| Date | Time | Venue | Duration |
+| --- | ---| ---| --- |
+|TBD|TBD|TBD|3 hrs|
 
 ## Rules 
 - Participants will be divided into teams of 3, each representing a historical figure.
@@ -22,5 +22,7 @@ Rs. 100/- per person
 ## Organized By
 Amrita Toastmasters Club
 
+## Contact
+Roshni V - 9514712939
 
-
+Shaun Sunny - 8086849596
