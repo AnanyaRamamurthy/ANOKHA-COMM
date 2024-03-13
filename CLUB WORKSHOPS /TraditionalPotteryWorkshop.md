@@ -12,13 +12,16 @@ The Traditional Pottery Workshop is a celebration of cultural heritage through h
 - Inclusive experience, caters to a diverse skill level 
 
 ## Registration Fee
-Rs. /- per person
+Rs. 300/- per person
 
 ## Event Schedule
 
-| Date | Time | Duration |
-| --- | ---| ---|
-|06-04-2024|TBD|2 hours|
+| Date | Time |Venue| Duration |
+| --- | ---| ---| --- |
+|TBD|TBD|TBD|2 hours|
 
 ## Organized By
 Arya Club
+
+## Contact
+Dasari Harsha Vardhan - 6303608957
