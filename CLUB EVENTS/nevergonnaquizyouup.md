@@ -6,7 +6,7 @@ Quizkrieg, the official quiz club of Amrita, in collaboration with Multiverse Qu
 
 
 ## Registration Fee
-Rs.150/- per person
+Rs. 350/- per team
 
 ## Prize Money
 1st place- Rs. 2500 
@@ -26,5 +26,5 @@ Rs.150/- per person
 Quizkrieg - Quiz Wing of Srishti
 
 ## Contact
-Adithya Anish Nair: 9544978899
+Adithya Anish Nair - 9544978899
 
