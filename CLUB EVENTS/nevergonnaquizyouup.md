@@ -9,7 +9,11 @@ Quizkrieg, the official quiz club of Amrita, in collaboration with Multiverse Qu
 Rs.150/- per person
 
 ## Prize Money
-1st place- Rs. 2500 2nd place- Rs. 1500 3rd place- Rs. 1000
+1st place- Rs. 2500 
+
+2nd place- Rs. 1500
+
+3rd place- Rs. 1000
 
 ## Event Schedule
 
@@ -18,10 +22,9 @@ Rs.150/- per person
 |TBD|TBD|TBD|
 
 
-
 ## Organized By
-Quizkrieg - The Amrita Quiz Club, Quiz Wing of Srishti
+Quizkrieg - Quiz Wing of Srishti
 
 ## Contact
 Adithya Anish Nair: 9544978899
-Saraf Harith Sai: 8277060202
+
