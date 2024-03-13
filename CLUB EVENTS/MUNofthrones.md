@@ -18,25 +18,23 @@
 
 ## Registration 
 Rs.150/- per person
+
 Participant Count: 40
 
 ## Prize Money
 1st place- Rs. 1000
+
 2nd place- Rs. 500
-1st place- Rs.500 (if no one is a clear winner)
 
 ## Event Schedule
 
-| Date | Time | Duration |
-| --- | ---| ---|
-|xx-04-2024|9.00- 9.20 (description of MUN)|20 minutes|
-|xx-04-2024|9.20- 9.30 (preparation)|10 minutes|
-|xx-04-2024|9.30- 10.30 (simulation)|1 hour|
-|xx-04-2024|10.30- 11.30 (MUN session with final agenda)|1 hour|
-|xx-04-2024|11.30- 11.35 (team formation)|5 minutes|
-|xx-04-2024|11.35- 11.45 (discussion on final stance)|10 minutes|
-|xx-04-2024|11.45- 12.00 (declaration of winner)|15 minutes|
+| Date | Time | Venue | Duration |
+| --- | ---| ---| --- |
+| TBD | TBD | TBD |8 hrs |
 
 
 ## Organized By
 Amrita Model United Nations Society
+
+## Contact
+Mehul Sharma - 8529480797
