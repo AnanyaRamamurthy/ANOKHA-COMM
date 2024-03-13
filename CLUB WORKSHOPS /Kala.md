@@ -38,9 +38,7 @@ Hands-On Activities:
 
 
 ## Registration
-Workshop 1: Rs. 100/-
-
-Workshop 2: Rs. 150/-
+Rs. 200/-
 
 ## Resource Person
 Workshop 1:
