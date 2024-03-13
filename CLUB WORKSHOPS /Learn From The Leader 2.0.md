@@ -23,22 +23,22 @@ Leveraging the triumph of its predecessor, the ELITE Club is excited to unveil t
 - Multimedia usage
 - Positive atmosphere and clear objectives
 
-## Duration
-3 hours (1 day)
 
 ## Event Schedule
-| Date     | Time | Content |
-| -------- | ---- | ------- |
-| 04-04-24 | TBD  | TBD     |
-| 05-04-24 | TBD  | TBD     |
-| 06-04-24 | TBD  | TBD     |
+| Date     | Time | Venue | Duration |
+| -------- | ---- | ------- | -------|
+| TBD | TBD  | TBD     | TBD|
 
 ## Registration 
-Rs. 150
+Rs. 150/-
 
 ## Resource Person
 Name: Mr. Raj Kishore Naik
+
 Company: Vice President, Ashok Leyland
 
 ## Organised by
 The ELITE Club
+
+## Contact
+Mehul Sharma - 8529480797
