@@ -32,16 +32,15 @@ Hands-On Activities:
 - Immerse yourself in practical, hands-on exercises, applying theoretical knowledge in real-time scenarios.
 
 ## Event Schedule
-| Date     | Time | Content |
+| Date     | Time | Venue |
 | -------- | ---- | ------- |
-| 04-04-24 | TBD  | TBD     |
-| 05-04-24 | TBD  | TBD     |
-| 06-04-24 | TBD  | TBD     |
+| TBD | TBD  | TBD     |
+
 
 ## Registration
-Workshop 1: Rs. 100
+Workshop 1: Rs. 100/-
 
-Workshop 2: Rs. 150
+Workshop 2: Rs. 150/-
 
 ## Resource Person
 Workshop 1:
@@ -55,4 +54,4 @@ Workshop 2:
 ## Organised by
 Amrita Talkies Film Club
 
-If any queries, contact Faculty Coordinator Aswathi K B
+## Contact
