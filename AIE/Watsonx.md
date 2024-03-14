@@ -26,3 +26,7 @@ Rs. 1200/- per person
 ## Organized By
 School of Artificial Intelligence 
 
+For further details, contact:
+Ms. S Likhitha Shree - 6300031116
+
+Ms. Subhashini Sudhakar - 9025230774
