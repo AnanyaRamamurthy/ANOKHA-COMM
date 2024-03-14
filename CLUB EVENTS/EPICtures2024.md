@@ -24,9 +24,9 @@ Rs. 500/- per head
 - The link should be emailed to teammedia@cb.amrita.edu, with the subject as EPICtures Entry. The email should also contain your registered name along with a short description about the film.
 
 ## Prize Money:
-- First prize: Rs. 7000/-
-- Second prize: Rs. 5000/-
-- Third prize: Rs. 3000/-
+- First prize: Rs. 4000/-
+- Second prize: Rs. 2000/-
+- Third prize: Rs. 1000/-
 - Special awards: Best Director, Best Editor, Best D.O.P, Best Music Director, Best Actor
   
 ## Organised by
@@ -34,3 +34,5 @@ Team Media
 
 ## Contact
 M K Eniyan - 8870154133
+
+Vitalian - 7358972660
