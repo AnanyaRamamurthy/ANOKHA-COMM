@@ -37,5 +37,5 @@ Faculty EEE
 Electrical and Electronics Engineering
 
 ## Contact Information
-- Kavin Chandhrru: 9514399111
+- Sheetal Anand: 8778742752
 - Kowsik S: 9843682217
