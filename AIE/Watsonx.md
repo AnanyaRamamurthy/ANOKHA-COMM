@@ -6,6 +6,8 @@ WATSONX, IBM's innovative platform, integrates cutting-edge AI and data solution
 ## Speaker
 Name: Ravi Kumar Srirangam
 
+CB.EN.U4AIE22061
+
 Company: IBM
 
 ## Outcomes 
@@ -27,6 +29,7 @@ Rs. 1200/- per person
 School of Artificial Intelligence 
 
 For further details, contact:
+
 Ms. S Likhitha Shree - 6300031116
 
 Ms. Subhashini Sudhakar - 9025230774
