@@ -23,7 +23,7 @@ startups with a Proof of Concept (PoC) or Prototype or Minimum Viable Product (M
 - The event allows participation in online as well as physical mode, and is spread over 3 days.
 
 ## Registration 
-Rs. 
+Rs. 300/- 
 
 ## Event Schedule
 | Date | Time | Venue |
@@ -34,3 +34,4 @@ Rs.
 Amrita Centre for Entrepreneurship
 
 ## Contact
+Samarjeet Sankhla - 8078681872
