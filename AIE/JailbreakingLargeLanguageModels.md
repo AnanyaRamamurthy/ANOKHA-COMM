@@ -3,7 +3,7 @@
 # (JAIL)BREAKING LARGE LANGUAGE MODELS
   
 ## Description
-Welcome to this workshop on smart language models like ChatGPT! Participants will explore prompt engineering, vulnerabilities, and "jailbreaking." Through hands-on activities, teams of 2-3 will learn to craft effective prompts to optimize solutions or uncover weaknesses in commercial dialogue agents. Join us to delve into the inner workings of these models and their manipulation techniques!
+Embark on an Exciting Journey to Uncover the Inner Workings of Next-Generation AI Models like ChatGPT! Delve Deep into the World of Prompt Engineering and Vulnerability Mitigation while Exploring the Fundamentals of Language Models. Engage in Hands-On Exercises and Practical Techniques to Safeguard Dialogue Agents from Potential Threats. Join Us for an Eye-Opening Experience and Gain Invaluable Insights into the Cutting-Edge Landscape of AI Language Models!
 
 ## Speaker
 Name: Bharathi Ganesh
@@ -28,4 +28,10 @@ Rs.1200/- per team
 
 ## Organized By
 School of Artificial Intelligence & Center for Excellence in Computer Engineering and Networking (CEN)
+
+For further details, contact:
+
+Ms. S Likhitha Shree - 6300031116
+
+Ms. Subhashini Sudhakar - 9025230774
 
