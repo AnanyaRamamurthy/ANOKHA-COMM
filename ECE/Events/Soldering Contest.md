@@ -1,6 +1,7 @@
 ﻿# Soldering Contest
 
-Unleash your soldering skills on a thrilling journey to craft flawless electrical connections. Participants, equipped with soldering irons, will race against the clock to solder a given circuit onto the board. Judges will scrutinize each work, assessing craftsmanship based on the neatness, precision, speed, and overall excellence.
+Dive into the heat of competition at our 'Soldering Challenge: Sparks of Precision' event!
+Unleash your soldering skills as you embark on a thrilling journey to craft flawless electrical connections. Participants, armed with soldering irons, race against the clock to masterfully solder a given circuit on a board. Judges will scrutinize each creation, assessing the craftsmanship based on neatness, precision, speed, and overall excellence.
 
 ## Registration fee
 Rs. 100/- per individual
@@ -28,6 +29,8 @@ attempt the challenge.
 1<sup>st </sup> Prize - Rs. 2000
 
 2<sup>nd </sup> Prize - Rs.  1000
+
+- Certificate will be awarded for both participation and winners.
 
 ## Organised by
 Department of Electronics and Communication Engineering
