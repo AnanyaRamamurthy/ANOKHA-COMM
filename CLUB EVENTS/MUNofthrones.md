@@ -19,7 +19,6 @@
 ## Registration 
 Rs.150/- per person
 
-Participant Count: 40
 
 ## Prize Money
 1st place- Rs. 1000
