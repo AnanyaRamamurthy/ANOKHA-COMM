@@ -6,8 +6,6 @@ WATSONX, IBM's innovative platform, integrates cutting-edge AI and data solution
 ## Speaker
 Name: Ravi Kumar Srirangam
 
-CB.EN.U4AIE22061
-
 Company: IBM
 
 ## Outcomes 
