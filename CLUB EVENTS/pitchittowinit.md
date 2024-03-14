@@ -11,11 +11,16 @@ challenge, and pitch it to win it!
 - The event offers potential investment opportunities to student
 startups with a Proof of Concept (PoC) or Prototype or Minimum Viable Product (MVP).
 - The pitching should be confined to any of the following sectors:
+
 (i) Transport: EV connected cars
+
 (ii) New/green/nano material
+
 (iii) Sensor technology, Biosensors
+
 (iv) Emerging areas of national importance like Cyber Security.
-(v) The event allows participation in online as well as physical mode, and is spread over 3 days.
+
+- The event allows participation in online as well as physical mode, and is spread over 3 days.
 
 ## Registration 
 Rs. 
