@@ -34,4 +34,4 @@ Rs. 300/-
 Amrita Centre for Entrepreneurship
 
 ## Contact
-Samarjeet Sankhla - 8078681872
+Druthi Santhosh - 7036489878
