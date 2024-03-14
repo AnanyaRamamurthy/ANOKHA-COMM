@@ -44,6 +44,13 @@ disqualification.
 - In the event of any discrepancies, the decisions made by the judges shall be deemed 
 final.
 
+## Bot Dimensions
+• A micro-mouse shall not be larger in length or width than 15 cm.
+
+• There are no restrictions on the height of a Micro mouse.
+
+• The weight of the bot should be less than 5 kg.
+
 ## Prizes
 1<sup>st </sup> Prize - Rs. 7000
 
