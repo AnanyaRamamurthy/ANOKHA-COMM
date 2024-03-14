@@ -1,1 +1,0 @@
-Dive into the intersection of MATLAB and machine learning for electrical applications. Join our 2-day workshop led by Mr. Jayanth Balaji A, Senior Application Engineer at MathWorks. Develop hands-on skills, optimize models, and engage in insightful discussions for practical learning.
