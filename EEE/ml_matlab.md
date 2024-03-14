@@ -13,9 +13,15 @@ Senior Application Engineer at MathWorks
 -  Teach participants to use MATLAB to create regression, classification, and clustering models and optimize their ML performance. 
 
 ## Outcomes
-- Know to use MATLAB to create regression, classification, and clustering models for their various electrical applications. 
+- Know to use MATLAB to create regression, classification, and clustering models for their various electrical applications.
 
-- Be able to create and train a neural network for clustering and predictive modelling. 
+- Be able to create and train a neural network for clustering and predictive modelling.
+
+## Participant Engagement
+
+- Participants will actively engage in hands-on exercises using MATLAB for practical learning.
+
+- Opportunities for interaction and discussion will be provided, encouraging participants to share their insights and experiences.
 
 ## Event Schedule   
 | Date     | Time | Duration |
