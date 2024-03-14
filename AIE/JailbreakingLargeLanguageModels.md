@@ -8,7 +8,7 @@ Embark on an Exciting Journey to Uncover the Inner Workings of Next-Generation A
 ## Speaker
 Name: Bharathi Ganesh
 
-Company: RBG.AI
+Company: RBG AI
 
 ## Outcomes 
 The workshop will address theoretical background corresponding to the smart language models along with providing the audience with enough hands-on experience of prompt engineering and jailbreaking. 
