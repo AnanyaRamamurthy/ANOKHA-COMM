@@ -12,7 +12,7 @@ Rs. 500/- per team
 | TBD | TBD  | TBD     | 4 hours  |
 
 ## Bot Specifications
-- The Bot must not exceed the dimensions 30*30*30cm excluding the remote control.
+- The Bot must not exceed the dimensions 30x30x30cm excluding the remote control.
 However, a tolerance of 10% is acceptable.
 - The Bot must be completely controllable using a wireless remote control.
 - Any kind of motor can be used, but all power supplies must be placed within the bot.
@@ -62,10 +62,8 @@ are eligible to participate in the event.
 
 
 ## Prizes
-- 1<sup>st </sup> Prize - Rs. 7500/-
+- 1<sup>st </sup> Prize - Rs. 10000/-
 - 2<sup>nd </sup> Prize - Rs. 5000/-
-- 3<sup>nd </sup> Prize - Rs. 2500/-
-
 - + Certificate for participation and winners
 
 ## Organised by
