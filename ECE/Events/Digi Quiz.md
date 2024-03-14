@@ -23,6 +23,8 @@ round.
 
 2<sup>nd </sup> Prize - Rs.  1500
 
+- Certificate will be awarded for both participation and winners.
+
 ## Organised by
 Department of Electronics and Communication Engineering
 
