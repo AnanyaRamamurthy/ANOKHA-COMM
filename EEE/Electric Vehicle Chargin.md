@@ -43,5 +43,4 @@ Managing Director: Zion Charging
 Electrical and Electronics Engineering
 
 ## Contact Information
-- Kavin Chandhrru: 9514399111
-- Sheetal Anand: 8778742752
+Sheetal Anand: 8778742752
