@@ -18,7 +18,7 @@ startups with a Proof of Concept (PoC) or Prototype or Minimum Viable Product (M
 
      (iii) Sensor technology, Biosensors
 
-     (iv) Emerging areas of national importance like Cyber Security.
+     (iv) Emerging areas of National importance like Cyber Security
 
 - The event allows participation in online as well as physical mode, and is spread over 3 days.
 
