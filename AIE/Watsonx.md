@@ -14,8 +14,6 @@ Participants will gain insights into how WATSONX can drive innovation and effici
 ## Participant Engagement 
 Engage participants through hands-on exercises and demonstrations to reinforce learning objectives.
 
-## Registration Fee
-Rs. 1200/- per person
 
 ## Event Schedule
 
