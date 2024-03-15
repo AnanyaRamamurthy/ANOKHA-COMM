@@ -24,3 +24,8 @@ Rs. 100/-
 3rd Prize: Rs. 500/-
 
 ## Organised by
+Department of Mechanical Engineering
+
+- Student Coordinator: 
+ 
+- Penugonda Sumanth - 7382636096
