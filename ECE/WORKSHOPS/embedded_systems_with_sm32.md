@@ -4,17 +4,15 @@
 Explore the world of embedded systems in our workshop, 'Embedded Systems with STM32: Applications and Embedded C.' Learn hands-on with STM32 platform and Embedded C language. From fundamentals to real-world applications, gain proficiency in developing efficient solutions,whether you're a curious beginner or seasoned developer, this workshop equips you with the tools for success in embedded programming. Join us on a journey of exploration, innovation, and skill-building!
 
 ## Speaker
-* Name: Gugan Kumar, Director of the Manfree Technologies 
-
-Company: Manfree Technologies 
-
-(Manfree Technologies provides Industrial Automation Training and Embedded and Software Solutions Training. With vast experience in the field of Industrial Automation and Embedded Solutions, Manfree Technologies enters the education field to stimulate and excel students in core industries such as Process Industries, Manufacturing Industries, and Service Industries. It provides training on Industrial Automation, PLC Programming, Embedded Systems, and Software Solutions for college students.) 
+* Name: Gugan Kumar, Director of the Manfree Technologies
+* Manfree Technologies provides Industrial Automation Training and Embedded and Software Solutions Training. With vast experience in the field of Industrial Automation and Embedded Solutions, Manfree Technologies enters the education field to stimulate and excel students in core industries such as Process Industries, Manufacturing Industries, and Service Industries. It provides training on Industrial Automation, PLC Programming, Embedded Systems, and Software Solutions for college students. 
  
+* Name: E. Shankar
+* E. Shankar is an esteemed Embedded Developer and Trainer at Manfree Technologies in Coimbatore. Graduating with a BSc in Information Technology from Gobi Arts & Science College, Gobichettipalayam in 2021, Shankar has amassed an impressive 2 years and 7 months of experience in his role. His expertise spans a wide array of industrial projects, focusing on cutting-edge technologies such as ARM controller, Arduino, Raspberry Pi, and PIC Microcontroller. Notably, Shankar has conducted workshops on "Embedded Systems using STM32" at Kongu Engineering College, Perudurai, and "E-Waste Management" at Sri Ramakrishna Arts and Science College, Coimbatore. Additionally, he has facilitated sessions on "Embedded Systems & IoT" at Coimbatore Institute of Technology, Coimbatore.
 
 * Name: Sushma S
 * Sushma S is a dedicated Associate Engineer at Continental in Bengaluru, Karnataka, India. She graduated from Amrita Vishwa Vidyapeetham in 2019. She started working at Continental as a Graduate Engineering Trainee at 2019 and has been working as an Associate manager for about 3 years and 6 months.She is expertise in areas such as Keil, MATLAB and LabVIEW.
 
-Company: Continental, Bangalore  
 
 ## Objectives
 * To lay a solid foundation for participants to continue their exploration and learning in embedded systems beyond the workshop, empowering them to tackle advanced topics and projects in the field i.e, Enabling participants to gain practical, hands-on experience in programming STM32 microcontrollers using embedded C. 
