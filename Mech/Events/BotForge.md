@@ -26,6 +26,6 @@ Rs. 100/-
 ## Organised by
 Department of Mechanical Engineering
 
-- Student Coordinator: 
+Student Coordinator: 
  
 - Penugonda Sumanth - 7382636096
