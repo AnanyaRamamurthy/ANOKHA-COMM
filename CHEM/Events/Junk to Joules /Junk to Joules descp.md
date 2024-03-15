@@ -12,7 +12,7 @@ solutions in the world of sustainable energy. Don't miss out on this thrilling j
 | --- | ---| ---| --- |
 | TBD | TBD | TBD | One day |
 
-## Resource Person
+## Speaker
 - Karthikeyan P, M.Sc in Environmental Science from PSG Arts & Science College, Coimbatore, brings over 12 years of expertise in the environmental sector. 
 His extensive experience includes managing air monitoring and control equipment, implementing Zero Liquid Discharge (ZLD) systems in Effluent Treatment Plants (ETPs), and overseeing waste management initiatives. 
 With a deep understanding of environmental policies governing industries, Karthikeyan collaborates with various central and state government bodies to provide waste management solutions. 
