@@ -25,10 +25,9 @@ Rs. 70/-
 ## Organized By
 Department of Mass Communication
 
-For any queries, Contact:
+## Contact
+Niranjana Lakshmi - 9995796909
 
-Bharath Sunil Nair - 91880 97568
+Akhil P - 8113970656
 
-Aardra Cis Kundukulam - 85901 71760
-
-Sandeep Pandey - 93346 13395
+Janet Rose - 8137864569
