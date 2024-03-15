@@ -1,4 +1,4 @@
-# Kala
+# Camera Action
 
 ## Description
 "Kala" offers enthusiasts an immersive exploration of filmmaking and acting through two meticulously designed workshops. Workshop 1 guides participants through script-to-screen intricacies, covering pre-production, production, and post-production. Practical demonstrations equip attendees with skills in scripting, cinematography, editing, and sound design. Workshop 2 delves into modern acting, focusing on character portrayal, emotive expression, and contemporary methodologies. From method acting to improvisation, participants discover new avenues for personal expression. These workshops provide a holistic approach, catering to analytical minds and passionate souls alike. "Kala" empowers aspiring filmmakers and actors, offering a transformative experience to unlock their full potential in the dynamic world of film and theatre.
@@ -37,17 +37,12 @@ Hands-On Activities:
 | TBD | TBD  | TBD     |
 
 
-## Registration
-Rs. 200/-
+## Speaker
 
-## Resource Person
-Workshop 1:
-  Name: Mr. Suveer Bambhani
-  Company: Actor Prepares, Mumbai
+Name: Mr. Suveer Bambhani
 
-Workshop 2:
-  Name: Mrs. Gayathri Padmanabhan
-  Company: Kalanilayam, Trissur
+Company: Actor Prepares, Mumbai
+
 
 ## Organised by
 Amrita Talkies Film Club
