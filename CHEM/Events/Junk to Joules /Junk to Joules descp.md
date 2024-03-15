@@ -7,9 +7,6 @@ nd pitch your innovative business proposals leveraging waste-to-energy conversio
 solutions in the world of sustainable energy. Don't miss out on this thrilling journey from concepts to entrepreneurial success in energy!
 
 
-## Registration Fee
-Rs. 350/-
-
 ## Event Schedule 
 | Date | Time | Venue | Duration |
 | --- | ---| ---| --- |
@@ -26,7 +23,7 @@ invaluable experience. Throughout his tenure, Karthikeyan has spearheaded indust
 and disposal initiatives, collaborating closely with government officials from organizations such as Clean Kerala Company, Haritha Keralam, and Swachh Bharat Mission.
 
 ## Rules and Regulations
-- This event is for individual participants.
+- This is a team based event.
 
 ## Prize Money
 1st prize – Rs. 2000/-
