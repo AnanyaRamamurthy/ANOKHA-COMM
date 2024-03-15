@@ -15,14 +15,21 @@ Register for Rs. 315 /-
 
 
 ## Rules
-- Each team must consist of two members.
-- Each team must construct a glider within the designated time limit.
-- The competition consists of two rounds, with gliders evaluated based on the distance they achieve during flight.
-- A wind vane will be provided to enable participants to adjust the release direction of the glider for optimal range.
-- While premeditated design concepts are permitted, physical templates containing precise measurements are prohibited from being brought to the event.
-- Participants are prohibited from accessing external resources, including online platforms such as YouTube, for assistance DURING the event.
-- Gliders must be crafted exclusively from the materials provided, although improvisations are permissible.
-- In the event of discrepancies or conflicts, the decision of the judge shall be deemed final.
+1.  Each team, comprising two members, must construct a glider within the designated time limit.
+
+2. The competition consists of two rounds, with gliders evaluated based on the distance they achieve during flight.
+
+3. A wind vane will be provided to enable participants to adjust the release direction of the glider for optimal range.
+
+4. While premeditated design concepts are permitted, physical templates containing precise measurements are prohibited from being brought to the event.
+
+5. Participants are prohibited from accessing external resources, including online platforms such as YouTube, for assistance DURING the event.
+
+6. Gliders must be crafted exclusively from the materials provided, although improvisations are permissible.
+
+7. Participants stand to win prize money, with the victor claiming a grand prize of Rs 1250, while the runner-up will be awarded Rs 850.
+
+8. In the event of discrepancies or conflicts, the decision of the judge shall be deemed final.
 
 
 ## Prize Money
