@@ -16,9 +16,6 @@ The workshop will address theoretical background corresponding to the smart lang
 ## Participant Engagement 
 - Hands-on session on prompt engineering 
 
-## Registration Fee
-Rs.1200/- per team 
-
 ## Event Schedule
 
 | Date | Time | Duration |
