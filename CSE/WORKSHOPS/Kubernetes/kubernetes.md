@@ -1,4 +1,4 @@
-# Kubernetes
+# Google's Advanced Kubernetes and Docker
   
 ## Description
 The workshop will provide an in-depth introduction to its architecture, pivotal components, and practical applications in container orchestration. Participants will acquire hands-on experience in fundamental containerization, delving into tools like K9s or Helm. By the conclusion, attendees will be adept at establishing and configuring a fundamental Kubernetes cluster, deploying applications, efficiently managing resources, and adeptly troubleshooting common issues.
