@@ -1,4 +1,4 @@
-# Camera Action
+# Camera Rolling, Action
 
 ## Description
 Camera Action offers enthusiasts an immersive exploration of filmmaking and acting through two meticulously designed workshops. Workshop 1 guides participants through script-to-screen intricacies, covering pre-production, production, and post-production. Practical demonstrations equip attendees with skills in scripting, cinematography, editing, and sound design. Workshop 2 delves into modern acting, focusing on character portrayal, emotive expression, and contemporary methodologies. From method acting to improvisation, participants discover new avenues for personal expression. These workshops provide a holistic approach, catering to analytical minds and passionate souls alike. "Kala" empowers aspiring filmmakers and actors, offering a transformative experience to unlock their full potential in the dynamic world of film and theatre.
