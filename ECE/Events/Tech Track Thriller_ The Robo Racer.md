@@ -3,7 +3,7 @@
 In this electrifying contest, visionary minds and engineering prowess collide as contestants unleash their wired or wireless robotic cars onto the track. These futuristic robots, meticulously designed within specific dimensions, are skillfully maneuvered manually through an exhilarating course orchestrated by cutting-edge microcontrollers. With stakes soaring high, each team vies for victory, striving to complete the challenging task in record time. However, it's not just about speed – it's a Tech Track Thriller, where precision, adherence to dimensions, and the ability to conquer unforeseen challenges are paramount. Prior to the race, brace yourself for a rigorous compliance check to ensure every robot aligns with the event's rules and dimensions.
 
 ## Registration fee
-Rs. 500/- per team
+Rs. 400/- per team
 
 
 ## Event Schedule   
