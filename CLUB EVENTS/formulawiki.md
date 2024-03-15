@@ -1,4 +1,4 @@
-# Wiki Wanderland
+# Formula Wiki
 
 ## Description
 Embark on an intellectual adventure with Wiki Wanderland, an event that invites participants 
