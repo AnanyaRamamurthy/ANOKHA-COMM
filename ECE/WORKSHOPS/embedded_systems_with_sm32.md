@@ -11,7 +11,8 @@ Company: Manfree Technologies
 (Manfree Technologies provides Industrial Automation Training and Embedded and Software Solutions Training. With vast experience in the field of Industrial Automation and Embedded Solutions, Manfree Technologies enters the education field to stimulate and excel students in core industries such as Process Industries, Manufacturing Industries, and Service Industries. It provides training on Industrial Automation, PLC Programming, Embedded Systems, and Software Solutions for college students.) 
  
 
-* Name: Sushma S 
+* Name: Sushma S
+* Sushma S is a dedicated Associate Engineer at Continental in Bengaluru, Karnataka, India. She graduated from Amrita Vishwa Vidyapeetham in 2019. She started working at Continental as a Graduate Engineering Trainee at 2019 and has been working as an Associate manager for about 3 years and 6 months.She is expertise in areas such as Keil, MATLAB and LabVIEW.
 
 Company: Continental, Bangalore  
 
