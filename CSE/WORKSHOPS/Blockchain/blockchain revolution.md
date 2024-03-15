@@ -1,4 +1,4 @@
-# Blockchain Application in Industries
+# Blockchain Revolution: Exploring Decentralized Future
 
 ## Description
 This workshop explores real-world applications of blockchain technology across various industries, highlighting its impact on processes like finance and supply chain management. Participants will gain insights into how blockchain enhances security and transparency in business. By the end, attendees should be able to develop applications using smart contracts, engaging in hands-on activities on Ethereum or other blockchain platforms
