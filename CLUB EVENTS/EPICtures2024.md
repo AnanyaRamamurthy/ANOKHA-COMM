@@ -1,8 +1,7 @@
 ﻿# EPICtures2024
 
 ## Description
-Unleash your creativity and skill with 
-EPICtures 2024! This is a juried short film competition, open to any student filmmaker. 
+Dive into EPICtures, where Team Media's pioneering short film contest meets a symposium of cinematic innovation. Crafted for the audacious storytellers of our time, this event is a mosaic of untold stories waiting to be discovered. Here, every genre is a realm to explore, and every filmmaker, a visionary to celebrate. Beyond a contest, it's a confluence where artistry and inspiration merge, offering unique networking opportunities and a glimpse into the industry's future. EPICtures is your canvas—paint your narrative, challenge conventions, and join a cadre of filmmakers set to redefine the essence of short film.
 
 ## Registration Fee
 Rs. 500/- per head
