@@ -1,1 +1,0 @@
-Comprehensive introduction to Kubernetes.
