@@ -20,6 +20,9 @@ Rs. 400/-
 
 ## Event Schedule
 
+| Date       | Time | Duration | Venue                  |
+|------------|------|----------|------------------------|
+| 18.10.2024 | TBD  | 1 Day    | Seminar hall in AB 1   | 
 
 
 ## Organized By
