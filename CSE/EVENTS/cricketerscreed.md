@@ -8,7 +8,7 @@ Rs. 1200/- per team
 ## Event Schedule  
 | Date       | Time                    | Venue                                   |
 |------------|-------------------------|-----------------------------------------|
-| 18.10.2024 | 9:30 am - 4:00 pm  | AB3 classrooms (4 - 5 classrooms) |
+| 18.10.2024 | 9:30 am - 4:00 pm  | AB3 classrooms |
 
 ## Rules
 1. **Team Size**: 4 members per team.
@@ -20,14 +20,12 @@ Rs. 1200/- per team
 3. **Winning Criteria**:
    - Teams will compete to build the squad with the highest average rating.
    - The top 3 teams across all auctions will win the prizes.
-
+4. **BYOD**: Participants must bring their own devices for the auction.
+   
 ## Prize  
 - **1st Place**: Rs. 10,000/-  
 - **2nd Place**: Rs. 6,000/-  
 - **3rd Place**: Rs. 4,000/-  
-
-## Resources Required  
-- **BYOD**: Participants must bring their own devices for the auction.
 
 ## Organized by  
 Department of Computer Science and Engineering
