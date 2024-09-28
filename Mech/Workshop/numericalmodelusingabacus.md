@@ -8,9 +8,7 @@ Delve into the world of Finite Element Analysis (FEA) at our comprehensive works
 The workshop will be led by specialists from EDS Technologies, Chennai, who bring extensive expertise in FEA and Abaqus software. Their deep understanding of engineering simulations will provide valuable insights into the practical applications of numerical modeling.
 
 ## Outcomes
-
-Participants will:
-- Acquire foundational knowledge of the Abaqus FEA package.
+- Participants will acquire foundational knowledge of the Abaqus FEA package.
 - Gain practical experience through hands-on sessions that enhance problem-solving skills in real-world engineering scenarios.
 - Learn to apply numerical modeling techniques to improve design and analysis processes in their respective fields.
 
