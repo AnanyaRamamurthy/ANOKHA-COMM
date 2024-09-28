@@ -1,2 +1,2 @@
 # Circuit and Quest
-Maneuver through problems with your understanding of circuits and problem-solving skills.
+Use your circuit knowledge and problem-solving skills to tackle challenges in a quiz and treasure hunt.
