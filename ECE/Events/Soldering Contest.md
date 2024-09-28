@@ -4,12 +4,12 @@ Dive into the heat of competition at our 'Soldering Challenge: Sparks of Precisi
 Unleash your soldering skills as you embark on a thrilling journey to craft flawless electrical connections. Participants, armed with soldering irons, race against the clock to masterfully solder a given circuit on a board. Judges will scrutinize each creation, assessing the craftsmanship based on neatness, precision, speed, and overall excellence.
 
 ## Registration fee
-Rs. 100/- per individual
+Rs. 200/- per individual
 
 ## Event Schedule   
 | Date     | Time | Venue | Duration |
 | -------- | ---- | ------- | ------ |
-| TBD | TBD| TBD  | 2.5 Hours |
+| 18.10.2024 | TBD| TBD  | 2.5 Hours |
 
 ## Rules
 - It's an individual participation challenge.
@@ -24,6 +24,8 @@ attempt the challenge.
 - The soldering iron gets hot, so participants must exercise caution.
 - Avoid touching the element or tip of the soldering iron.
 - Wash your hands after using the solder.
+- For boys, shirts should be neatly tucked in, and for girls' hair should be neatly tied up.
+- They should not be wearing clothes which could 
 
 ## Prizes
 1<sup>st </sup> Prize - Rs. 2000
