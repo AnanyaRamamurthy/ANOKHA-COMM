@@ -26,19 +26,19 @@ The ALGO-ML challenge awaits your genius!
 
 | Date | Time | Venue | Duration |
 |--|--|--| -- |
-| TBD | TBD | TBD| 3 Hours |
+| 18.10.2024 | TBD | TBD| 4.5 Hours |
   
 
 ## Rules
 
-*  A team must consist of three members.
+*  A team must consist of 3 members.
 
 * **Round 1**: 90 minutes; **Round 2**: 180 minutes
 
 ## Prize Money
 
-- **1st Place:** ₹1200
-- **2nd Place:** ₹800
+- **1st Place:** ₹4000
+- **2nd Place:** ₹2000
 - Participation certificates will be provided for every registered participant.
 
 ## Department
