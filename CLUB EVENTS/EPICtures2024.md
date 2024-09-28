@@ -5,10 +5,17 @@ Dive into EPICtures, where Team Media's pioneering short film contest meets a sy
 
 
 ## Event Schedule:
+
+Last day for Registration: October 3, 2024
+Last day for submission of Short film: October 5, 2024
 | Date    | Time | Venue | 
 | ------- | ---- | --------------------- | 
-| TBD | TBD |TBD| 
+| TBD | 10:30 AM to 12:30 PM |TBD| 
 
+## Registration 
+Rs.500/- 
+
+Number of members in a Team: 5-7
 
 ## Rules:
 - All submissions must be at least 3 minutes long and can last up to 30 minutes, excluding the end credits.
@@ -21,15 +28,18 @@ Dive into EPICtures, where Team Media's pioneering short film contest meets a sy
 - The link should be emailed to teammedia@cb.amrita.edu, with the subject as EPICtures Entry. The email should also contain your registered name along with a short description about the film.
 
 ## Prize Money:
-- First prize: Rs. 4000/-
-- Second prize: Rs. 2000/-
-- Third prize: Rs. 1000/-
+- First prize: Rs. 6000/-
+- Second prize: Rs. 4000/-
+- Third prize: Rs. 2000/-
 - Special awards: Best Director, Best Editor, Best D.O.P, Best Music Director, Best Actor
   
 ## Organised by
 Team Media
 
 ## Contact
-M K Eniyan - 8870154133
 
-Vitalian - 7358972660
+NAME: Alooysius Vitalian J , Eniyan MK
+
+Contact Number: 7358972660 , 8870154133
+
+Position in Club: Office Bearer
