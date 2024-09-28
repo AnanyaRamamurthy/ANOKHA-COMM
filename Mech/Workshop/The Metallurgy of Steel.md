@@ -1,6 +1,6 @@
-## THE METALLURGY OF STEEL
+## Steel Metallurgy in Engineering Applications‬
 
-Metallurgy of Steel promises to be an enlightening seminar that delves into the intricate processes of steel production and the sophisticated classification of steel types. The event will highlight the significant impact of various phases within steels on their mechanical properties and microstructures, offering attendees a comprehensive understanding of this essential material. This seminar presents an invaluable opportunity for knowledge enhancement and networking with industry peers. 
+Dive into the essentials of Steel Metallurgy in this detailed 2-hour lecture designed for engineers. Discover the pivotal role of steel properties and processing across multiple engineering applications, with a special focus on the Automotive Sector. Understand the criteria for material selection and the performance implications. Equip yourself with knowledge that drives innovation in steel utilization and technology.
 
 ## Speaker
 
@@ -16,13 +16,11 @@ This workshop will provide an interactive session with the participants on the m
 
 ## Registration Fee
 
-Rs. 1200/-
+Rs. 400/-
 
 ## Event Schedule
 
-| Date | Time |  Duration |
-| --- | ---| ---| 
-| TBD | TBD | 1 Day 
+
 
 ## Organized By
 
