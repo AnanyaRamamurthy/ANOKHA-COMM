@@ -26,8 +26,8 @@ Rs. 600/- per team
      
 5. **General Rules**:
    - Use of external help or online resources during any round is strictly prohibited.
-   - Teams must arrive on time for each round, or they will face disqualification.
-   - BYOD (Bring Your Own Device) is mandatory. Teams failing to bring their devices will be disqualified.
+   - Teams must arrive on time for each round.
+   - BYOD (Bring Your Own Device) is mandatory. 
    - **Judging Criteria**: Based on accuracy, creativity, and teamwork in the design.
 
 ## Prize  
