@@ -22,7 +22,6 @@ Rs. 1000 per person
 | Date          | Time | Duration       | Venue         |
 |---------------|------|----------------|---------------|
 | 18.10.2024 | TBD  | Half day per day | CP lab 1 (AB1) |
-|---------------|------|----------------|---------------|
 | 17.10.2024 | TBD  | Half day per day | CP lab 1 (AB1) |
 
 ## Organized By
