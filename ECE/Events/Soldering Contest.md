@@ -25,7 +25,7 @@ attempt the challenge.
 - Avoid touching the element or tip of the soldering iron.
 - Wash your hands after using the solder.
 - For boys, shirts should be neatly tucked in, and for girls' hair should be neatly tied up.
-- They should not be wearing clothes which could get entangled in the circuits. They should compulsorily wear shoes, which are laced-up or tied, preferably rubber soled.
+- They should not be wearing clothes which could get entangled in the circuits. They should compulsorily wear shoes, which are laced-up or tied, preferably rubber soled. Floaters, Slippers, Slip-ons, any other sort of casual footwear are not permitted.
 - In the event of any discrepancies, the determinations made by the Judges shall be deemed conclusive.
 
 ## Prizes
