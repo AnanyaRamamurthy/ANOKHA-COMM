@@ -13,7 +13,7 @@ Last day for submission of Short film: October 5, 2024
 | TBD | 10:30 AM to 12:30 PM |TBD| 
 
 ## Registration 
-Rs.500/- 
+Rs.500/-  per Team
 
 Number of members in a Team: 5-7
 
