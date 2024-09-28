@@ -20,7 +20,6 @@ Rs. 400/-
 |------------|------|----------|------------------------|
 | 18.10.2024 | TBD  | 1 Day    | Seminar hall in AB 1   | 
 
-This table now clearly presents the date, time, duration, and venue of the event in a single row.
 ‭
 
 ## Organized By
