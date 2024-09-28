@@ -32,3 +32,6 @@ Rs. 500 per person
 
 Department of Mechanical Engineering
 
+For any queries, Contact
+
+Santhosh Sharma SS: 8056592997
