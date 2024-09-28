@@ -1,6 +1,6 @@
 # Maze Mayhem
 
-Step into a world of challenges and excitement with Maze Mayhem! This full-day event will test your team's ability to solve problems, navigate physical mazes, and crack esoteric programming languages. Whether you’re a skilled coder or love a good challenge, this event is packed with fun and intellectual tests across three unique rounds. Get your team together and be prepared to compete for the ultimate prize!
+Step into the thrilling world of Maze Mayhem, where teamwork, intellect, and strategy will be tested in this full-day event! Prepare for a series of exciting challenges that blend physical puzzles with mental tests. Starting with Shoot Your Luck, teams will use precision to earn easier or tougher questions based on their marksmanship. Then, in Dungeon Hunting, navigate a complex maze, choosing between varying difficulty levels that require solving questions along the way. Finally, test your coding prowess in **Esoteric Programming**, where you'll crack unconventional languages and solve increasingly difficult problems. It’s a race against time and your opponents, so gather your team and get ready to claim victory!
 
 ## Registration Fee  
 Rs. 600/- per team
@@ -34,5 +34,8 @@ Rs. 600/- per team
 - **2nd Place**: Rs. 2500/-  
 - **3rd Place**: Rs. 1500/-  
 
+## Organized by
+Department of Computer Science Engineering
+
 ## Contact  
-Vishnu: 8220152817
+Yejnkashari Meghana K : 9392967791
