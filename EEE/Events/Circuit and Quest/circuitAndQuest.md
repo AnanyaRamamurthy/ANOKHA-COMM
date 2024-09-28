@@ -32,7 +32,7 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 
 ## Prize Money
 - 1st Place: Rs. 4500/-
-- 2nd Place: Rs. 2000/-
+- 2nd Place: Rs. 2500/-
 - Participation certificates will be provided for every registered participant.
 
 ## Department
