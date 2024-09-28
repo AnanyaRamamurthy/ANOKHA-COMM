@@ -1,13 +1,13 @@
-# – Republic of GameDevs - An Immersive Game Development Workshop
+# Republic of GameDevs - An Immersive Game Development Workshop
   
 ## Description
 The Game Development workshop offers a comprehensive introduction to the world of video game creation. Participants will learn the core principles of game design,
 programming, and development, with a focus on creating immersive and interactive experiences. The workshop will cover various aspects of game development, including conceptualization, prototyping, coding, and testing.
 
 ## Speaker
-Name: Ms. Roopa
+Name: CIR
 
-Company: Microsoft
+Company: CIR
 
 ## Objectives
 * To gain a solid understanding of the principles of game development
