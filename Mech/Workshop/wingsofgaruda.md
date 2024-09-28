@@ -29,3 +29,8 @@ Rs. 1300 per person
 
 ## Organized By
 
+Department of Mechanical Engineering
+
+For any queries, Contact
+
+Santhosh Sharma SS: 8056592997
