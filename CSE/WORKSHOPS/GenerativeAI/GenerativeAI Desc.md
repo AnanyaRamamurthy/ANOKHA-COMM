@@ -1,1 +1,1 @@
-Gain a hands-on experience understanding and working with Generative AI technologies.
+Delve into the depths of Generative AI, from basics to 
