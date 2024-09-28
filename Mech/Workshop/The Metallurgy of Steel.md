@@ -31,4 +31,3 @@ Department of Mechanical Engineering
 
 For any queries, contact:
 
-Mahalakshmi Jayaraman - 7708656683
