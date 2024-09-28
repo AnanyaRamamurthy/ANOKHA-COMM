@@ -20,9 +20,11 @@ Venture into the cutting-edge realm of nanotechnology in healthcare to explore i
 Rs. 400/-
 
 ## Event Schedule
-| Date | Time | Duration |  Venue |
-| --- | ---| ---| ---|
-| 18.10.2024 | TBD | 1 Day |  Seminar hall in AB‬‭ 1‬ |
+| Date       | Time | Duration | Venue                  |
+|------------|------|----------|------------------------|
+| 18.10.2024 | TBD  | 1 Day    | Seminar hall in AB 1   | 
+
+This table now clearly presents the date, time, duration, and venue of the event in a single row.
 ‭
 
 ## Organized By
