@@ -1,6 +1,6 @@
 # Maze Mayhem
 
-Step into the thrilling world of Maze Mayhem, where teamwork, intellect, and strategy will be tested in this full-day event! Prepare for a series of exciting challenges that blend physical puzzles with mental tests. Starting with Shoot Your Luck, teams will use precision to earn easier or tougher questions based on their marksmanship. Then, in Dungeon Hunting, navigate a complex maze, choosing between varying difficulty levels that require solving questions along the way. Finally, test your coding prowess in **Esoteric Programming**, where you'll crack unconventional languages and solve increasingly difficult problems. It’s a race against time and your opponents, so gather your team and get ready to claim victory!
+Step into the thrilling world of Maze Mayhem, where teamwork, intellect, and strategy will be tested in this full-day event! Prepare for a series of exciting challenges that blend physical puzzles with mental tests. Starting with Shoot Your Luck, teams will use precision to earn easier or tougher questions based on their marksmanship. Then, in Dungeon Hunting, navigate a complex maze, choosing between varying difficulty levels that require solving questions along the way. Finally, test your coding prowess in Esoteric Programming, where you'll crack unconventional languages and solve increasingly difficult problems. It’s a race against time and your opponents, so gather your team and get ready to claim victory!
 
 ## Registration Fee  
 Rs. 600/- per team
