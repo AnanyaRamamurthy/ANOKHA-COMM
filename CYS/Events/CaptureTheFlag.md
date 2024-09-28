@@ -14,3 +14,9 @@ Rs. 500/- per team
 - **1st prize** – Rs. 15,000/-
 - **2nd prize** – Rs. 10,000/-
 - **3rd prize** – Rs. 5,000/-
+
+
+## Organized By
+Department: TIFAC-CORE in Cyber Security
+
+Event Coordinator: 
