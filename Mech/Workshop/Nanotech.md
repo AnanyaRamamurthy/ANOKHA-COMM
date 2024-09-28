@@ -27,5 +27,4 @@ Department of Mechanical Engineering
 
 For any queries, Contact
 
-Lakshan S: 7790042004
 Santhosh Sharma SS: 8056592997
