@@ -9,9 +9,9 @@ Name:
 Company: 
 
 ## Objectives
-* Understand the core principles and technologies underpinning Generative AI. 
+* Understand the core principles and technologies behind Generative AI. 
 
-* Learn how to build and optimize generative models for various content types. 
+* Learn how to build and optimize generative models for various types of media.
 
 * Gain practical experience with leading GenAI tools and frameworks. 
 
