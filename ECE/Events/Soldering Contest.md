@@ -21,11 +21,12 @@ the given duration.
 attempt the challenge.
 
 ## Safety Precautions
-- The soldering iron gets hot, so participants must exercise caution.
+- Participants must exercise caution while using the Soldering iron.
 - Avoid touching the element or tip of the soldering iron.
 - Wash your hands after using the solder.
 - For boys, shirts should be neatly tucked in, and for girls' hair should be neatly tied up.
-- They should not be wearing clothes which could 
+- They should not be wearing clothes which could get entangled in the circuits. They should compulsorily wear shoes, which are laced-up or tied, preferably rubber soled.
+- In the event of any discrepancies, the determinations made by the Judges shall be deemed conclusive.
 
 ## Prizes
 1<sup>st </sup> Prize - Rs. 2000
