@@ -29,5 +29,7 @@ Rs. 400/-
 
 Department of Mechanical Engineering
 
-For any queries, contact:
+For any queries, Contact
+
+Santhosh Sharma SS: 8056592997
 
