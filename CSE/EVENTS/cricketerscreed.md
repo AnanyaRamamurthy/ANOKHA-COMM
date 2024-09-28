@@ -1,1 +1,36 @@
+# Cricketer’s Creed - Auction
 
+Enter the thrilling arena of Cricketer's Creed: IPL Auction, where strategy and data manipulation collide! You’re not just bidding for players — you're crafting your dream team by issuing secret commands to add, update, or even remove underperformers. Keep your wits sharp because unexpected "queries" could turn the auction on its head. Compete against other teams in parallel auctions, and the squads with the best average player ratings will claim victory. It's all about quick thinking, smart queries, and auction domination!
+
+## Registration Fee  
+Rs. 1200/- per team
+
+## Event Schedule  
+| Date       | Time                    | Venue                                   |
+|------------|-------------------------|-----------------------------------------|
+| 18.10.2024 | 9:30 am - 4:00 pm  | AB3 classrooms (4 - 5 classrooms) |
+
+## Rules
+1. **Team Size**: 4 members per team.
+2. **Auction**:
+   - Teams will be divided into groups based on registrations, with each group having a separate, simultaneous auction.
+   - Players will have predefined ratings.
+   - Use secret commands to add players to your team, update stats, or remove players in real time.
+   - Surprise queries may be introduced to shake up the auction process.
+3. **Winning Criteria**:
+   - Teams will compete to build the squad with the highest average rating.
+   - The top 3 teams across all auctions will win the prizes.
+
+## Prize  
+- **1st Place**: Rs. 10,000/-  
+- **2nd Place**: Rs. 6,000/-  
+- **3rd Place**: Rs. 4,000/-  
+
+## Resources Required  
+- **BYOD**: Participants must bring their own devices for the auction.
+
+## Organized by  
+Department of Computer Science and Engineering
+
+## Contact  
+Yejnkashari Meghana K : 9392967791
