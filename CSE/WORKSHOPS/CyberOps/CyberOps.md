@@ -1,7 +1,7 @@
 # CyberOps
 
 ## Description
-This workshop will enable participants to complete the Cyber Ops Associate certification program, which will equip them with the tactical knowledge and skills that Security Operations Center (SOC) teams for effective detection and response to cybersecurity threats.
+This workshop will enable participants to complete the Cyber Ops Associate certification program, which will equip them with the tactical knowledge and skills that Security Operations Center (SOC) teams require for effective detection and response to cybersecurity threats.
 
 ## Speaker
 Name: 
