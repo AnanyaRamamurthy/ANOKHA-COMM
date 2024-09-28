@@ -20,7 +20,7 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 
 | Date | Time | Venue | Duration |
 |--|--|--|--|
-| TBD | TBD  | TBD| 2.5 Hours |
+| 17.10.2024 | TBD | TBD| 2.5 Hours |
 
   
 ## Rules
@@ -31,8 +31,8 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 -   **Round 2: Treasure Hunt:** Become a detective extraordinaire! Use QR codes to find the clues to complete the last circuit in MATLAB. The team with the **most reliable** circuit takes home all the glory! 
 
 ## Prize Money
-- 1st Place: Rs. 1500/-
-- 2nd Place: Rs. 1000/-
+- 1st Place: Rs. 4500/-
+- 2nd Place: Rs. 2000/-
 - Participation certificates will be provided for every registered participant.
 
 ## Department
