@@ -1,11 +1,7 @@
 ## Nano Technology in Health Care and Tips for Incubating Start-Ups
 Venture into the cutting-edge realm of nanotechnology in healthcare to explore its potential to revolutionize diagnostics and treatments. This workshop will provide a deep understanding of nanotechnology's diverse applications and its transformative impact on medical fields. Additionally, the speaker will offer insights on incubating startups, guiding attendees on launching and scaling innovative healthcare solutions.
 ## Speaker
-- Mr. Krishnadas Ganapathy
-- Accomplished entrepreneur and visionary leader in engineering services
-- Robust experience in BIW development, assembly planning, and greenfield projects in automotive and aerospace sectors
-- Chief Executive Officer of Pradaan Innovation Labs and SSS Simulation Design Services
-- Manufacturing engineering, tooling, new product development in automotive and aerospace industries
+Mr. Krishnadas Ganapathy is an accomplished entrepreneur and visionary leader in engineering services, with a robust background in BIW development, assembly planning, and greenfield projects within the automotive and aerospace sectors. He currently serves as the Chief Executive Officer of Pradaan Innovation Labs and SSS Simulation Design Services. His expertise extends to manufacturing engineering, tooling, and new product development, specifically in the automotive and aerospace industries.
 
 ## Outcomes
 - Empower participants with a nuanced comprehension of how nanotechnology can significantly enhance medical interventions.
