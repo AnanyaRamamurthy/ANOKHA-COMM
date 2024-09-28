@@ -11,16 +11,25 @@ Rs. 1200/- per team
 | 18.10.2024 | 9:30 am - 4:00 pm  | AB3 classrooms |
 
 ## Rules
-1. **Team Size**: 4 members per team.
-2. **Auction**:
-   - Teams will be divided into groups based on registrations, with each group having a separate, simultaneous auction.
+
+1. **Team Size**:  
+   - 4 members per team.
+
+2. **Auction**:  
+   - Teams will be divided into groups based on the number of registrations, with each group having its own simultaneous auction.
    - Players will have predefined ratings.
-   - Use secret commands to add players to your team, update stats, or remove players in real time.
-   - Surprise queries may be introduced to shake up the auction process.
-3. **Winning Criteria**:
-   - Teams will compete to build the squad with the highest average rating.
-   - The top 3 teams across all auctions will win the prizes.
-4. **BYOD**: Participants must bring their own devices for the auction.
+   - Teams must use secret commands to add players to their team, update stats, or remove underperformers in real time.
+   - Surprise player queries may be introduced during the auction to disrupt the process and add unpredictability.
+
+3. **Winning Criteria**:  
+   - Teams will compete to assemble the squad with the highest average player rating.
+   - The top 3 teams across all parallel auctions will be awarded based on the overall performance of their teams.
+     
+4. **General Rules**:
+   - No external assistance or use of unauthorized online resources is allowed during the event.
+   - Participants must bring their own devices for the auction.
+   - Teams must arrive on time.
+   - Any team engaging in unfair practices or violating the rules will be disqualified.
    
 ## Prize  
 - **1st Place**: Rs. 10,000/-  
