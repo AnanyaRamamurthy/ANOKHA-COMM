@@ -1,6 +1,5 @@
 ## Nano Technology in Health Care and Tips for Incubating Start-Ups
-Embark on a journey into the cutting-edge realm of nanotechnology applications in healthcare with the aim of elucidating its potential to revolutionize diagnostics and treatment methodologies. The workshop endeavors to instill a profound understanding of the diverse applications of nanotechnology, emphasizing its transformative impact on the medical landscape.
-
+Venture into the cutting-edge realm of nanotechnology in healthcare to explore its potential to revolutionize diagnostics and treatments. This workshop will provide a deep understanding of nanotechnology's diverse applications and its transformative impact on medical fields. Additionally, the speaker will offer insights on incubating startups, guiding attendees on launching and scaling innovative healthcare solutions.
 ## Speaker
 - Mr. Krishnadas Ganapathy
 - Accomplished entrepreneur and visionary leader in engineering services
@@ -11,6 +10,7 @@ Embark on a journey into the cutting-edge realm of nanotechnology applications i
 ## Outcomes
 - Empower participants with a nuanced comprehension of how nanotechnology can significantly enhance medical interventions.
 - Equip participants to contribute to innovative advancements in healthcare, fostering a mindset geared towards embracing the possibilities presented by nanotechnology.
+- Gain insights on starting and scaling nanotech healthcare startups.
 
 ## Participant Engagement
 - Active engagement is paramount in this immersive workshop.
