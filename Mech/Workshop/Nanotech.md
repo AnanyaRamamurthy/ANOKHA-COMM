@@ -12,21 +12,17 @@ Venture into the cutting-edge realm of nanotechnology in healthcare to explore i
 - Equip participants to contribute to innovative advancements in healthcare, fostering a mindset geared towards embracing the possibilities presented by nanotechnology.
 - Gain insights on starting and scaling nanotech healthcare startups.
 
-## Participant Engagement
-- Active engagement is paramount in this immersive workshop.
-- Hands-on activities
-- Thought-provoking discussions
-- In-depth case studies
-- Participants are not mere observers but active explorers, delving into the transformative role of nanotechnology in healthcare.
-- Synthesis of theoretical knowledge and practical insights, enabling participants to grasp the intricacies of nanotechnology and its revolutionary impact on the future of medical practices.
+### Participant Engagement
+- Engage in thought-provoking discussions that challenge and expand your understanding of nanotechnology in healthcare.
+- Analyze in-depth case studies to see real-world applications and outcomes of nanotechnological innovations.
 
 ## Registration Fee
-Rs. 800/-
+Rs. 400/-
 
 ## Event Schedule
-| Date | Time | Duration |
+| Date | Time | Duration |  
 | --- | ---| ---|
-| TBD | TBD | 1 Day
+| 18.10.2024 | TBD | 1 Day
 
 ## Organized By
 Department of Mechanical Engineering
