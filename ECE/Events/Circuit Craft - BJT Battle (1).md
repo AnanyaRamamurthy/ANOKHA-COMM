@@ -1,21 +1,23 @@
 ﻿# Circuit craft - BJT Battle
 
-Step into the world of electronic brilliance with the BJT Challenge – where innovation flows through every circuit! Round 1 kicks off with the Rapid Fire Crossword, an exciting blend of education and entertainment. Solve an electronic-themed crossword while racing against the clock! In Round 2, BJT Trouble, participants become circuit investigators, fixing issues in a circuit with BJT transistors. Equipped with SPICE software, they diagnose and rectify the circuit within a tight time frame, merging theory with hands-on expertise. Participants are expected to bring their own laptops for simulations.
+Step into the world of electronic brilliance with the BJT Challenge – where innovation flows through every circuit! The challenge begins with a high-energy electronics-themed crossword in Round 1, where contestants must solve quickly to beat the clock. Those who succeed become electronic detectives in Round 2, tasked with unraveling mysteries within a faulty circuit adorned with BJT transistors. Armed with SPICE software, they must swiftly diagnose, rectify, and breathe life back into the circuit, seamlessly merging theory with hands-on expertise. Can you rise to the challenge and electrify the competition?
 
 ## Registration fee
-Rs. 150/- per team
+Rs. 200/- per team
 
 ## Event Schedule   
 | Date     | Time | Venue | Duration |
 | -------- | ---- | ------- | ------ |
-| TBD | TBD | TBD | 2.5 hours |
+| 17.10.2024 | TBD | TBD | 2.5 hours |
 
-## Rules and Guidelines
+##  Guidelines
 - Each team must consist of 3 members.
 - Participants must bring their own laptops with Spice software for simulating circuits in Round 2.
 - Boys are required to have neatly tucked-in shirts, while girls should have their hair neatly tied up.
 - Participants must avoid clothing that may become entangled in circuits. It is mandatory to wear securely laced shoes with rubber soles.
 - Floaters, slippers, slip-ons, or any other casual footwear are not allowed.
+
+##  Rules 
 - Only the teams clearing round 1 will be moved on to round 2.
 - The teams will be assessed based on the time taken to complete the task, accuracy, and 
 complexity with which the task is completed.
@@ -32,6 +34,6 @@ Certificates will be awarded to both participants and winners.
 ## Organised by
 Department of Electronics and Communication Engineering
 
-For any queries, Contact:
+For any queries, contact:
 - Harshini M - 9884245441
 - Sri Abhishek Kulkarni - 7989387517
