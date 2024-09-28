@@ -1,2 +1,2 @@
 ## Nanosatellite Design Workshop - SatelliteSpark
-Immerse in NanoSat design: Learn, create, innovate. Unleash space exploration potential!
+Dive into NanoSat design: Learn, build, and innovate to unlock the future of space exploration!
