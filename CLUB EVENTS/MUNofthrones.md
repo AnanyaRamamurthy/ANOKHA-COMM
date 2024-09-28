@@ -17,19 +17,19 @@
 
 
 ## Registration 
-Rs.150/- per person
+Rs.250/- per person
 
 
 ## Prize Money
-1st place- Rs. 1000
+1st place- Rs. 2500
 
-2nd place- Rs. 500
+2nd place- Rs. 1500
 
 ## Event Schedule
 
 | Date | Time | Venue | Duration |
 | --- | ---| ---| --- |
-| TBD | TBD | TBD |8 hrs |
+| 17-10-2024 | 9:30 AM to 5:30 PM | TBD |8 hrs |
 
 
 ## Organized By
