@@ -21,11 +21,10 @@ Rs. 750/- per team
    - A campus-wide QR code treasure hunt. Each QR code unlocks cryptic clues related to PC components, guiding you to the next location.
 5. **Round 4 (PC Assemble)**:
    - Assemble a high-performance PC using components unlocked from QR codes in previous rounds. Teams will race to complete the assembly with precision and speed.
-
-## General Rules
-- Use of external help or online resources is strictly prohibited during any round.
-- Teams must arrive on time.
-- BYOD (Bring Your Own Device) is mandatory for the first two rounds. 
+6. General Rules
+   - Use of external help or online resources is strictly prohibited during any round.
+   - Teams must arrive on time.
+   - BYOD (Bring Your Own Device) is mandatory for the first two rounds. 
 
 ## Prize  
 - **1st Place**: Rs. 5000/-  
