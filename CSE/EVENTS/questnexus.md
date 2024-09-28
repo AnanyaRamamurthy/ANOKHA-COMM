@@ -1,7 +1,7 @@
 
 # Hyper Maze Challenge: The Ultimate Tech Treasure Hunt
 
-Get ready for a thrilling full-day event, where you'll embark on a maze-like journey across files, links, cryptic QR codes, and finally assembling a high-performance PC. This four-round challenge will test your technical skills, problem-solving, and speed. Gather your team and dive into the world of Hyper Maze!
+Prepare for an action-packed full-day event with **Hyper Maze**, where your technical skills and problem-solving abilities will be put to the test. Starting with navigating hidden files and directories, you'll then explore a maze of links to uncover hidden treasures. Next, embark on a campus-wide QR code hunt, solving cryptic clues to advance. Finally, race to assemble a high-performance PC using the components you've unlocked along the way. Gather your team and dive into this thrilling challenge, where strategy and speed are key to victory!
 
 ## Registration Fee  
 Rs. 750/- per team
