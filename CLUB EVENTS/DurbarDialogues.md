@@ -28,6 +28,9 @@ Rs. 100/- per head
 Amrita Toastmasters Club
 
 ## Contact
+
 Name: Shaun Sunny - 8086849596
+
 Contact Number: 8086849596
+
 Position: Club President
