@@ -37,13 +37,13 @@ Be prepared to spark your ingenuity in the Circuit Conundrum, an electrifying ch
 
 | Date | Time | Venue | Duration |
 |--|--|--|--|
-| TBD  | TBD  | TBD| 5 Hours |
+| 18.10.2024  | TBD  | TBD| 5 Hours |
   
 
   ## Prize Money
 
--   **1st Place:** ₹1500
--   **2nd Place:** ₹1000
+-   **1st Place:** ₹4500
+-   **2nd Place:** ₹2500
 
 ## Department
 
