@@ -1,6 +1,3 @@
-Here’s **DesignVerse: The Battle of Creativity and Skill** with the **Judging Criteria** integrated into the **Rules** section as per your request:
-
----
 
 # DesignVerse: The Battle of Creativity and Skill
 
