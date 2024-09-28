@@ -23,13 +23,13 @@ Prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where b
 
 | Date | Time | Venue | Duration |
 |--|--|--| -- |
-| TBD |  TBD | TBD| 3 Hours |
+| 17.10.2024 |  TBD | TBD| 3 Hours |
 
   
 ## Prize Money
 
--    **1st Place:** ₹1100
--    **2nd Place:** ₹600
+-    **1st Place:** ₹4000
+-    **2nd Place:** ₹2000
 
 ## Organised by
 
