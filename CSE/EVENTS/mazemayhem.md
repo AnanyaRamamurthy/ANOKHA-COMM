@@ -10,16 +10,6 @@ Rs. 600/- per team
 |------------|-------------------------|-----------------------------------------|
 | 17.10.2024 | 9:30 am - 4:00 pm (with lunch break) | AB3 classrooms (Round 1 & 2), AB3 Computer Labs (PG & Hardware Labs for Round 3) |
 
-## Event Rounds  
-- **Round 1: Shoot Your Luck**  
-Test your marksmanship skills! Hit tougher targets to receive easier questions. Miss? Face the curse of solving a hard question. Each team gets three shots, and strategy is key!
-  
-- **Round 2: Dungeon Hunting**  
-Adventure awaits! Choose between an easy, medium, or hard path in a maze. Easy routes require solving more questions, while hard routes offer fewer but tougher problems. Be the first to reach the end of the maze to win the round.
-  
-- **Round 3: Esoteric Programming**  
-Prepare to dive into bizarre programming languages! Teams will receive test cases or outputs, and you’ll have to figure out the weird logic behind them. As time passes, the problems get harder, so quick thinking is essential.
-
 ## Rules
 1. **Team Size**: 3 members per team.
 2. **Round 1 (Shoot Your Luck)**:
