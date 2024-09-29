@@ -28,6 +28,6 @@ Immerse yourself in the elegance of Codebot2.0, where teams of three refine Larg
 3<sup>rd </sup> Prize - Rs. 1000
 
 ## Organised by
-- School of Artificial Intelligence
+Department of Artificial Intelligence
 
 ## Contact Information
