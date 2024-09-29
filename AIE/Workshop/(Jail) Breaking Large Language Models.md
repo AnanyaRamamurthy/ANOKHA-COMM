@@ -31,7 +31,3 @@ Rs 600/- per person
 School of Artificial Intelligence and The Center for Excellence in Computational Engineering and Networking (CEN)
 
 For further details, contact:
-
-Yellina Sribhargav - 6300057149
-
-G Manasvi - 9971379065
