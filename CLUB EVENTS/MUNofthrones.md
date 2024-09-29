@@ -1,6 +1,5 @@
 #  MUN of Thrones
-  
-## Description
+
 Immerse yourself in the thrilling world of diplomacy and strategy with our MUN Simulation Workshop! This unique event is designed to sharpen your political, strategic, and diplomatic skills as you navigate an imaginary geopolitical crisis. Participants will step into the shoes of key governmental roles, working in teams to negotiate, expand their influence, and respond to evolving challenges in a futuristic, dystopian world. Guided by experienced MUN Club members, you’ll enhance your critical thinking, research, and diplomacy skills, all while competing for the winning edge in a high-stakes simulation.
 
 ## Registration fee
