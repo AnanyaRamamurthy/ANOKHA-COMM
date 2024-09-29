@@ -1,36 +1,27 @@
 #  MUN of Thrones
   
 ## Description
- To give participants a unique exposure to the MUN world and its goals, by awakening their diplomatic, political, and strategic skills. In the process, the MUN Club members will share their expertise in helping struggling participants find new strategies to improve their research, critical thinking, and diplomatic skills to increase their stakes of winning in the simulation. These will also strongly impart in them a life-long roadmap and guide to improving their level.
+Immerse yourself in the thrilling world of diplomacy and strategy with our MUN Simulation Workshop! This unique event is designed to sharpen your political, strategic, and diplomatic skills as you navigate an imaginary geopolitical crisis. Participants will step into the shoes of key governmental roles, working in teams to negotiate, expand their influence, and respond to evolving challenges in a futuristic, dystopian world. Guided by experienced MUN Club members, you’ll enhance your critical thinking, research, and diplomacy skills, all while competing for the winning edge in a high-stakes simulation.
 
-## Objectives
-*  Unique exposure to the MUN world
-*  Teaching Diplomacy
-*  Political and Strategy skill development
-
-## Outcomes 
-*  Political Skill Application 
-*  Increased Knowledge
-*  Confidence Building
-*  Exposure to Diverse Perspectives
-*  Critical Evaluation of Arguments
-
-
-## Registration 
+## Registration fee
 Rs.250/- per person
 
-
-## Prize Money
-1st place- Rs. 2500
-
-2nd place- Rs. 1500
-
 ## Event Schedule
-
 | Date | Time | Venue | Duration |
 | --- | ---| ---| --- |
 | 17-10-2024 | 9:30 AM to 5:30 PM | TBD |8 hrs |
 
+## Guidelines
+- Participants will be divided into teams of four, each representing a nation with roles such as War General, Propaganda Journalist, Advisor, and Information Expert.
+- Set on a projected map of a dystopian continent, teams will negotiate, form alliances, and expand resources over a set period. The evolving political scenarios created by players will influence the agenda of the MUN.
+-  The event will culminate in a traditional MUN session where teams present position papers, form blocs, and debate resolutions.
+-   Points are awarded by judges, and the bloc with the majority vote wins, with the top-performing team in the winning bloc crowned the overall champion.
+
+
+## Prize Money
+1st place- Rs. 2500/-
+
+2nd place- Rs. 1500/-
 
 ## Organized By
 Amrita Model United Nations Society
