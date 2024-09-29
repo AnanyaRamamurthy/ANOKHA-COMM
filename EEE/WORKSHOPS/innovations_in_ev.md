@@ -22,7 +22,7 @@ Rs. 500/-
 ### **Event Schedule**  
 | Date       | Time | Duration | Venue                  |
 |------------|------|----------|------------------------|
-| [Insert Date] | TBD  | 1 Day (Morning and Evening Sessions) | Seminar Hall, AB 1 |
+| 17.10.2024| Full Day   | TBD | Power Systems Lab |
 
 ### **Organized By**  
 Department of Electrical and Electronics Engineering 
