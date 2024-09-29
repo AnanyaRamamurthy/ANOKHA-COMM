@@ -13,7 +13,7 @@ Rs. 125/- per head
 # Event Schedule
 | Date | Time | Venue |
 | --- | ---| ---|
-|TBD|TBD|TBD|
+|17th October 2024|TBD|TBD|
 
 # Rules
 - This is a solo event.
