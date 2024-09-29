@@ -29,6 +29,6 @@ Natyasudha
 ## Contact
 
 For any queries contact:
--  M.V.S.N Roshan Reddy: 8903418770
-- Sree Gayathry A.R: 7736539166
+* M.V.S.N Roshan Reddy: 8903418770
+* Sree Gayathry A.R: 7736539166
 Position: Club Presidents
