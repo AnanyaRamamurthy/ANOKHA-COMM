@@ -1,2 +1,2 @@
 ## Durbar Dialogues
-Historic figures tackle modern issues like unemployment & illiteracy. Challenge: convince judges their solutions work today.
+Historical figures face off in a battle of solving modern day issues like unemployment and illiteracy.
