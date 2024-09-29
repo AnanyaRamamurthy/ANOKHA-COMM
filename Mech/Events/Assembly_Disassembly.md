@@ -1,22 +1,30 @@
-﻿
+﻿#  Roboclench
 
+## Objectove
 
+To test participants' creativity, engineering skills, and problem-solving abilities by designing and building gripper robots capable of completing complex tasks.
 
-> 
+## Rules
 
-#  Assembly and Disassembly of Components
+Participants will design and build gripper robots that must complete two rounds of tasks. The robots will be judged on their speed and efficiency in completing these challenges.
 
-Gear up for an adrenaline-fueled challenge presented by the Mechanical Engineering Department: the Assembly and Disassembly of Components! Participants will dive into the intricacies of machinery as they dismantle and reassemble complex components with precision and finesse in a race against time. Get ready to test your mettle in multiple rounds of intense competition, where every nut, bolt, and gear counts. Are you prepared to showcase your mechanical prowess and emerge as the ultimate engineering champion?
-  
+Round 1: Robots must pick up three cubes and place them individually within a designated circle.
+
+Round 2: Robots must pick up the cubes and stack them vertically on top of each other after ascending a ramp.
+
+Criteria: The total time taken to complete both rounds will determine the winners. The two teams with the fastest combined times will be declared champions.
 
 ## Registration Fee
- ₹ 600/- per team
+
+ ₹ 300/- per team
+
+Number of participants in a Team: 3
 
   
 ## Event Schedule
 | Date | Time | Venue | Duration |
 | --- | ---| --- | --- |
-| TBA| TBA |TBA | 3 hrs |
+| 17-10-2024 | TBA |Robotics Building Block | 3 hrs |
 
 ## Rules and Regulations
 - A team will consist of 4 members.
@@ -24,11 +32,10 @@ Gear up for an adrenaline-fueled challenge presented by the Mechanical Engineeri
 ## Prize Money
 - 1st prize - Rs.1500/-
 - 2nd prize - Rs.1000/-
-- 3rd prize - Rs.500/-
 
 ## Organised by
 Department of Mechanical Engineering
 
 Student coordinator:
 
-Penugonda Sumanth - 7382636096
+NA
