@@ -31,6 +31,3 @@ Immerse yourself in the elegance of Codebot2.0, where teams of three refine Larg
 - School of Artificial Intelligence
 
 ## Contact Information
-- Pranish 9398345873
-- Likhitha 6300031116
-
