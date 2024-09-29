@@ -26,7 +26,7 @@ Interactive sessions, Hands-on virtual labs, coding exercises and Q&A segments f
 ## Event Schedule   
 | Date     | Time | Duration |
 | -------- | ---- | ------- |
-| TBD | TBD  | 1 Day     |
+| 18th October 2024 | TBD  | 1 Day     |
 
 ## Registration Fee
 Rs. 549/- per person
