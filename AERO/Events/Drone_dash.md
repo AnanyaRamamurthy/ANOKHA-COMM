@@ -23,8 +23,8 @@ Rs. 7000 per team
 - Third Prize: Rs. 20000
 
 ## Organised by
-- The department of Aerospace Engineering
+The department of Aerospace Engineering
 
 For any queries, contact: 
 - Aditya TR - 9361770145
-- Varun K -  70109 87363
+- Varun K - 7010987363
