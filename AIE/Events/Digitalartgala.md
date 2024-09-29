@@ -10,19 +10,17 @@ Participate in the Design Artistry Challenge! This event invites teams of two to
 | TBD| TBD| TBD | 2 Hours |
 
 ## Rules
-1)Participants must be in teams of 2.
+1. Participants must be in teams of 1-2.
 
-2)Designs must be submitted within the specified deadline
+2. Designs must be submitted within the specified deadline
 
-3)All must be original creations of the participants. Plagiarism is strictly prohibited.
+3. All must be original creations of the participants. Plagiarism is strictly prohibited.
 
-4)Designs will be judged based on creativity, artistic quality and adherence to the theme.
+4. Designs will be judged based on creativity, artistic quality and adherence to the theme.
 
-5)Any form of cheating will result in the immediate disqualification of the respected team.
+5. Any form of cheating will result in the immediate disqualification of the respected team.
 
-6)Participants must maintain respectful and professional behaviour throughout the event.
-
-7)Submissions must be sent before the specified deadline.
+6. Participants must maintain respectful and professional behaviour throughout the event.
 
 ## Prize Money
 1<sup>st </sup> Prize - Rs. 1000
@@ -32,9 +30,7 @@ Participate in the Design Artistry Challenge! This event invites teams of two to
 3<sup>rd </sup> Prize - Rs. 500
 
 ## Organised by 
-- School of Artificial Intelligence
+Department of Artificial Intelligence
 
 ## Contact Information
-- Pranish 9398345873
-- Likhitha 6300031116
 
