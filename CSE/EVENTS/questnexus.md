@@ -27,9 +27,9 @@ Rs. 750/- per team
    - BYOD (Bring Your Own Device) is mandatory for the first two rounds. 
 
 ## Prize  
-- **1st Place**: Rs. 5000/-  
-- **2nd Place**: Rs. 3500/-  
-- **3rd Place**: Rs. 2500/-  
+- **1st Place**: Rs. 7000/-  
+- **2nd Place**: Rs. 5000/-  
+- **3rd Place**: Rs. 3000/-  
 
 ## Organized by  
 Department of Computer Science and Engineering
