@@ -16,21 +16,25 @@ Rs. 100/- per head
 
 ## Rules 
 - Participants will be divided into teams of 3, each representing a historical figure.
-- There will be a series of rounds where participants will be encouraged to develop creative solutions to the different aspects of the problem statement. 
+- There will be a series of rounds where participants will be encouraged to develop creative solutions to the different aspects of the problem statement.
+- Round 1 -- Will encourage contestants to come up with creative solutions to the given problem, keeping in mind the entities they represent (historical figures in this case).
+
+- Round 2 -- They will be encouraged to form alliances to build more viable solutions (eg: A king could collaborate with an administrator, who may have better policies.) 
+
+- Round 3 -- This is the ultimate round carrying the most weightage, wherein each solution will be subjected to scrutiny from a panel of judges. Here, contestants must exhibit their speaking and critical thinking skills and fortify their arguments. Teams will aim to convince the judges that their solution is worthy of deeper thought and implementation.   
+
 - Each team will be graded on a set of criteria for their solution.
 
 ## Prize Money
-1st place- Rs. 3000
+1st place- Rs. 3000/-
 
-2nd place- Rs. 2000
+2nd place- Rs. 2000/-
 
 ## Organized By
 Amrita Toastmasters Club
 
 ## Contact
 
-Name: Shaun Sunny - 8086849596
+Shaun Sunny - 8086849596
 
-Contact Number: 8086849596
 
-Position: Club President
