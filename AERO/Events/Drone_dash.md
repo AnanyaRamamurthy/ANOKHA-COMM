@@ -27,4 +27,4 @@ The department of Aerospace Engineering
 
 For any queries, contact: 
 - Aditya TR - 9361770145
-- Varun K - 7010987363
+- Varun K   - 7010987363
