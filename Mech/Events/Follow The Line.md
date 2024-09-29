@@ -9,11 +9,15 @@ To test participants' engineering skills, problem-solving abilities, and underst
 Participants will design and build autonomous robots within the dimensions of 20x20x20 cm. These robots must follow a black line on a white background without deviating from the path. The robots will compete in two rounds
 
 Round 1: Qualification Round
+
 ● A relatively simple path will be provided.
+
 ● The top 5 teams with the fastest completion times will qualify for Round 2.
 
 Round 2: Final Round
+
 ● A more complex path will be provided.
+
 ● The team with the fastest completion time in this round will be declared the winner.
 
 ## Registration Fee
