@@ -1,7 +1,7 @@
 # “On Cloud9”- An Immersive Cloud Computing Workshop
 
 ## Description
-Immerse yourself into the 
+Experience the realm of cloud computing, diving into its architecture, security features, deployment models and more. Practice creating, configuring, and managing resources like virtual machines, storage, and databases on a cloud platform.
 
 ## Speaker
 Name: 
@@ -9,13 +9,13 @@ Name:
 Company: 
 
 ## Objectives
-
+Aims to equip contestants with a clear understanding of cloud computing fundamentals
 
 ## Outcomes
-
+Participants will leave with the knowledge of service models, the practical advantages and applications, along with practical experience in using cloud platforms
 
 ## Participant Engagement
-Interactive sessions, Hands-on virtual labs, coding exercises and Q&A segments for active learning
+Interactive discussions, Hands-on experience, and real-world use case discussions 
 
 ## Event Schedule   
 | Date     | Time | Duration |
