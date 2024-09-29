@@ -10,8 +10,8 @@ Rs. 250/- per team
 # Event Schedule
 | Date | Time | Venue |
 | --- | ---| ---|
-|18-10-24|TBD|TBD|
-|19-10-24|TBD|TBD|
+|18-10-24|9:00 AM - 5:00 PM|TBD|
+|19-10-24|9:00 AM - 5:00 PM|TBD|
 
 # Rules
 - Number of members per team: 3 - 5
