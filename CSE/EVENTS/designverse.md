@@ -28,7 +28,7 @@ Rs. 600/- per team
    - Use of external help or online resources during any round is strictly prohibited.
    - Teams must arrive on time for each round.
    - BYOD (Bring Your Own Device) is mandatory. 
-   - **Judging Criteria**: Based on accuracy, creativity, and teamwork in the design.
+   - **Judging Criteria**: Based on accuracy, creativity, and technical execution in the design.
 
 ## Prize  
 - **1st Place**: Rs. 5000/-  
