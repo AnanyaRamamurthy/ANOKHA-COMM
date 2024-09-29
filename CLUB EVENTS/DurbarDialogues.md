@@ -1,6 +1,5 @@
 # Durbar Dialogues
   
-## Description
 Ever wondered how Sethu Lakshmi Bayi of Travancore would deal with unemployment? How would Chanakya approach the problem of illiteracy? How would the administrators and thinkers of the past navigate the problems of our world? What would you do if you found yourself in their shoes?
 
 Come, join us in 'Durbar Dialogues', and turn a historical gaze to modern problems. Sharpen your imagination and research skills and convince our judges that the minds of yore are keen enough for the problems of today.
