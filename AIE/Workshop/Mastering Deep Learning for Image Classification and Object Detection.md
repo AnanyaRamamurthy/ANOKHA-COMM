@@ -1,0 +1,34 @@
+# Mastering Deep Learning for Image Classification and Object Detection
+
+## Description
+This workshop focuses on Convolutional Neural Networks (CNNs) used for image classification and object detection. Participants will explore key concepts like transfer learning and pre-trained networks, followed by hands-on sessions using Jetson Nano to build their own image classifiers and object detectors with YOLO (You Only Look Once). They will also create custom models and learn how to optimize deep learning techniques for real-world applications.
+
+## Speaker
+Name: Lomin Joy, Senior Project Engineer
+
+Company: IPTIF, IIT Palakkad
+
+## Objectives
+1. Understand how image classifiers work, focusing on Convolutional Neural Networks (CNNs).
+2. Explore transfer learning and leverage pre-trained networks for more efficient model training.
+3. Dive deep into object detection techniques, focusing on YOLO (You Only Look Once).
+
+## Outcomes
+By the end of the workshop, participants will have gained both theoretical knowledge and practical experience in building deep learning models for image classification and object detection. They will be equipped to apply these concepts in solving real-world problems using customized models.
+
+## Participant Engagement
+The workshop will include hands-on sessions where participants actively build and fine-tune their own image classifiers and object detectors using YOLO, ensuring an interactive and practical learning experience.
+
+## Event Schedule   
+| Date     | Time | Duration |
+| -------- | ---- | ------- |
+| 17th October | TBD  | 1 Day     |
+
+## Registration Fee
+Rs. 900/- per person
+
+## Organized By
+School of Artificial Intelligence and The Center for Excellence in Computational Engineering and Networking (CEN)
+
+For further details, contact:
+
