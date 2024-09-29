@@ -5,7 +5,7 @@ Embark on an exhilarating journey into IoT and Raspberry Pi at our exclusive wor
 
 ## Speaker(s)
 * Dr.Kuntal Das Barman, Assistant General Manager at ADAS, Vehicle Technology, Volvo Group Trucks Technology
-- Kuntal Das Barman, PhD, brings a wealth of experience with over 19 years in Research and Development. His journey covers everything from coming up with research ideas to turning them into actual products. He's been involved in various roles, starting from individual contributor to taking charge of product development.
+ Kuntal Das Barman, PhD, brings a wealth of experience with over 19 years in Research and Development. His journey covers everything from coming up with research ideas to turning them into actual products. He's been involved in various roles, starting from individual contributor to taking charge of product development.
 Kuntal's expertise isn't limited to one area – he's spent a decade in Aerospace and over 8 years in the Automotive industry. He's worked on projects both big and small, from in-house Proof of Concept development to collaborating with universities and industries on larger-scale research.
 In a nutshell, Kuntal is a seasoned professional who knows how to turn innovative ideas into real-world solutions, and he's done it successfully in both Aerospace and Automotive sectors.
 
@@ -13,7 +13,7 @@ Company: Volvo
 
 * Mr.B S Rajaram 
 
-Company:Volvo  
+  Company:Volvo  
 
 ## Objectives
 The key concepts that will be covered include introduction and evolution of IoT, introduction to the Raspberry Pi Hardware and its importance, introduction to associated peripherals, importance of IoT projects in real life, popular and useful IoT projects in practice, concept of IoT Access Technologies, areas of application: smart cities and smart grids, sensors and actuators, edge and fog.
@@ -30,8 +30,8 @@ Rs.1200/- per person
 
 | Date | Time | Duration (per session) | Venue |
 | --- | ---| ---|---|
-|TBD | TBD | 3 hours |TBD|
-|TBD| TBD | 3 hours |TBD|
+|16th October 2024| TBD | 3 hours |Embedded Computing Lab (AB2)|
+|17th October 2024| TBD | 3 hours |Embedded Computing Lab (AB2)|
 
 ## Organized By
 Department of Electronics and Communication Engineering
