@@ -20,7 +20,7 @@ Interactive sessions, practical labs, and Q&A segments for active learning
 ## Event Schedule   
 | Date     | Time | Duration |
 | -------- | ---- | ------- |
-| TBD | TBD  | 1 Day     |
+| 18th October 2024 | TBD  | 1 Day     |
 
 ## Registration Fee
 Rs. 549/- per person
