@@ -7,11 +7,9 @@ Unlock networking mysteries with our exhilarating workshop, 'Computer Networks P
 * Name: Rohit Athreya
 * Rohit Athreya, an esteemed alumnus of Amrita Vishwa Vidyapeetham, Coimbatore, is a seasoned Network System Test Engineer with over four years of experience. Currently at Arista Networks, he specializes in designing and validating customer networks, excelling in technologies like MP-BGP, MPLS, Segment-routing, RSVP, VPN, and IGP protocols like OSPF and IS-IS. His expertise also extends to Flex-algo, VPLS, MACsec, VxLAN, DNS, and other data center technologies. He has collaborated with top-tier clients like Meta and SpaceX, Comcast, contributing significantly to the design and functional validation of intricate networking solutions, including the Meta AI network.. Alongside his core role, he actively mentors at the Arista Internship Program, shaping the next generation of networking professionals.
 
-* Name: Ekanthalingam V
-* Ekanthalingam V is an Embedded Developer and Trainer at Manfree Technologies in Coimbatore. He graduated with a BE in Electronics and Communication Engineering from Kathir College of Engineering in 2022. With over 2 years of experience, Ekanthalingam has handled various industrial projects focusing on STM32, PIC Microcontroller, Arduino, and more. He has conducted sessions on "Embedded Systems & IoT" at RVS College of Engineering & Technology, Coimbatore, and "Embedded Systems using STM32" at SNS College of Technology, Coimbatore.
-  
-* Name: Amruth Gudigar
-* Amruth is an Application Engineer at TETCOS LLP, with a Bachelor's degree in Computer Science and more than 4 years of experience. He specializes in Wireless Sensor Networks and Internet of Things, and has delivered workshops at esteemed institutions like NITs, BITS, VITs, and several universities across India. Amruth's proficiency in NetSim and WireShark adds significant value to his expertise in computer networks.
+* Name: Manjunath 
+* Manjunath is an Application Engineer at TETCOS LLP,
+   with a Bachelor's degree in Computer Science and more than 4 years of experience. He specializes in Wireless Sensor Networks and Internet of Things, and has delivered workshops at esteemed institutions like NITs, BITS, VITs, and several universities across India. Amruth's proficiency in NetSim and WireShark adds significant value to his expertise in computer networks.
 
 
 ## Objectives
@@ -51,8 +49,8 @@ Rs.1200/- per person
 
 | Date | Time | Duration | Venue |
 | --- | ---| ---|---|
-|TBD|TBD| 5.5 hours|TBD|
-|TBD|TBD|5.5 hours|TBD|
+|16th October 2024|TBD| 5.5 hours|IT Lab 4 (AB2)|
+|17th October 2024|TBD|5.5 hours|IT Lab 4 (AB2)|
 
 ## Organized By
 Department of Electronics and Communication Engineering
