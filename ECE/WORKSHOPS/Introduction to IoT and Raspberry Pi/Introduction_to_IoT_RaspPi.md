@@ -1,6 +1,6 @@
-# AutoPi Nexus: IoT Auto Tech
+# Introduction to IoT and Raspberry Pi
   
-
+## Description
 Embark on an exhilarating journey into IoT and Raspberry Pi at our exclusive workshop! Explore IoT's evolution, Raspberry Pi's pivotal role, and practical applications in smart cities and grids. Gain hands-on experience in Python programming, interfacing peripherals, and implementing small projects. Whether you're a curious student or tech enthusiast, this workshop promises invaluable insights and skills. Reserve your spot now to unlock the potential of IoT and Raspberry Pi! 
 
 ## Speaker(s)
