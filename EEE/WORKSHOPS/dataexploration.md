@@ -21,7 +21,7 @@ Rs. 500/-
 ### **Event Schedule**  
 | Date       | Time | Duration | Venue                  |
 |------------|------|----------|------------------------|
-| [Insert Date] | TBD  | 4 Hours | [Insert Venue] |
+| 18.10.2024 | TBD  | 4 Hours | Sandeepani Hall |
 
 ### **Organized By**  
 Department of Electrical and Electronics Engineering (EEE)
