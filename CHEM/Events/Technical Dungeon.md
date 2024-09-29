@@ -1,4 +1,4 @@
-# Tehcnical Dungeon
+# Technical Dungeon
 
 Technical Dungeon is an exciting multi-round competition designed to test participants' team dynamics, knowledge, and quick thinking. Across three engaging games, teams will compete for the top spot, with cumulative scores determining the winners. Each game presents unique challenges that combine science, strategy, and teamwork, making it a thrilling event for all involved.
 
