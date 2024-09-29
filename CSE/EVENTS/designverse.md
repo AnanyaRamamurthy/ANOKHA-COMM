@@ -32,8 +32,8 @@ Rs. 600/- per team
 
 ## Prize  
 - **1st Place**: Rs. 5000/-  
-- **2nd Place**: Rs. 2500/-  
-- **3rd Place**: Rs. 1500/-  
+- **2nd Place**: Rs. 3000/-  
+- **3rd Place**: Rs. 2000/-  
 
 ## Organized by  
 Department of Computer Science and Engineering
