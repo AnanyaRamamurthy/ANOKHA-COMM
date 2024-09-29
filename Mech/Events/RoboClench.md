@@ -26,9 +26,6 @@ Number of participants in a Team: 3
 | --- | ---| --- | --- |
 | 17-10-2024 | TBA |Robotics Building Block | 3 hrs |
 
-## Rules and Regulations
-- A team will consist of 4 members.
-
 ## Prize Money
 - 1st prize - Rs.1500/-
 - 2nd prize - Rs.1000/-
