@@ -36,7 +36,7 @@ Rs. 600/- per team
 - **3rd Place**: Rs. 1500/-  
 
 ## Organized by  
-Department of Computer Science Engineering
+Department of Computer Science and Engineering
 
 ## Contact  
 Yejnkashari Meghana K : 9392967791
