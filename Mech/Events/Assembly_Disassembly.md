@@ -1,6 +1,6 @@
 ﻿#  Roboclench
 
-## Objectove
+## Objective
 
 To test participants' creativity, engineering skills, and problem-solving abilities by designing and building gripper robots capable of completing complex tasks.
 
