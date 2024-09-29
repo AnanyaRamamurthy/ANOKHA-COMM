@@ -32,9 +32,9 @@ Rs. 1200/- per team
    - Any team engaging in unfair practices or violating the rules will be disqualified.
    
 ## Prize  
-- **1st Place**: Rs. 10,000/-  
-- **2nd Place**: Rs. 6,000/-  
-- **3rd Place**: Rs. 4,000/-  
+- **1st Place**: Rs. 20,000/-  
+- **2nd Place**: Rs. 9,000/-  
+- **3rd Place**: Rs. 6,000/-  
 
 ## Organized by  
 Department of Computer Science and Engineering
