@@ -1,33 +1,31 @@
 # Triple Trouble
-Triple Trouble brings teams together for a series of five rounds filled with challenges and excitement. Teammates will have to strategize and communicate, navigating twists, turns, and surprises along the way. Four teams that enter the final round will receive exciting cash prizes! Join us as we redefine the way you perceive math, making it an adventure you won't want to miss!
+
+Step into the world of Triple Trouble, where the excitement of games meets the brilliance of mathematics! This is your golden ticket to an unforgettable experience where the fusion of excitement and education takes center stage. Across 5 thrilling rounds, you'll face unexpected twists, secret challenges, and time-sensitive tasks that will keep you on your toes. Compete with other teams as you calculate your way to victory, with the top 4 teams in the final round earning cash prizes. This challenge goes beyond numbers — it’s about using your wits and speed to stay ahead in the game!
 
 ## Registration Fee
-Rs. 150/- per team
+Rs. 300/- per team
 
 ## Event Schedule   
 | Date     | Time      | Venue |
 | -------- | --------- | ---- |
-| TBD | TBD | TBD |
+| Day 1: 17.10.2024 | 9:00 am - 11:00 am, 2:00 pm - 4: 00 pm | TBD |
+| Day 2: 18.10.2024 | 9:00 am - 11:00 am, 2:00 pm - 4: 00 pm | TBD |
+| Day 3: 19.10.2024 | 9:00 am - 11:00 am | TBD |
 
 
 ## Rules
--  Each team contains three members.
 
-**DAY-1** 
-- In Round 1, participants randomly pair up and draw lots from a box containing 7-8 games, with around 30 teams advancing to the next round.
-- Round 2, dubbed "EX-QUIZ-ME!!" features participants solving 30 questions related to aptitude and critical thinking within a 30-minute time frame, with the top 16 teams progressing.
-
-**DAY-2**
-- Round 3, titled "Bottle Bomb",  sees teams divided into groups of 4, where volunteers flip water bottles, and the last person holding the bottle when time expires must solve a math quiz in 30 seconds to avoid elimination; two teams from each group move forward.
-- Round 4, named "AUCTION", involves teams bidding on players using base game credits, with each player pre-assigned a rating; teams must form a 7-player team, and the top 4 teams with the lowest total player ratings advance.
-
-**DAY-3**
-- In Round 5, "ENDGAME", each team nominates a seeker who navigates a 6x6 board blindfolded, while two other team members outside the board solve mazes and direct the seeker to a specific tile. Movement on the board is determined by the order in which teams solve the mazes, with the first team to reach their designated tile declared the winner, followed by the runners-up.
+- Teams must consist of 3 members. Each participant can only be part of one team.
+- All teams must register before the deadline to compete and must provide accurate information.
+- All the teams must be present at the venue at least 10 mins before the start time.
+- Working of each round will be explained by the organizers at the start of the round.
+- Participants are required to adhere to the rules and regulations established by the organizers.
+- Any form of cheating, plagiarism, or unethical behaviour will result in immediate disqualification.
 
 ## Prize Money
-- 1st Place: Rs. 2000/-
-- 2nd Place: Rs. 1500/-
-- 3rd Place: Rs. 500/-
+- 1st Place: Rs. 6000/-
+- 2nd Place: Rs. 4000/-
+- 3rd Place: Rs. 2000/-
 
-## Contact
-Vishnu: 8220152817
+## For any queries contact:
+Name: 
