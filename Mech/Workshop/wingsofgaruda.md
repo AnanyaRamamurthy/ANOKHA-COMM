@@ -30,8 +30,8 @@ Rs. 1300 per person
 
 | Date                | Time | Duration          | Venue                         |
 |---------------------|------|-------------------|-------------------------------|
-| 18.10.2024  | TBD  | 4 hours per day   | Sudhamani Hall / Acharya Hall |
-| 17.10.2024  | TBD  | 4 hours per day   | Sudhamani Hall / Acharya Hall |
+| 18.10.2024  | 9:00 AM | 4 hours per day | Sudhamani Hall |
+| 17.10.2024  | 9:00 AM  | 4 hours per day| Sudhamani Hall |
 
 ## Organized By
 
@@ -39,4 +39,5 @@ Department of Mechanical Engineering
 
 For any queries, Contact
 
-Santhosh Sharma SS: 8056592997
+- Santhosh Sharma SS: 8056592997
+- Yashashvi Agarwal: 7904332011
