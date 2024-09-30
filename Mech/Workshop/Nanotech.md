@@ -8,7 +8,7 @@ Mr. Krishnadas Ganapathy is an accomplished entrepreneur and visionary leader in
 - Equip participants to contribute to innovative advancements in healthcare, fostering a mindset geared towards embracing the possibilities presented by nanotechnology.
 - Gain insights on starting and scaling nanotech healthcare startups.
 
-### Participant Engagement
+## Participant Engagement
 - Engage in thought-provoking discussions that challenge and expand your understanding of nanotechnology in healthcare.
 - Analyze in-depth case studies to see real-world applications and outcomes of nanotechnological innovations.
 
