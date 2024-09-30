@@ -20,21 +20,20 @@ Round 2: Final Round
 
 ● The team with the fastest completion time in this round will be declared the winner.
 
+Number of participants in a Team: 2-3
+
 ## Registration Fee
 
  ₹ 175/- per team
-
-Number of participants in a Team: 2-3
-
   
 ## Event Schedule
 | Date | Time | Venue | Duration |
 | --- | ---| --- | --- |
-| 17-10-2024 | TBA |Robotics Building Block | 3 hrs |
+| 17-10-2024 | TBA |Robotics Block Building | 3 hrs |
 
 ## Prize Money
-- 1st prize - Rs.1250/-
-- 2nd prize - Rs.750/-
+- 1st prize - Rs.4000/-
+- 2nd prize - Rs.2000/-
 
 ## Organised by
 Department of Mechanical Engineering
