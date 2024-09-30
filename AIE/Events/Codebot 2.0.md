@@ -10,15 +10,11 @@ Immerse yourself in the elegance of Codebot2.0, where teams of three refine Larg
 | TBD | TBD | TBD | 8 Hours |
 
 ## Rules
-1. Participants must be in teams of 3.
-
-2. All submissions and tasks must be completed within the specified deadline.
-
-3. The decisions made by the judges are final.
-
-4. Any and all forms of cheating will result in the immediate disqualification of the respected team.
-
-5. Participants must maintain respectful and professional behaviour throughout the event.
+- Participants must be in teams of 3.
+- All submissions and tasks must be completed within the specified deadline.
+- The decisions made by the judges are final.
+- Any and all forms of cheating will result in the immediate disqualification of the respected team.
+- Participants must maintain respectful and professional behaviour throughout the event.
 
 ## Prize Money
 1<sup>st </sup> Prize - Rs. 2000
@@ -30,4 +26,8 @@ Immerse yourself in the elegance of Codebot2.0, where teams of three refine Larg
 ## Organised by
 Department of Artificial Intelligence
 
-## Contact Information
+For any queries, contact:
+
+Pranish Kumar - 9398345873
+
+Anerud Thiyagarajan - 9444798447
