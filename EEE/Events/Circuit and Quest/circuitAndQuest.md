@@ -4,12 +4,6 @@ How well do you know your circuits? How well can you wrangle with puzzles under 
 
 With two electrifying rounds, Circuit and Quest is sure to tickle your inner circuit-tackling prodigy.
 
-**This event is perfect for:**
-
--   Students looking to test their knowledge of circuits
--   People who are passionate about problem-solving
--   People who love quizzes and treasure hunts.
-
 ## Registration
 
 - Registration fee: Rs. 350/- per team
