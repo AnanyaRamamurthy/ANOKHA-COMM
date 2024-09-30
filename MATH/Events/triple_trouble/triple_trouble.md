@@ -27,5 +27,8 @@ Rs. 300/- per team
 - 2nd Place: Rs. 4000/-
 - 3rd Place: Rs. 2000/-
 
+## Organized by
+The Department of Mathematics
+
 ## For any queries contact:
 Name: 
