@@ -3,6 +3,13 @@ Explore the groundbreaking world of nanotechnology in healthcare, where advancem
 ## Speaker
 Mr. Krishnadas Ganapathy is an accomplished entrepreneur and visionary leader in engineering services, with a robust background in BIW development, assembly planning, and greenfield projects within the automotive and aerospace sectors. He currently serves as the Chief Executive Officer of Pradaan Innovation Labs and SSS Simulation Design Services. His expertise extends to manufacturing engineering, tooling, and new product development, specifically in the automotive and aerospace industries.
 
+## Objectives
+- Understand the groundbreaking role of nanotechnology in revolutionizing healthcare diagnostics and treatments.
+- Explore real-world applications of nanotechnology in medical science through case studies and expert insights.
+- Equip participants with practical knowledge to start and scale nanotech healthcare startups.
+- Foster a mindset that embraces innovation and entrepreneurial approaches in the healthcare sector.
+- Empower participants to contribute to advancements in healthcare using cutting-edge nanotechnology solutions.
+
 ## Outcomes
 - Empower participants with a nuanced comprehension of how nanotechnology can significantly enhance medical interventions.
 - Equip participants to contribute to innovative advancements in healthcare, fostering a mindset geared towards embracing the possibilities presented by nanotechnology.
