@@ -44,8 +44,8 @@ Rs.1200/- per person
 
 | Date | Time | Duration | Venue |
 | --- | ---| ---| ---|
-|16th October 2024|TBD|4 hours+3 hours|Communication Engineering Lab (AB2)|
-|17th October 2024|TBD|4 hours+3 hours|Communication Engineering Lab (AB2)|
+|16th October 2024|TBD|TBD |Communication Engineering Lab (AB2)|
+|17th October 2024|TBD|TBD |Communication Engineering Lab (AB2)|
 
 ## Organized By
 Department of Electronics and Communication Engineering
