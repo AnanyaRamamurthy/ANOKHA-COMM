@@ -25,4 +25,5 @@ Rs. 300/- per person
 The Department of Mathematics
 
 ## For any queries contact
-Name: 
+- Sribalakrishnan: 8668038727
+- Aparna K S: 9940816128
