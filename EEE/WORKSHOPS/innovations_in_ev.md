@@ -1,5 +1,5 @@
 ## **Innovations in EV Architecture and Charging Infrastructure: Challenges and Opportunities** 
-This workshop provides a comprehensive exploration of electric vehicle (EV) charging infrastructure within the context of the rapidly evolving automotive technology landscape. Participants will delve into the critical role that charging infrastructure plays in supporting the efficient and eco-friendly mobility delivered by electric vehicles. With a focus on the interaction between EV components, including advanced Battery Management Systems (BMS), Vehicle-to-Grid (V2G) technology, and smart inverters, the workshop will address the current challenges and innovations shaping the future of electric mobility. Participants will gain essential knowledge and hands-on experience, empowering them to contribute to the development of next-generation EV charging solutions.
+This workshop offers a comprehensive exploration of electric vehicle (EV) charging infrastructure within the context of the automotive technology landscape. Participants will understand the critical role that charging infrastructure plays in supporting the efficient and eco-friendly mobility delivered by electric vehicles. With a focus on the interaction between EV components, including advanced Battery Management Systems (BMS), Vehicle-to-Grid (V2G) technology, and smart inverters, the workshop will address the current challenges and innovations shaping the future of electric mobility. Participants will gain essential knowledge and hands-on experience, empowering them to contribute to the development of next-generation EV charging solutions.
 
 ## **Speaker**  
 Mr. Karthikeyan Palanisamy, Managing Director at Zeon Charging, and Mr. Tamilarasu S, Technical Expert at Bosch Global Software Technologies, will lead this workshop. They bring years of expertise in EV infrastructure, smart inverters, and grid technology. With their vast industry knowledge, they will offer participants valuable insights into the future of EV architecture and charging solutions.
@@ -15,12 +15,12 @@ Mr. Karthikeyan Palanisamy, Managing Director at Zeon Charging, and Mr. Tamilara
 - Analyze real-world case studies to understand the application and outcomes of EV innovations in infrastructure design and deployment.
 
 ## **Registration Fee**  
-Rs. 500/-
+Rs. 900/-
 
 ## **Event Schedule**  
 | Date       | Time | Duration | Venue                  |
 |------------|------|----------|------------------------|
-| 17.10.2024| Full Day   | TBD | Power Systems Lab |
+| 17.10.2024| Full Day   | TBD | TBD |
 
 ## **Organized By**  
 Department of Electrical and Electronics Engineering 
