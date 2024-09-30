@@ -12,20 +12,17 @@ Objective: To evaluate participants' Arduino programming skills and their abilit
    
 5. Evaluation: Solutions will be judged based on correctness, efficiency, and creativity.
 
-
-## Event Format
-
 1. Problem Statement Distribution: Participants will receive the problem statement at the beginning of the event.
    
 3. Programming Time: Participants will have a set amount of time to develop their Arduino code.
    
 5. Submission: Completed Arduino codes must be submitted before the deadline.
 
+ Number of Participants per Team: 2
+ 
 ## Registration Fee
 
  ₹ 200/- per Team
-
- Number of Participants per Team: 2
   
 ## Event Schedule
 | Date | Time | Venue | Duration |
