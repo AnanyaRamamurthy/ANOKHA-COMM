@@ -22,7 +22,7 @@ Be prepared to spark your ingenuity in the Circuit Conundrum, an electrifying ch
 -   **Component identification:** Decipher the hidden circuit from picture to schematic.
 -   **Connect the dots:** Bridge the gap between theory and practical application.
 
-## Event Details
+-   4 members per team
 
 -   **Round 1 duration:** 90 minutes
 -   **Round 2 duration:** 120 minutes
@@ -32,7 +32,6 @@ Be prepared to spark your ingenuity in the Circuit Conundrum, an electrifying ch
 
 
 -   **Registration fee: Rs. 300/- per team.**
--   4 members per team
 -   **Limited spots are available.**
 
 ## Event Schedule
