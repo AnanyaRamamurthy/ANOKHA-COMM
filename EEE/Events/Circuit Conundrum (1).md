@@ -1,6 +1,8 @@
 # Circuit Conundrum
 Be prepared to spark your ingenuity in the Circuit Conundrum, an electrifying challenge that will push your logic to the limit! This event is the perfect opportunity for you to put your knowledge about circuits and logic gates to test. Decode clues, build puzzles, troubleshoot, and display your understanding of circuits in this event. Grab this opportunity and try to navigate your way out of this conundrum!
 
+## Rules
+
 **Round 1:**
 
 -   **Decode cryptic clues:** Work together to identify the target circuit based on mysterious hints.
