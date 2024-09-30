@@ -1,1 +1,1 @@
-﻿Explore Steel Metallurgy: Impact on engineering & automotive innovation!
+﻿Explore Steel Metallurgy: Impact on engineering and automotive innovation!
