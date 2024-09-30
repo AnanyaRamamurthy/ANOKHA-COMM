@@ -11,7 +11,22 @@ Rs. 400/- per team
 | -------- | ---- | ------- | -------- |
 | TBD | TBD  | TBD     | 4 hours  |
 
-## Bot Specifications
+# Rules
+- Participants can compete in groups of up to 5 members.
+- If the bot comes out of the course completely or it is immobile for more than 10 seconds at any point in the course it will be given a second chance to restart the race from the end of the previous obstacle.
+-  The design specifications must be strictly followed; any violation will lead to penalties and disqualification.
+- If the robot by any chances falls from the bridge, the robot will be kept back to the
+previous checkpoint crossed with a penalty. The decision of the judges will be final and
+abiding.
+- In case of any technical breakdown or physical damage during the race, the bot can be
+repaired and can be continued from the end of the previous obstacle, but the timer
+remains running. Additionally, the repair time will be added to the total race time, and
+any repair exceeding 5 minutes will result in the disqualification of the bot from the
+current race.
+- The safety of the bot is the complete responsibility of the team.
+-  All regular students with a valid identity card of their respective educational institutes are eligible to participate in the event.
+
+  ### Bot Specifications 
 - The Bot must not exceed the dimensions 30x30x30cm excluding the remote control.
 However, a tolerance of 10% is acceptable.
 - The Bot must be completely controllable using a wireless remote control.
@@ -33,28 +48,13 @@ mobility are strictly not allowed.
 middle of a race will not be allowed.
 
 
-## Arena Specifications
+### Arena Specifications 
 - The Arena will be shown to the teams only at the start of the event.
 - The Bot must travel through different terrains and additionally the track would contain 
 obstacles to make the contest more challenging.
 - The Arena would have muddy, slippery, and oily surfaces in the course. The surface would 
 also have gravel, small rocks, broken glass pieces etc. and the bot should be able to surpass all these obstacles.
 - Track width is a maximum of 60cm and a minimum of 30cm.
-
-## Rules
-- Participants can compete in groups of up to 5 members.
-- If the bot comes out of the course completely or it is immobile for more than 10 seconds at any point in the course it will be given a second chance to restart the race from the end of the previous obstacle.
--  The design specifications must be strictly followed; any violation will lead to penalties and disqualification.
-- If the robot by any chances falls from the bridge, the robot will be kept back to the
-previous checkpoint crossed with a penalty. The decision of the judges will be final and
-abiding.
-- In case of any technical breakdown or physical damage during the race, the bot can be
-repaired and can be continued from the end of the previous obstacle, but the timer
-remains running. Additionally, the repair time will be added to the total race time, and
-any repair exceeding 5 minutes will result in the disqualification of the bot from the
-current race.
-- The safety of the bot is the complete responsibility of the team.
--  All regular students with a valid identity card of their respective educational institutes are eligible to participate in the event.
 
 
 ## Prizes
