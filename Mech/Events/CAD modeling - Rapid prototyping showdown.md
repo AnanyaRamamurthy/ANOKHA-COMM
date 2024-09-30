@@ -2,8 +2,7 @@
 
 ## Objective
 
-To assess participants' CAD modeling skills and their ability to quickly and accurately create 3D models based on given problem statements.
-
+The objective is to evaluate participants' CAD modeling skills by assessing their ability to efficiently and precisely create 3D models in response to specific problem statements. The focus is on measuring their technical proficiency, speed, and accuracy in translating requirements into detailed models.
 
 ## Rules
 
