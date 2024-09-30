@@ -18,4 +18,7 @@ Rs. 300/- per team
 ## Organized By
 Department: TIFAC-CORE in Cyber Security
 
-Event Coordinator: 
+## For any queries contact:
+- Rahul Shankar V: 9940973791
+- Ponvedica M S: 9345979304
+
