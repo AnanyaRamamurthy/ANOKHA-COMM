@@ -2,6 +2,8 @@
   
 Prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where binary puzzles collide with logic gate mastery! Are you ready to decipher the unsolvable and outsmart the impossible? Then mark your calendars and prepare to enter the arena! ENCODE & DECODE awaits your brilliance!
 
+## Rules
+
  **Test your decoding skills in Round 1:**
 
 -   Crack **five logic gate riddles** hidden within binary sequences.
