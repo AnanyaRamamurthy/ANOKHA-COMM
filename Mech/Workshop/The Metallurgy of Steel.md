@@ -6,7 +6,7 @@ Dive into the essentials of Steel Metallurgy in this detailed 2-hour lecture des
 
 Dr. G. Balachandran is a distinguished figure in the metallurgical field, with a career that includes roles such as a Scientist at DMRL, Principal Engineer at Ashok Leyland, CTO at Kalyani Carpenter Special Steels, and VP(R&D) at JSW Steels. Currently, he is an Advisor to JSW Steels and chairs the Sub-committee on Professional Educational Courses (SPECs) at the Indian Institute of Metals, Kolkata, reflecting his commitment to both industry advancement and education in metallurgy.
 
-##Objectives
+## Objectives
 
 - Understand the role of steel metallurgy in engineering, with a focus on automotive applications.
 - Learn about steel properties, grades, and processing techniques for structural and component parts.
