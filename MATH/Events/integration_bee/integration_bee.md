@@ -21,5 +21,8 @@ Rs. 300/- per person
 - 1st prize – Rs. 6000/-
 - 2nd prize – Rs. 4000/-
 
+## Organized by
+The Department of Mathematics
+
 ## For any queries contact
 Name: 
