@@ -1,6 +1,6 @@
 # Technical Dungeon
 
-Technical Dungeon is an exciting multi-round competition designed to test participants' team dynamics, knowledge, and quick thinking. Across three engaging games, teams will compete for the top spot, with cumulative scores determining the winners. Each game presents unique challenges that combine science, strategy, and teamwork, making it a thrilling event for all involved.
+Enter the exciting world of the Technical Dungeon, where teams face ultimate tests of knowledge, strategy, and teamwork! This fast-paced competition challenges participants through dynamic games that push scientific know-how and quick thinking to the limit. From timed tasks to luck-driven challenges, each round demands collaboration and problem-solving. Only the sharpest minds and swiftest strategies will prevail!
 
 ## Registration Fee  
 Rs 200/- per team
@@ -12,13 +12,19 @@ Rs 200/- per team
 
 ## Rules
 Game 1: Task Completion
-In the first game, participants will face a series of tasks that test their basic science knowledge under time pressure. Teams must complete the tasks as quickly and accurately as possible. The team that finishes first gains an advantage by getting the first opportunity to answer a question projected on the screen. Quick wit and precision are key!
 
+- Teams must complete a science-based task within a set time limit.
+- The team with the best time or highest score will get the advantage of answering the first question projected on the screen.
+  
 Game 2: Spin the Wheel
-In this round, luck and knowledge collide! Teams will bet on a number based on their confidence in answering a projected question. After spinning the wheel, if their number comes up, they gain the upper hand to answer first. If not, they must answer whatever question the wheel selects. It's a fun test of risk-taking and teamwork!
+
+- Teams bet on a number they feel confident about answering questions on.
+- After spinning the wheel, if their number comes up, they answer their chosen question. If not, they must answer a random question from the wheel.
 
 Game 3: Mirror Challenge
-A test of perception and collaboration, the Mirror Challenge requires teams to decipher a question that is revealed through a mirror in pieces. Each team member gets 15-20 seconds to view part of the question through the mirror, after which they must collaborate to formulate the full question and arrive at the correct answer. Precision in communication and attention to detail will lead to success in this final challenge. 
+
+- Each team member gets 15-20 seconds to view a portion of the question through a mirror.
+- Teams must collaborate to piece together the question and provide the correct answer.
 
 ## Prize  
 - **1st Place**: Rs. 1000/-  
@@ -28,6 +34,8 @@ A test of perception and collaboration, the Mirror Challenge requires teams to d
 ## Organized by  
 Department of Chemical Engineering and Materials Science
 
-## Contact  
-Harini C: 7397709774
+For any queries, contact: 
+
+Harini C - 7397709774
+
 
