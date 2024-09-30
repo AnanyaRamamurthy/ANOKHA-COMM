@@ -12,7 +12,7 @@ Explore the world of embedded systems in our workshop, 'Embedded Systems with ST
 
 
 ## Objectives
-* To lay a solid foundation for participants to continue their exploration and learning in embedded systems beyond the workshop, empowering them to tackle advanced topics and projects in the field i.e, Enabling participants to gain practical, hands-on experience in programming STM32 microcontrollers using embedded C. 
+* Equip participants with hands-on experience in programming STM32 microcontrollers using embedded C, laying a strong foundation for advanced exploration in embedded systems.
 
 * To bridge the gap between theoretical knowledge and practical experience. 
 
@@ -27,13 +27,9 @@ Explore the world of embedded systems in our workshop, 'Embedded Systems with ST
 * Acquire hands-on experience in configuring and programming the STM32 microcontroller, demonstrating competency in utilizing various peripherals.
   
 ## Participant Engagement 
-* Overview and Importance: Beginning with an engaging presentation that provides an overview of embedded systems and explains the significance of STM32 and its architecture in this context. Highlight real-world applications. 
-* Hands-on Session: Provide each participant with an STM32 board and guide them through the process of setting it up and walk them through the basic features. Introduction of  basic programming concepts for STM32 and engaging participants in hands-on activities, guiding them to configure and program specific peripherals on the STM32 board. 
-* Review and Q&A: Brief review of the previous day's concepts. Address any questions or concerns participants may have. 
-* Project work: Divide participants into small groups and assign them a mini-project. Encourages collaboration and problem-solving within the groups. 
-* Showcase session: Allocate time for each group to showcase their projects. This not only allows participants to share their work but also promotes a sense of accomplishment. 
-* Interactive Q&A panel: An interactive Q&A session, either with industry experts if possible or among the participants themselves. 
-* Feedback session: At the end of each day, a brief feedback session to understand what worked well and if there are any areas that need improvement. 
+* Hands-on session with STM32 boards with programming basics and peripheral configuration
+* Group mini-projects to test learning and have collaborative problem-solving
+* Interative Q&A session
 
 ## Registration Fee
 Rs.1200/- per person
