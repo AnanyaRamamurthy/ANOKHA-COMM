@@ -1,7 +1,7 @@
 # CyberOps
 
 ## Description
-Are you interested in arming yourself with the tactical skills to defend from cyber security threats? Look no further than the Cyber Ops Associate certification program. This workshop aims to equip participants with the crucial concepts that Security Operations Center (SOC) teams require for effective detection and elimination of threats.
+Ready to become a cyber defense powerhouse? Join our **Cyber Ops Associate Certification Program** and arm yourself with the essential skills to combat modern cybersecurity threats! This hands-on workshop is designed to immerse you in the world of cybersecurity, equipping you with the tactical knowledge Security Operations Center (SOC) teams use to detect, analyze, and eliminate threats in real-time. From understanding key threat vectors to mastering defense strategies, this program will prepare you to outsmart cybercriminals and safeguard digital infrastructures. Whether you're an aspiring security analyst or looking to level up your cyber expertise, this is your chance to dive into the fast-paced world of cyber defense. 
 
 ## Speaker
 Name: 
