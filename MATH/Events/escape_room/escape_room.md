@@ -3,7 +3,7 @@
 Join us at our Escape Room that features a captivating blend of mathematical and logic-based puzzles, designed to challenge your mind while providing an exciting and suspense-filled experience. You'll find yourselves "locked" in a meticulously themed room, facing a 15-minute countdown to unravel a series of intriguing puzzles, crack codes, and ultimately escape before time runs out. Gather your teammates, bring your A-game, and prepare for a thrilling journey where only the sharpest minds will emerge victorious!
 
 ## Registration Fee
-Rs. 300/-
+Rs. 300/- per team
 
 ## Event Schedule   
 | Date     | Time      | Venue |
