@@ -21,7 +21,7 @@ Mr. Prabhakaran, a technical expert from Zogx, will lead the session. He brings 
 - Explore real-world use cases for Apache Superset, focusing on performance optimization and scalability.
 
 ## **Registration Fee**  
-Rs. 500/-
+Rs. 600/-
 
 ## **Event Schedule**  
 | Date       | Time | Duration | Venue                  |
