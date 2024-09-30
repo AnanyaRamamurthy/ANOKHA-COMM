@@ -39,5 +39,6 @@ Rs. 1200/- per team
 ## Organized by  
 Department of Computer Science and Engineering
 
-## Contact  
-Yejnkashari Meghana K : 9392967791
+For any queries, contact: 
+
+Yejnkashari Meghana K - 9392967791
