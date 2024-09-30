@@ -15,15 +15,13 @@ To assess participants' CAD modeling skills and their ability to quickly and acc
 
 4. Students can bring their own laptops.
 
-## Evaluation Criteria
+5. Accuracy: How closely does the model match the given problem statement?
 
-● Accuracy: How closely does the model match the given problem statement?
+6. Efficiency: How quickly and efficiently was the model created?
 
-● Efficiency: How quickly and efficiently was the model created?
+7. Completeness: Does the model include all necessary features and details?
 
-● Completeness: Does the model include all necessary features and details?
-
-● Quality: Is the model well-formed, dimensionally accurate, and aesthetically pleasing?
+8. Quality: Is the model well-formed, dimensionally accurate, and aesthetically pleasing?
 
 ## Registration Fee
 
@@ -36,8 +34,7 @@ To assess participants' CAD modeling skills and their ability to quickly and acc
 
 
 ## Prize Money
-- 1st prize - Rs.1500/-
-- 2nd prize - Rs.750/-
+- 1st prize - Rs.2000/-
 
 ## Organised by
 Department of Mechanical Engineering
