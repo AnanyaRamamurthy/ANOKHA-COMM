@@ -11,7 +11,7 @@ Rs. 400/- per team
 | -------- | ---- | ------- | -------- |
 | TBD | TBD  | TBD     | 4 hours  |
 
-# Rules
+## Rules
 - Participants can compete in groups of up to 5 members.
 - If the bot comes out of the course completely or it is immobile for more than 10 seconds at any point in the course it will be given a second chance to restart the race from the end of the previous obstacle.
 -  The design specifications must be strictly followed; any violation will lead to penalties and disqualification.
