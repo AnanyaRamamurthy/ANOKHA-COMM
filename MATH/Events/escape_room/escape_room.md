@@ -66,9 +66,9 @@ puzzle.
 - **2nd Place**: Rs. 1500/-  
 
 ## Organized by  
-Department of Mathematics
+The Department of Mathematics
 
 ## For any queries contact:
-Name: 
-
+Sribalakrishnan: 8668038727
+Aparna K S: 9940816128
 
