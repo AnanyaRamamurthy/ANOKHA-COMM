@@ -68,6 +68,7 @@ puzzle.
 ## Organized by  
 Department of Mathematics
 
-## Contact  
+## For any queries contact:
+Name: 
 
 
