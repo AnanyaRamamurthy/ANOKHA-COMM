@@ -10,7 +10,14 @@ Led by Sasi Varna of RoboMiracle Technologies, Coimbatore, this workshop provide
 - Build and program your own robot.
 - Apply robotics in real-world industrial scenarios.
 
-### Participant Engagement
+## Objectives
+- Provide participants with foundational knowledge of robotics and automation technologies.
+- Enable participants to build and program functional robots using ROS, Python, C++, and hardware components.
+- Explore practical applications of robotics in Industry 4.0, IoT, and autonomous systems.
+- Foster innovation and problem-solving skills through hands-on projects and team collaboration.
+- Equip participants with the skills needed to implement robotics in industrial and real-world scenarios.
+
+## Participant Engagement
 - Engage in interactive sessions and discussions on robotics applications and technology.
 - Hands-on projects to build and program robots using ROS, Python, C++, actuators, motors, and sensors.
 - Collaborate in teams to solve problems and create functional robotic systems, enhancing learning through practical application.
