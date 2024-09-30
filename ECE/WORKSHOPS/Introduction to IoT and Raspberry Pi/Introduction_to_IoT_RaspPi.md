@@ -16,12 +16,14 @@ Company: Volvo
   Company:Volvo  
 
 ## Objectives
-The key concepts that will be covered include introduction and evolution of IoT, introduction to the Raspberry Pi Hardware and its importance, introduction to associated peripherals, importance of IoT projects in real life, popular and useful IoT projects in practice, concept of IoT Access Technologies, areas of application: smart cities and smart grids, sensors and actuators, edge and fog.
+* Introduction and evolution of IoT, focusing on Raspberry Pi hardware and associated peripherals.  
+* Importance and examples of real-life IoT projects, including applications in smart cities, smart grids, and the role of sensors and actuators.  
+* Overview of IoT access technologies and edge and fog computing.  
 
 ## Outcomes 
 * Participants will understand the importance of different peripheral devices and their interfacing to RPI board.
 * Participants will be able to write Python programs for RPI for various applications.
-* Participants will gain a solid understanding of Raspberry Pi, practical experience in its setup and programming, and the ability to implement small projects using this versatile platform.  
+* Participants will gain a solid understanding of Raspberry Pi, practical experience in its setup and programming, and implementation.   
 
 ## Registration Fee
 Rs.1200/- per person
