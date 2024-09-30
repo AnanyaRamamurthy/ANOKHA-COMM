@@ -27,11 +27,11 @@ Rs. 1000 per person
 ## Event Schedule
 | Date          | Time | Duration       | Venue         |
 |---------------|------|----------------|---------------|
-| 18.10.2024 | TBD  | Half day | CP lab 1 (AB1) |
-| 17.10.2024 | TBD  | Half day | CP lab 1 (AB1) |
+| 18.10.2024 | 9:00 AM  | Half day | CP lab 1 (AB1) |
+| 17.10.2024 | 9:00 AM  | Half day | CP lab 1 (AB1) |
 
 ## Organized By
-Department of Robotics and Automation
+Department of Mechanical Engineering
 
 For any queries, Contact
 
