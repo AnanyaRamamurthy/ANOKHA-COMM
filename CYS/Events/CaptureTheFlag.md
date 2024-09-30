@@ -19,4 +19,5 @@ Rs. 500/- per team
 ## Organized By
 Department: TIFAC-CORE in Cyber Security
 
-Event Coordinator: 
+## For any queries contact:
+- Name: 
