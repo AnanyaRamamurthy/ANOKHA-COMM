@@ -1,4 +1,4 @@
-﻿#  Follow the line
+﻿# Follow the line
 
 ## Objective
 
@@ -24,20 +24,24 @@ Number of participants in a Team: 2-3
 
 ## Registration Fee
 
- ₹ 175/- per team
-  
+₹ 175/- per team
+
 ## Event Schedule
-| Date | Time | Venue | Duration |
-| --- | ---| --- | --- |
-| 17-10-2024 | TBA |Robotics Block Building | 3 hrs |
+
+| Date       | Time | Venue                   | Duration |
+| ---------- | ---- | ----------------------- | -------- |
+| 17-10-2024 | TBA  | Robotics Block Building | 3 hrs    |
 
 ## Prize Money
+
 - 1st prize - Rs.4000/-
 - 2nd prize - Rs.2000/-
 
 ## Organised by
+
 Department of Mechanical Engineering
 
 Student coordinator:
 
-NA
+Santhosh Sharma S S - 8056592997
+Yashashvi Agarwal - 7904332011

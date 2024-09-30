@@ -1,4 +1,4 @@
-﻿#  CAD modeling - Rapid prototyping showdown
+﻿# CAD modeling - Rapid prototyping showdown
 
 ## Objective
 
@@ -24,20 +24,23 @@ The objective is to evaluate participants' CAD modeling skills by assessing thei
 
 ## Registration Fee
 
- ₹ 150/- per person
+₹ 150/- per person
 
 ## Event Schedule
-| Date | Time | Venue | Duration |
-| --- | ---| --- | --- |
-| 18-10-2024 | TBA |CAD Lab - AB1 | 2 hrs |
 
+| Date       | Time | Venue         | Duration |
+| ---------- | ---- | ------------- | -------- |
+| 18-10-2024 | TBA  | CAD Lab - AB1 | 2 hrs    |
 
 ## Prize Money
+
 - 1st prize - Rs.2000/-
 
 ## Organised by
+
 Department of Mechanical Engineering
 
 Student coordinator:
 
-NA
+Santhosh Sharma S S - 8056592997
+Yashashvi Agarwal - 7904332011

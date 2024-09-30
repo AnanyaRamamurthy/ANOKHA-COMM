@@ -1,4 +1,4 @@
-﻿#  Roboclench
+﻿# Roboclench
 
 ## Objective
 
@@ -16,23 +16,26 @@ Criteria: The total time taken to complete both rounds will determine the winner
 
 ## Registration Fee
 
- ₹ 300/- per team
+₹ 300/- per team
 
 Number of participants in a Team: 3
 
-  
 ## Event Schedule
-| Date | Time | Venue | Duration |
-| --- | ---| --- | --- |
-| 17-10-2024 | TBA |Robotics Building Block | 3 hrs |
+
+| Date       | Time | Venue                   | Duration |
+| ---------- | ---- | ----------------------- | -------- |
+| 17-10-2024 | TBA  | Robotics Building Block | 3 hrs    |
 
 ## Prize Money
+
 - 1st prize - Rs.1500/-
 - 2nd prize - Rs.1000/-
 
 ## Organised by
+
 Department of Mechanical Engineering
 
 Student coordinator:
 
-NA
+Santhosh Sharma S S - 8056592997
+Yashashvi Agarwal - 7904332011

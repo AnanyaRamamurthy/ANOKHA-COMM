@@ -1,27 +1,25 @@
 ﻿# ALGO ML
-  
+
 Calling all circuit-sculpting wizards and AI-alchemists! Are you ready to unlock the hidden potential lurking within the intersection of algorithms and machine learning? Then ALGO-ML is your electrifying battleground!
-The ALGO-ML challenge awaits your genius!  
+The ALGO-ML challenge awaits your genius!
 
 ## Registration
 
-- Registration fee: Rs. 200/- 
-- Limited spots are available 
-
+- Registration fee: Rs. 200/-
+- Limited spots are available
 
 ## Event Schedule
 
-| Date | Time | Venue | Duration |
-|--|--|--| -- |
-| 18.10.2024 | TBD | TBD| 4.5 Hours |
-  
+| Date       | Time | Venue | Duration  |
+| ---------- | ---- | ----- | --------- |
+| 18.10.2024 | TBD  | TBD   | 4.5 Hours |
 
 ## Rules
 
 - **Round 1: Brain Teasers:** Think fast and answer **five challenging questions** related to algorithms and machine learning. The top teams advance based on their scores.
 - **Round 2: Coding Showdown:** Unleash your coding skills! Analyze the provided dataset and develop an algorithm to solve the given problem. The team with the **highest accuracy score wins!**
 
-*  A team must consist of 3 members.
+* A team must consist of 3 members.
 
 * **Round 1**: 90 minutes; **Round 2**: 180 minutes
 
@@ -36,9 +34,8 @@ The ALGO-ML challenge awaits your genius!
 Department of Electrical and Electronics Engineering
 
 ## Contact Information
+
 - Nikhil: 9095550737
 - Hemasri: 9597681226
 
-
-
-----------
+---
