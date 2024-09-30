@@ -32,7 +32,7 @@ By the end of this workshop, participants will:
  
 
 ## Event Schedule   
-| Date     | Time | Content | Duration |
+| Date     | Time | Venue | Duration |
 | -------- | ---- | ------- | -------- |
 | xx-04-24 | TBD  | TBD     | 3 days      |
 
