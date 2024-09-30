@@ -41,6 +41,7 @@ Rs 1870 /-
 
 ## Organised by
 The Department of Aerospace Engineering
+
 For any queries, contact:
 Shalini Ravi - 9080866250
 
