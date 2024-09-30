@@ -69,6 +69,6 @@ puzzle.
 The Department of Mathematics
 
 ## For any queries contact:
-Sribalakrishnan: 8668038727
-Aparna K S: 9940816128
+- Sribalakrishnan: 8668038727
+- Aparna K S: 9940816128
 
