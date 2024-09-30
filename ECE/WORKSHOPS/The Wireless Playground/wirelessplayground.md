@@ -1,7 +1,7 @@
 # The Wireless Playground
   
 ## Description
-Dive deep into the world of wireless innovation with ADALM-PLUTO and GNU Radio in this immersive workshop! This hands-on experience equips you to become a wireless wizard, crafting custom waveforms, dissecting protocols, and pinpointing signals across diverse domains like WiFi, LTE, and 5G. Experiment like a pro on your testbed with the powerful Pluto SDR, guided by industry experts who'll unlock the secrets of wireless magic. Don't just learn, innovate! Gain the skills to publish groundbreaking research fueled by GNU Radio's versatility and Pluto's potential. Whether you're a budding enthusiast or a seasoned pro, this workshop is your VIP pass to exciting career opportunities in 5G/6G, V2X networks, and beyond. Register now and transform bytes into brilliance – the wireless revolution awaits!
+Join our hands-on workshop on ADALM-PLUTO and GNU Radio to become a wireless wizard! Craft custom waveforms, analyze protocols, and explore WiFi, LTE, and 5G with industry experts. Whether you're a beginner or an expert, unlock exciting career opportunities in 5G/6G and V2X networks. Register now and start your journey into the wireless revolution!
 
 ## Speaker
 * Name: Mr. Pandidurai
@@ -13,24 +13,17 @@ Design of Ring Oscillator Based Low Phase Noise CMOS VCO etc.
 
 
 ## Objectives
-* Understand digital communications: Attendees will gain conceptual clarity on fundamental enablers of modern digital communication links, including sampling, modulation, channel coding, equalization, synchronization techniques, and wireless channel impairments.
-
-* Design communication systems: By modeling and simulating an end-to-end system flowgraph, participants will learn how to analyze, troubleshoot, and optimize the performance of complex transmission chains.
-
-* Master Software Defined Radio: Participants will get an in-depth understanding of SDR architectures leveraging programmable logic and software libraries to prototype cutting-edge waveform technologies rapidly.
-
-* Hands-on SDR platform skills: Through practical exercises on ADALM-PLUTO, attendees will acquire applied competency in areas like RF spectrum analysis, measuring channel response, SNR, BER, and customizing wireless standards using GNU Radio blocks.
+* Gain clarity on digital communication fundamentals like sampling, modulation, coding, equalization, and wireless channel impairments.
+* Learn to design, simulate, and optimize end-to-end communication systems.
+* Master SDR architectures for rapid prototyping of waveform technologies.
+* Acquire hands-on skills with ADALM-PLUTO, including RF spectrum analysis, SNR, BER measurement, and customizing wireless standards with GNU Radio.
 
 ## Outcomes 
-* Communication fundamentals: Participants will gain strong conceptual foundations on digital modulation, channel coding, and synchronization techniques underpinning modern wireless systems.
-  
-* Simulation and modeling: Attendees will acquire skills to model and simulate end-to-end communication links using tools like GNU Radio Companion to analyze system performance.
-  
-* SDR architecture: Participants will understand inherent capabilities and limitations of SDR platforms comprising RF front-end, programmable logic, and embedded software.
-  
-* Waveform development skill: On completing lab exercises, participants will gain competency to customize and optimize wireless standards on SDRs leveraging GNU Radio resources.
-  
-* Debugging proficiency: Attendees will learn techniques to profile live over-the-air transmission links measuring metrics like frequency response, SNR, and BER to troubleshoot issues.
+* Gain a strong foundation in digital modulation, channel coding, and synchronization techniques for wireless systems.
+* Learn to model and simulate communication links using GNU Radio Companion for performance analysis.
+* Understand SDR platform capabilities, including RF front-end, programmable logic, and software.
+*  Develop skills to customize and optimize wireless standards on SDRs using GNU Radio.
+*  Master debugging techniques to profile live transmissions, measuring frequency response, SNR, and BER.
 
 ## Participant Engagement 
 * Instructor-led theory sessions
