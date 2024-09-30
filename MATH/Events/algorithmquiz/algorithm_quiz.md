@@ -5,6 +5,11 @@ Join us for the Algorithmic HackerRank Problem-Solving Coding Event, where teams
 ## Registration Fee
 Rs. 300/- per team
 
+## Event Schedule   
+| Date     | Time      | Venue |
+| -------- | --------- | ---- |
+| TBD      | TBD       | TBD  |
+
 ## Rules
 - This is a team event: 2 members in a team.
 
