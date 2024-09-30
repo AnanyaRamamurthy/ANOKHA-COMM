@@ -4,7 +4,7 @@ Dive into the essentials of Steel Metallurgy in this detailed 2-hour lecture des
 
 ## Speaker
 
-Dr. G. Balachandran is a distinguished figure in the metallurgical field, with a career that includes roles such as a Scientist at DMRL, Principal Engineer at Ashok Leyland, CTO at Kalyani Carpenter Special Steels, and VP(R&D) at JSW Steels. Currently, he is an Advisor to JSW Steels and chairs the Sub-committee on Professional Educational Courses (SPECs) at the Indian Institute of Metals, Kolkata, reflecting his commitment to both industry advancement and education in metallurgy.
+Dr. G. Balachandran is a distinguished figure in the metallurgical field, with a career that includes roles such as Scientist at DMRL, Principal Engineer at Ashok Leyland, CTO at Kalyani Carpenter Special Steels, and VP of R&D at JSW Steels. Currently, he serves as an Advisor to JSW Steels and chairs the Sub-committee on Professional Educational Courses (SPECs) at the Indian Institute of Metals, Kolkata, reflecting his commitment to both industry advancement and education in metallurgy.
 
 ## Objectives
 
@@ -16,11 +16,11 @@ Dr. G. Balachandran is a distinguished figure in the metallurgical field, with a
 
 ## Outcomes
 
-The participants will be inculcated with the knowledge of the use of flat steels for structural parts and long steel products for component fabrication. The typical characteristics of the automotive components such as gears, fasteners, engine parts, steering parts, transmission parts, etc.,would be brought out. The typical grades used for such applications and opportunities for automotive light-weighting will also be highlighted.
+The participants will gain knowledge about the use of flat steels for structural parts and long steel products for component fabrication. They will understand the typical characteristics of automotive components, such as gears, fasteners, engine parts, steering parts, and transmission parts. The workshop will also highlight the typical grades used for such applications and opportunities for automotive light-weighting.
 
 ## Participant Engagement
 
-This workshop will provide an interactive session with the participants on the making, metallurgy, and microstructure, and the various applications of the different grades of steel with a specific focus on automotive applications.
+This workshop will offer an interactive session on the production, metallurgy, microstructure, and various applications of different steel grades, with a focus on automotive applications.
 
 ## Registration Fee
 
@@ -30,7 +30,7 @@ Rs. 400/-
 
 | Date       | Time | Duration | Venue                  |
 |------------|------|----------|------------------------|
-| 18.10.2024 | TBD  | 1 Day    | Seminar hall in AB 1   | 
+| 18.10.2024 | 10:30 AM  | 2 Hours    | Seminar hall in AB 1   | 
 
 
 ## Organized By
