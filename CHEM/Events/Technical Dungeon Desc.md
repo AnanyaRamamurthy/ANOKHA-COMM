@@ -1,1 +1,1 @@
-Technical Dungeon is a thrilling competition where teams tackle science challenges to win glory!
+Test your science knowledge and teamwork in the thrilling challenges of Technical Dungeon!
