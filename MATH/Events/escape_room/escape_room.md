@@ -62,8 +62,8 @@ puzzle.
 
 
 ## Prize
-- **1st Place**: Rs. 3000/-  
-- **2nd Place**: Rs. 1500/-  
+- **1st Place**: 
+- **2nd Place**: 
 
 ## Organized by  
 The Department of Mathematics
