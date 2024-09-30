@@ -6,6 +6,12 @@ Wings of Garuda provides an exciting introduction to drone technology, combining
 
 The workshop will be conducted by professionals from Garuda Aerospace Pvt. Ltd., a leading company specializing in drone technologies. Their expertise in drone manufacturing, flight operations, and commercial applications ensures that participants will gain both technical skills and industry knowledge.
 
+## Objectives
+- Provide participants with foundational knowledge of drone technology, including assembly, flight mechanics, and operational control.
+- Equip attendees with hands-on experience in building and flying drones.
+- Explore practical applications of drones in various industries, fostering innovation and technical skills.
+- Introduce participants to current trends and future advancements in drone technologies.
+
 ## Outcomes
 
 - Learn the fundamentals of building and flying drones.
