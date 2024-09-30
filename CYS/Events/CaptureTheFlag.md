@@ -20,4 +20,5 @@ Rs. 500/- per team
 Department: TIFAC-CORE in Cyber Security
 
 ## For any queries contact:
-- Name: 
+- Rahul Shankar V: 9940973791
+- Ponvedica M S: 9345979304
