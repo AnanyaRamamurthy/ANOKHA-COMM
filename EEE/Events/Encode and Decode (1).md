@@ -15,10 +15,11 @@ Prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where b
 -   Take a given 5-letter word and **craft a logic gate sequence** to encode it.
 -   Design a **circuit that outputs the encoded binary representation**.
 -   Showcase your logic mastery and compete for the top prize!
+ 
+ **Team size:** 3 members
 
 ## Registration 
 - **Registration Fees:** ₹250 per team
-- **Team size:** 3 members
 - **Limited spots available**
 
 ## Event Schedule
