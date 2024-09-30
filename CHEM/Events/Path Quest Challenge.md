@@ -29,5 +29,6 @@ Rs 750/- per team
 Department of Chemical Engineering and Materials Science
 
 For any queries, contact:
+
 Harini C - 7397709774
 
