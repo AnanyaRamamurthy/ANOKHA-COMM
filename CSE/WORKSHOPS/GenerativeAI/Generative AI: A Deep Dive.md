@@ -1,7 +1,7 @@
 # Generative AI: A Deep Dive
 
 ## Description
-This workshop offers a comprehensive introduction to Generative AI, covering foundational concepts, key technologies, and practical applications. Participants will explore how to create text, images, and other content, while addressing ethical challenges and future trends.
+Join us for the Generative AI: A Deep Dive Workshop, which is offering an immersive introduction to the technology that’s reshaping the future. Explore foundational concepts, key technologies like neural networks and machine learning, and practical applications for creating AI-generated text, images, and more. Participants will also address ethical challenges and discover emerging trends that will shape the future of Generative AI. Perfect for enthusiasts and professionals alike, this workshop is your opportunity to dive into the world of AI-driven innovation.
 
 ## Speaker
 Name: 
