@@ -31,8 +31,8 @@ Objective: To evaluate participants' Arduino programming skills and their abilit
 
 
 ## Prize Money
-- 1st prize - Rs.1600/-
-- 2nd prize - Rs.800/-
+- 1st prize - Rs.3000/-
+- 2nd prize - Rs.2000/-
 
 ## Organised by
 Department of Mechanical Engineering
