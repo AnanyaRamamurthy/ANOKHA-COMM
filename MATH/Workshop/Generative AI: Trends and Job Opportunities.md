@@ -9,25 +9,25 @@ Name: Navin Manaswi
 Company: WoWExp: India's 1st Metaverse
 
 ## Objectives
-1. Understand the core principles of Generative AI and its applications across sectors.
-2. Learn about recent developments, including Large Language Models (LLMs), multimodal AI, and ethical AI considerations.
-3. Explore how Generative AI is reshaping industries and creating new job roles.
-4. Gain practical advice on the skills, resources, and certifications needed to succeed in AI careers.
+- Understand the core principles of Generative AI and its applications across sectors.
+-  Learn about recent developments, including Large Language Models (LLMs), multimodal AI, and ethical AI considerations.
+-  Explore how Generative AI is reshaping industries and creating new job roles.
+-  Gain practical advice on the skills, resources, and certifications needed to succeed in AI careers.
 
 ## Outcomes
-1. Gain insights into the impact of Generative AI on sectors such as finance, healthcare, entertainment, and education.
-2. Identify emerging roles like AI Ethics Specialist, Prompt Engineer, Data Scientist, and AI Product Manager.
-3. Learn actionable strategies to build competencies in programming, machine learning frameworks, data analysis, and ethical AI practices.
-4. Cultivate a proactive approach to adapting and thriving in AI-driven job markets.
+- Gain insights into the impact of Generative AI on sectors such as finance, healthcare, entertainment, and education.
+- Identify emerging roles like AI Ethics Specialist, Prompt Engineer, Data Scientist, and AI Product Manager.
+- Learn actionable strategies to build competencies in programming, machine learning frameworks, data analysis, and ethical AI practices.
+- Cultivate a proactive approach to adapting and thriving in AI-driven job markets.
 
 ## Participant Engagement
-1. Explore practical examples of Generative AI in action.
-2. Participate in Q&A and group discussions to enhance understanding and address key questions
+- Explore practical examples of Generative AI in action.
+- Participate in Q&A and group discussions to enhance understanding and address key questions
 
 ## Event Schedule   
-| Date     | Time | Duration |
-| -------- | ---- | ------- |
-| TBD | TBD  | 2 Hours    |
+| Date     | Time | Duration | Venue |
+| -------- | ---- | ------- | ----- |
+| 17.10.2024 | 09:00 AM  | 2 Hours    | Acharya Hall |
 
 ## Registration Fee
 Rs 150/- per person
