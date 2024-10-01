@@ -1,3 +1,3 @@
 ## REVIT Architectural and Structural Software Training
 
-Discover tunneling techniques and geotechnical insights to build the sustainable cities of the future!
+Unleash your creativity in our Revit workshop and master 3D modeling and BIM for architectural design!
