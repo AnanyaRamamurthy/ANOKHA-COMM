@@ -29,7 +29,7 @@ Rs. 300/- per team
 
 ## Prize
 
-- **1st Place**: Surprise
+- **1st Prize**: Surprise
 
 ## Organized by
 
