@@ -14,11 +14,11 @@ Round 2: Robots must pick up the cubes and stack them vertically on top of each 
 
 Criteria: The total time taken to complete both rounds will determine the winners. The two teams with the fastest combined times will be declared champions.
 
+Number of participants in a Team: 3
+
 ## Registration Fee
 
 ₹ 300/- per team
-
-Number of participants in a Team: 3
 
 ## Event Schedule
 
@@ -28,8 +28,7 @@ Number of participants in a Team: 3
 
 ## Prize Money
 
-- 1st prize - Rs.1500/-
-- 2nd prize - Rs.1000/-
+- 1st prize - Rs.8000/-
 
 ## Organised by
 
