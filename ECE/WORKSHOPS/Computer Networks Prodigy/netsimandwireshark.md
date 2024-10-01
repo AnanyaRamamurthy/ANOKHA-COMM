@@ -27,7 +27,9 @@ Unlock the secrets of networking with our workshop, Computer Networks Prodigy: M
 
 ## Participant Engagement
 
-Participate in quizzes, interactive games, and model-building exercises to reinforce learning and apply networking concepts in a fun and engaging way.
+- Participate in quizzes designed to test knowledge and reinforce key networking concepts.
+- Engage in interactive games that promote teamwork and problem-solving in networking scenarios.
+- Take part in model-building exercises to apply networking concepts in a hands-on and enjoyable manner.
 
 ## Registration Fee
 
