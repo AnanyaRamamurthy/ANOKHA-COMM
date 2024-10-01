@@ -33,4 +33,5 @@ Department of Electrical and Electronics Engineering (EEE)
 
 For any queries, Contact  
 
-A Sheetal : 8778742752
+- A Sheetal : 8778742752
+- Harshitha : 9398880550
