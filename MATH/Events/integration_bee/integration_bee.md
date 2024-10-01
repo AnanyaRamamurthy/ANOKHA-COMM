@@ -15,14 +15,15 @@ Rs. 300/- per person
 
 ## Rules
 
-- This is an individual event.
+- Team size - 3
 - The participants have to take the first round of qualification test which will be a pen and paper test.
 - The next round of the competition will be on the board if the participant has cleared the pen and paper round.
 
 ## Prize
 
-- 1st prize – Rs. 6000/-
-- 2nd prize – Rs. 4000/-
+- 1st prize – Rs. 3000/-
+- 2nd prize – Rs. 2000/-
+- 3rd prize - Rs. 1000/-
 
 ## Organized by
 
@@ -30,5 +31,5 @@ The Department of Mathematics
 
 ## For any queries contact
 
-- Sribalakrishnan: 8668038727
+- Balaaparajitha: 7418044592
 - Aparna K S: 9940816128
