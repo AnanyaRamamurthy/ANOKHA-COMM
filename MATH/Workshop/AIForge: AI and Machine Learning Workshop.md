@@ -36,7 +36,7 @@ Company: Nunnari Labs
 
 ## Registration Fee
 
-Rs 100/- per person
+Rs 300/- per person
 
 ## Organized By
 
