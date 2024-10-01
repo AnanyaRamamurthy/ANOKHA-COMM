@@ -4,13 +4,13 @@ Welcome to Farm Frenzy, where players embark on an adventurous journey as imagin
 
 ## Registration fee
 
-Rs. 100 per participant
+Rs. 90 per participant
 
 ## Event Schedule
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| TBA  | TBA  | TBA   | 1 day    |
+| 18.10.24 | TBA  | TBA   | 1 day    |
 
 ## Rules
 
