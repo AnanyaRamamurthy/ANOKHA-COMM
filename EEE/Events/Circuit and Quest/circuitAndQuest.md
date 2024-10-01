@@ -6,14 +6,14 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 
 ## Registration
 
-- Registration fee: Rs. 350/- per team
+- Registration fee: Rs. 500/- per team
 - Limited spots are available.
 
 ## Event Schedule
 
 | Date       | Time | Venue | Duration  |
 | ---------- | ---- | ----- | --------- |
-| 17.10.2024 | TBD  | TBD   | 2.5 Hours |
+| 17.10.2024 | TBD  | TBD   | 2 Hours |
 
 ## Rules
 
@@ -36,7 +36,7 @@ Department of Electrical and Electronics Engineering
 
 ## Contact Information
 
-- Nikhil: 9095550737
+- Adithya - 9363161016
 - Hemasri: 9597681226
 
 ---
