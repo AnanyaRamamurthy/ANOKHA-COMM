@@ -6,13 +6,13 @@ A one-day hands-on competition for students, developers, and tech enthusiasts fo
 
 ## Registration Fee
 
-Rs.
+Rs.300
 
 ## Event Schedule
 
-| Date       | Time               | Venue | Duration |
-| ---------- | ------------------ | ----- | -------- |
-| 19-10-2024 | 9:00 AM to 5:00 PM |       | 8 hrs    |
+| Date       | Time               | Venue    | Duration |
+| ---------- | ------------------ | -------- | -------- |
+| 19-10-2024 | 9:00 AM to 5:00 PM | AB2 E405 | 8 hrs    |
 
 ## Rules
 
