@@ -1,8 +1,8 @@
-# Traditional Pottery Workshop
+# Clay and Kiln
 
 ## Description
 
-The Traditional Pottery Workshop is a celebration of cultural heritage through hands-on engagement with the timeless art of pottery. Delve into the fundamentals of traditional pottery-making, guided by experienced instructors who specialize in preserving and passing on the intricate stories intertwined with age-old techniques.
+The Clay and Kiln is a celebration of cultural heritage through hands-on engagement with the timeless art of pottery. Delve into the fundamentals of traditional pottery-making, guided by experienced instructors who specialize in preserving and passing on the intricate stories intertwined with age-old techniques.
 
 ## Outcomes
 
@@ -16,7 +16,7 @@ The Traditional Pottery Workshop is a celebration of cultural heritage through h
 
 ## Registration Fee
 
-Rs. 300/- per person
+Rs. 350/- per person
 
 ## Event Schedule
 
