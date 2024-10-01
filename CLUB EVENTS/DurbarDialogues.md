@@ -6,7 +6,7 @@ Come, join us in 'Durbar Dialogues', and turn a historical gaze to modern proble
 
 ## Registration Fee
 
-Rs. 100/- per head
+Rs. 300/- per head
 
 ## Event Schedule
 
@@ -28,9 +28,9 @@ Rs. 100/- per head
 
 ## Prize Money
 
-1st place- Rs. 3000/-
+1st place- Rs. 5000/-
 
-2nd place- Rs. 2000/-
+2nd place- Rs. 3000/-
 
 ## Organized By
 
