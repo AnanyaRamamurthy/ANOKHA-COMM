@@ -4,7 +4,7 @@ Path Quest is an exhilarating competition that challenges teams to showcase thei
 
 ## Registration Fee
 
-Rs 750/- per team
+Rs 400/- per team
 
 ## Event Schedule
 
@@ -25,9 +25,8 @@ Rs 750/- per team
 
 ## Prize
 
-- **1st Place**: Rs. 1500/-
-- **2nd Place**: Rs. 1000/-
-- **3rd Place**: Rs. 750/-
+- **1st Place**: Rs. 4000/-
+- **2nd Place**: Rs. 3000/-
 
 ## Organized by
 

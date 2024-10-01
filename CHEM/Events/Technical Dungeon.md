@@ -4,7 +4,7 @@ Enter the exciting world of the Technical Dungeon, where teams face ultimate tes
 
 ## Registration Fee
 
-Rs 200/- per team
+Rs 400/- per team
 
 ## Event Schedule
 
@@ -31,9 +31,8 @@ Game 3: Mirror Challenge
 
 ## Prize
 
-- **1st Place**: Rs. 1000/-
-- **2nd Place**: Rs. 750/-
-- **3rd Place**: Rs. 500/-
+- **1st Place**: Rs. 4000/-
+- **2nd Place**: Rs. 3000/-
 
 ## Organized by
 
