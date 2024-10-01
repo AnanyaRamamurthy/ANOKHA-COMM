@@ -17,11 +17,15 @@ Company:
 
 ## Outcomes
 
-Participants will leave with the knowledge of service models, the practical advantages and applications, along with practical experience in using cloud platforms
+- Participants will leave with knowledge of cloud service models, including IaaS, PaaS, and SaaS.
+- They will understand the practical advantages and applications of cloud computing in various industries.
+- Participants will gain practical experience in using popular cloud platforms for real-world scenarios.
 
 ## Participant Engagement
 
-Interactive discussions, Hands-on experience, and real-world use case discussions
+- Interactive discussions to foster engagement and deepen understanding of cloud computing concepts.
+- Hands-on experience with cloud tools and services to reinforce practical skills.
+- Real-world use case discussions to explore the application of cloud computing in various industries.
 
 ## Event Schedule
 
