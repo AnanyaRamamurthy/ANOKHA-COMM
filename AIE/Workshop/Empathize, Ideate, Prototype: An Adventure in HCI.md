@@ -40,6 +40,9 @@ By the end of the workshop, participants will:
 
 - The hands-on sessions will engage participants in identifying and understanding problems, brainstorming solutions, and presenting case studies to address the identified challenges.
 
+## Registration Fee
+Rs.900/- per person
+
 ## Event Schedule
 
 | Date         | Time | Duration | Venue |
