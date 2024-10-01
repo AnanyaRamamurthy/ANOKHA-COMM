@@ -2,15 +2,18 @@
 
 Step into the thrilling world of Maze Mayhem, where teamwork, intellect, and strategy will be tested in this full-day event! Prepare for a series of exciting challenges that blend physical puzzles with mental tests. Starting with Shoot Your Luck, teams will use precision to earn easier or tougher questions based on their marksmanship. Then, in Dungeon Hunting, navigate a complex maze, choosing between varying difficulty levels that require solving questions along the way. Finally, test your coding prowess in Esoteric Programming, where you'll crack unconventional languages and solve increasingly difficult problems. It’s a race against time and your opponents, so gather your team and get ready to claim victory!
 
-## Registration Fee  
+## Registration Fee
+
 Rs. 600/- per team
 
-## Event Schedule  
-| Date       | Time                    | Venue                                   |
-|------------|-------------------------|-----------------------------------------|
-| 17.10.2024 | 9:30 am - 4:00 pm  | AB3 classrooms (Round 1 & 2), AB3 Computer Labs (PG & Hardware Labs for Round 3) |
+## Event Schedule
+
+| Date       | Time              | Venue                                                                            |
+| ---------- | ----------------- | -------------------------------------------------------------------------------- |
+| 17.10.2024 | 9:30 am - 4:00 pm | AB3 classrooms (Round 1 & 2), AB3 Computer Labs (PG & Hardware Labs for Round 3) |
 
 ## Rules
+
 1. **Team Size**: 3 members per team.
 2. **Round 1 (Shoot Your Luck)**:
    - Each team gets 3 shots.
@@ -29,13 +32,16 @@ Rs. 600/- per team
    - Teams must arrive on time for each round, or they will face disqualification.
    - BYOD (Bring Your Own Device) for Round 3 is mandatory. Teams failing to bring their devices will be disqualified.
 
-## Prize  
-- **1st Place**: Rs. 7000/-  
-- **2nd Place**: Rs. 5000/-  
-- **3rd Place**: Rs. 3000/-  
+## Prize
+
+- **1st Place**: Rs. 7000/-
+- **2nd Place**: Rs. 5000/-
+- **3rd Place**: Rs. 3000/-
 
 ## Organized by
+
 Department of Computer Science and Engineering
 
-## Contact  
+## Contact
+
 Yejnkashari Meghana K : 9392967791

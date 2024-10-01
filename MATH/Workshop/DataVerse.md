@@ -1,13 +1,10 @@
-﻿# DataVerse 
-
-## Description
+﻿# DataVerse
 
 The DataVerse Workshop, organized by the Department of Mathematics, aims to provide participants with a comprehensive introduction to the fundamentals of AI, Machine Learning, and Data Science. Through engaging sessions, attendees will delve into key concepts in data analysis and modeling, gaining insights into the latest trends and real-world applications in the field.
 
 ## Speaker
 
--   Navaneeth Malingan, a multi-faceted tech guru, blends expertise in Machine Learning, Computer Vision, IoT, and software development. He thrives on crafting end-to-end solutions, nurturing innovation, and empowering students through technology. Currently, he juggles roles as Head of Innovations at KG Educational Institutions, Director/CTO of Antpod (precision agriculture solutions), and Founder of Nunnari Labs (IT solutions & education). He actively leads the Coimbatore AI Community and TensorFlow User Group.
-
+- Navaneeth Malingan, a multi-faceted tech guru, blends expertise in Machine Learning, Computer Vision, IoT, and software development. He thrives on crafting end-to-end solutions, nurturing innovation, and empowering students through technology. Currently, he juggles roles as Head of Innovations at KG Educational Institutions, Director/CTO of Antpod (precision agriculture solutions), and Founder of Nunnari Labs (IT solutions & education). He actively leads the Coimbatore AI Community and TensorFlow User Group.
 
 ## Outcomes
 
@@ -15,23 +12,23 @@ Participants can expect to leave the workshop with an enhanced understanding of 
 
 ## Participant Engagement
 
--   Real-World Applications
--   Q&A and Discussions
+- Real-World Applications
+- Q&A and Discussions
 
 ## Registration Fee
 
 Rs. 100 /- per head
 
 ## Event Schedule
-| Date | Time | Duration |
-|--|--|--|
-| TBD | TBD | 1 hour |
 
+| Date | Time | Duration |
+| ---- | ---- | -------- |
+| TBD  | TBD  | 1 hour   |
 
 ## Organized By
 
-Department of Mathematics 
+Department of Mathematics
 
-Student Coordinator: 
+Student Coordinator:
 
 Kiruba M E : 9698216886

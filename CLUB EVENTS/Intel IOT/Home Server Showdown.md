@@ -1,18 +1,20 @@
 # Home Server Showdown
-  
+
 ## Description
-A one-day hands-on competition for students, developers, and tech enthusiasts focused on server technologies and home automation. This event offers a unique opportunity to enhance skills, collaborate, and demonstrate innovative automation projects in a competitive and engaging setting, building creative solutions for IoT and smart homes. 
+
+A one-day hands-on competition for students, developers, and tech enthusiasts focused on server technologies and home automation. This event offers a unique opportunity to enhance skills, collaborate, and demonstrate innovative automation projects in a competitive and engaging setting, building creative solutions for IoT and smart homes.
 
 ## Registration Fee
-Rs. 
+
+Rs.
 
 ## Event Schedule
 
-| Date | Time | Venue | Duration |
-| --- | ---| ---| --- |
-|19-10-2024 |9:00 AM to 5:00 PM ||8 hrs|
+| Date       | Time               | Venue | Duration |
+| ---------- | ------------------ | ----- | -------- |
+| 19-10-2024 | 9:00 AM to 5:00 PM |       | 8 hrs    |
 
-## Rules 
+## Rules
 
 - The event begins with an introduction to home servers and Raspberry Pi for lightweight, cost-effective server setups, covering key concepts like file sharing, media streaming, NAS (Network Attached Storage), and home automation.
 - A guided tutorial will demonstrate setting up a home server using Raspberry Pi, integrating NAS for file storage and sharing, and developing a Flask-based user interface.
@@ -22,11 +24,13 @@ Rs.
 - The top three server solutions will be selected as winners.
 
 ## Prize Money
+
 1st place- Rs. 2500
 
 2nd place- Rs. 1500
 
 ## Organized By
+
 Intel IOT Club
 
 ## Contact

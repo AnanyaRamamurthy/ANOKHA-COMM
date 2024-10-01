@@ -1,28 +1,32 @@
 # Snakes and Ladders
-Do you aspire to take a short but fascinating journey through the realms of science with us? Join our thrilling game where every roll of the dice gauges your skills and understanding of various scientific topics.  In a fast-paced, 10-minute round, put your knowledge to the test as you navigate the life-sized board. Make sure to avoid slippery snakes and climb the ladders of knowledge to advance further in the game. With exciting cash prizes up for grabs, will you become a contender and emerge victorious?
+
+Do you aspire to take a short but fascinating journey through the realms of science with us? Join our thrilling game where every roll of the dice gauges your skills and understanding of various scientific topics. In a fast-paced, 10-minute round, put your knowledge to the test as you navigate the life-sized board. Make sure to avoid slippery snakes and climb the ladders of knowledge to advance further in the game. With exciting cash prizes up for grabs, will you become a contender and emerge victorious?
 
 ## Registration Fee
+
 Rs. 50/- per person
 
-## Event Schedule 
+## Event Schedule
+
 | Date | Time | Venue | Duration |
-| --- | ---| --- | --- |
-| TBD| TBD | TBD | 5 Hours |
+| ---- | ---- | ----- | -------- |
+| TBD  | TBD  | TBD   | 5 Hours  |
 
 ## Prize
+
 - 1st prize – Rs. 200/-
 - 2nd prize – Rs. 150/-
 - 3rd prize – Rs. 100/-
 
-The best three participants aggregated from all the rounds conducted will be 
-winning a special painting created using Foucault’s pendulum from the *Science Fair* event. 
+The best three participants aggregated from all the rounds conducted will be
+winning a special painting created using Foucault’s pendulum from the _Science Fair_ event.
 
 ## Organised by
 
-  Department of Physical Sciences
-  
-  For any Queries: Contact:
-  
-  K Sasidhar : 9515441927
+Department of Physical Sciences
 
-  Thanuj Venugopal : 8714491087
+For any Queries: Contact:
+
+K Sasidhar : 9515441927
+
+Thanuj Venugopal : 8714491087

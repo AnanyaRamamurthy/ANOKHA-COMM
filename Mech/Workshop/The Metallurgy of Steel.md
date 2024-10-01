@@ -28,10 +28,9 @@ Rs. 400/-
 
 ## Event Schedule
 
-| Date       | Time | Duration | Venue                  |
-|------------|------|----------|------------------------|
-| 18.10.2024 | 10:30 AM  | 2 Hours    | Seminar hall in AB 1   | 
-
+| Date       | Time     | Duration | Venue                |
+| ---------- | -------- | -------- | -------------------- |
+| 18.10.2024 | 10:30 AM | 2 Hours  | Seminar hall in AB 1 |
 
 ## Organized By
 
@@ -40,4 +39,3 @@ Department of Mechanical Engineering
 For any queries, Contact
 
 Santhosh Sharma SS: 8056592997
-

@@ -1,17 +1,20 @@
 # Eco Structura
 
-Join us for an exciting event where creativity meets engineering! Dive into the world of architectural design as we challenge participants to construct buildings using bamboo skewers. Use your imagination, problem-solving skills, and teamwork to create innovative structures that defy gravity. Whether you are a seasoned builder or a novice, this hands-on experience promises fun and collaboration. It gives you an opportunity to marvel at the wonders of bamboo engineering. Do not miss out on this unique event that combines art, science, and sustainability into one unforgettable experience!  
+Join us for an exciting event where creativity meets engineering! Dive into the world of architectural design as we challenge participants to construct buildings using bamboo skewers. Use your imagination, problem-solving skills, and teamwork to create innovative structures that defy gravity. Whether you are a seasoned builder or a novice, this hands-on experience promises fun and collaboration. It gives you an opportunity to marvel at the wonders of bamboo engineering. Do not miss out on this unique event that combines art, science, and sustainability into one unforgettable experience!
 
 ## Registration Fee:
+
 - Rs. 1200/-
 
 ## Event Schedule:
-| Date    | Time | Content               | Venue | 
-| ------- | ---- | --------------------- | ----------------- |
-| TBD | TBD  | Material Distribution | TBD |
-| TBD | TBD  | Submission Day        | TBD |
+
+| Date | Time | Content               | Venue |
+| ---- | ---- | --------------------- | ----- |
+| TBD  | TBD  | Material Distribution | TBD   |
+| TBD  | TBD  | Submission Day        | TBD   |
 
 ## Rules:
+
 - Each team must consist of five members.
 - Participants will receive materials on October 17th.
 - A three-day construction period is allocated from October 17th to 19th.
@@ -19,10 +22,11 @@ Join us for an exciting event where creativity meets engineering! Dive into the 
 - Winners will be announced on the same day, October 19th.
 
 ## Prize Money:
+
 - First prize: Rs. 6000
 
-
 ## Organised by
+
 The Department of Civil Engineering
 
 For any queries contact:

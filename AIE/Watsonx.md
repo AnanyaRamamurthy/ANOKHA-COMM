@@ -1,28 +1,32 @@
 ﻿# IBM WATSONX
-  
+
 ## Description
+
 WATSONX, IBM's innovative platform, integrates cutting-edge AI and data solutions, including Gen AI capabilities. With an intuitive interface and comprehensive toolkit, businesses can streamline AI workflows for innovation and growth. Led by IBM experts, participants delve into end-to-end AI workflows, leveraging LLMs (Large Language Models) and Gen AI features. Through prompt labs, tuning, and real-world use cases, they harness the power of AI for transformative outcomes.
 
 ## Speaker
+
 Name: Ravi Kumar Srirangam
 
 Company: IBM
 
-## Outcomes 
-Participants will gain insights into how WATSONX can drive innovation and efficiency within business processes, as well as its ability to identify opportunities for integrating AI and machine learning into various aspects of business operations. They will also learn about its effective data management and analysis capabilities. 
+## Outcomes
 
-## Participant Engagement 
+Participants will gain insights into how WATSONX can drive innovation and efficiency within business processes, as well as its ability to identify opportunities for integrating AI and machine learning into various aspects of business operations. They will also learn about its effective data management and analysis capabilities.
+
+## Participant Engagement
+
 Engage participants through hands-on exercises and demonstrations to reinforce learning objectives.
-
 
 ## Event Schedule
 
 | Date | Time | Duration |
-| --- | ---| ---|
-| TBD | TBD | 2 days |
+| ---- | ---- | -------- |
+| TBD  | TBD  | 2 days   |
 
 ## Organized By
-School of Artificial Intelligence 
+
+School of Artificial Intelligence
 
 For further details, contact:
 

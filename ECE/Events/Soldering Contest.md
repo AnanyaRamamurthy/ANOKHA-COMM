@@ -4,23 +4,27 @@ Dive into the heat of competition at our 'Soldering Challenge: Sparks of Precisi
 Unleash your soldering skills as you embark on a thrilling journey to craft flawless electrical connections. Participants, armed with soldering irons, race against the clock to masterfully solder a given circuit on a board. Judges will scrutinize each creation, assessing the craftsmanship based on neatness, precision, speed, and overall excellence.
 
 ## Registration fee
+
 Rs. 200/- per individual
 
-## Event Schedule   
-| Date     | Time | Venue | Duration |
-| -------- | ---- | ------- | ------ |
-| 18.10.2024 | TBD| TBD  | 2.5 Hours |
+## Event Schedule
+
+| Date       | Time | Venue | Duration  |
+| ---------- | ---- | ----- | --------- |
+| 18.10.2024 | TBD  | TBD   | 2.5 Hours |
 
 ## Rules
+
 - It's an individual participation challenge.
 - The event is open to all.
 - The challenge consists of only 1 stage.
-- Each participant has to solder the circuits according to the given specifications within 
-the given duration.
-- Registered students will be allotted slots during the event in which they have to 
-attempt the challenge.
+- Each participant has to solder the circuits according to the given specifications within
+  the given duration.
+- Registered students will be allotted slots during the event in which they have to
+  attempt the challenge.
 
-## Safety Precautions
+### Safety Precautions
+
 - Participants must exercise caution while using the Soldering iron.
 - Avoid touching the element or tip of the soldering iron.
 - Wash your hands after using the solder.
@@ -29,15 +33,18 @@ attempt the challenge.
 - In the event of any discrepancies, the determinations made by the Judges shall be deemed conclusive.
 
 ## Prizes
+
 1<sup>st </sup> Prize - Rs. 2000
 
-2<sup>nd </sup> Prize - Rs.  1000
+2<sup>nd </sup> Prize - Rs. 1000
 
 - Certificate will be awarded for both participation and winners.
 
 ## Organised by
+
 Department of Electronics and Communication Engineering
 
 For any queries, Contact:
+
 - Harshini M - 9884245441
 - Sri Abhishek Kulkarni - 7989387517
