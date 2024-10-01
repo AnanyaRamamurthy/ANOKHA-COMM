@@ -27,6 +27,14 @@ Company: Volvo
 - Participants will be able to write Python programs for RPI for various applications.
 - Participants will gain a solid understanding of Raspberry Pi, practical experience in its setup and programming, and implementation.
 
+## Participant Engagement 
+
+- Engage in interactive discussions to explore the evolution of IoT and the significance of Raspberry Pi in modern technology.
+- Gain hands-on experience through guided projects that involve interfacing various peripherals with the Raspberry Pi.
+- Participate in collaborative exercises that encourage problem-solving and teamwork while developing IoT applications.
+- Take part in live coding sessions to enhance programming skills in Python, specifically tailored for Raspberry Pi projects.
+- Enjoy Q&A segments that allow participants to seek clarification, share insights, and deepen their understanding of IoT concepts.
+
 ## Registration Fee
 
 Rs.1200/- per person
