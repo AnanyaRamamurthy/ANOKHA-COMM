@@ -38,4 +38,4 @@ Department of Mechanical Engineering
 
 For any queries, Contact
 
-Santhosh Sharma SS: 8056592997
+Kishore : 7598436557
