@@ -20,7 +20,7 @@ Prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where b
 
 ## Registration
 
-- **Registration Fees:** ₹250 per team
+- **Registration Fees:** ₹450 per team
 - **Limited spots available**
 
 ## Event Schedule
@@ -40,5 +40,5 @@ Department of Electrical and Electronics Engineering
 
 ## Contact Information
 
-- Nikhil: 9095550737
+- Adithya - 9363161016
 - Hemasri: 9597681226
