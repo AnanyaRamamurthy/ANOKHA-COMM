@@ -5,7 +5,7 @@ The ALGO-ML challenge awaits your genius!
 
 ## Registration
 
-- Registration fee: Rs. 200/-
+- Registration fee: Rs. 450/-
 - Limited spots are available
 
 ## Event Schedule
@@ -35,7 +35,7 @@ Department of Electrical and Electronics Engineering
 
 ## Contact Information
 
-- Nikhil: 9095550737
+- Adithya - 9363161016
 - Hemasri: 9597681226
 
 ---
