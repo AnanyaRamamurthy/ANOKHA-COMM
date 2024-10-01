@@ -9,26 +9,26 @@ Name: Navaneeth Malingan, Founder and AI Lead
 Company: Nunnari Labs
 
 ## Objectives
-1. Understand the fundamentals of AI and Machine Learning.
-2. Develop practical insights into Natural Language Processing (NLP) and Generative AI.
-3. Explore the latest trends, advancements, and real-world applications of AI in various industries.
-4. Engage with industry experts and peers in discussions on the future of AI.
+- Understand the fundamentals of AI and Machine Learning.
+-  Develop practical insights into Natural Language Processing (NLP) and Generative AI.
+-   Explore the latest trends, advancements, and real-world applications of AI in various industries.
+-   Engage with industry experts and peers in discussions on the future of AI.
 
 ## Outcomes
-1. Acquire practical knowledge of AI and Machine Learning tools and methodologies.
-2. Gain hands-on experience in applying AI technologies to real-world problems.
-3. Be equipped to contribute to AI initiatives in their professional or academic work.
-4. Develop a deeper understanding of AI's transformative impact across industries
+- Acquire practical knowledge of AI and Machine Learning tools and methodologies.
+- Gain hands-on experience in applying AI technologies to real-world problems.
+- Be equipped to contribute to AI initiatives in their professional or academic work.
+-  Develop a deeper understanding of AI's transformative impact across industries
 
 ## Participant Engagement
-1. Real-world case studies: Dive into AI applications in diverse industries.
-2. Q&A session: Engage in an interactive session to clarify concepts and discuss the future of AI.
-3. Group discussions: Exchange ideas with peers and the expert.
+- Real-world case studies: Dive into AI applications in diverse industries.
+-  Q&A session: Engage in an interactive session to clarify concepts and discuss the future of AI.
+-   Group discussions: Exchange ideas with peers and the expert.
    
 ## Event Schedule   
-| Date     | Time | Duration |
-| -------- | ---- | ------- |
-| 18th October | 10:30 - 12:30 | 2 Hours    |
+| Date     | Time | Duration | Venue |
+| -------- | ---- | ------- | -----|
+| 18th October | 10:30 - 12:30 | 2 Hours    | Acharya Hall |
 
 ## Registration Fee
 Rs 100/- per person
@@ -36,4 +36,8 @@ Rs 100/- per person
 ## Organized By
 Department of Mathematics
 
-For further details, contact:
+For any queries, contact:
+
+Arul Aaron Kingsley - 7200482254
+
+Prathiksa P K - 8608066777
