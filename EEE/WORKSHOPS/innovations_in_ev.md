@@ -26,4 +26,5 @@ Rs. 900/-
 Department of Electrical and Electronics Engineering 
 
 For any queries, Contact  
-A Sheetal : 8778742752
+- A Sheetal : 8778742752
+- Harshitha : 9398880550
