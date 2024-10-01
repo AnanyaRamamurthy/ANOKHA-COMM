@@ -4,13 +4,14 @@ Green Brain Grazing is a memory and cognition competition designed to engage par
 
 ## Registration fee
 
-Rs. 100 per team
+Rs. 200 per team
 
 ## Event Schedule
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| TBA  | TBA  | TBA   | 4 Hours  |
+| 17.10.24 
+  18.10.24  | TBA  | TBA   | 2 Days  |
 
 ## Rules
 
