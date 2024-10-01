@@ -31,7 +31,7 @@ Be prepared to spark your ingenuity in the Circuit Conundrum, an electrifying ch
 
 ## Registration
 
-- **Registration fee: Rs. 300/- per team.**
+- **Registration fee: Rs. 500/- per team.**
 - **Limited spots are available.**
 
 ## Event Schedule
@@ -51,5 +51,5 @@ Department of Electrical and Electronics Engineering
 
 ## Contact Information
 
-- Nikhil: 9095550737
+- Adithya - 9363161016
 - Hemasri: 9597681226
