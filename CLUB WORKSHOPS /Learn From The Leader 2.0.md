@@ -30,7 +30,7 @@ Leveraging the triumph of its predecessor, the ELITE Club is excited to unveil t
 
 | Date     | Time | Venue              | Duration |
 | -------- | ---- | ------------------ | -------- |
-| 17.10.24 | TBD  | Murli Krishna Hall | 3 hours  |
+| 17.10.24 | TBD  | TBD  | 3 hours  |
 
 ## Registration
 
