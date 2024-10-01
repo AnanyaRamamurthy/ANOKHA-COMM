@@ -1,7 +1,5 @@
 # Sumo Bots
 
-## Objective
-
 The Sumo Bots competition is an exciting event where teams design and build autonomous
 robots to engage in head-to-head battles in a circular arena. Each robot's goal is to
 outmaneuver and push its opponent out of the ring. Teams must employ strategic design

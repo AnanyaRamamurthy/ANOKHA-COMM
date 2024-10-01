@@ -1,8 +1,6 @@
 # Glider
 
-## Objective
-
-Participants are required to build a glider, depending on the airtime and 
+Participants are required to build a glider, depending on the airtime and
 distance, participants will be awarded prizes.
 
 ## Rules (NA)

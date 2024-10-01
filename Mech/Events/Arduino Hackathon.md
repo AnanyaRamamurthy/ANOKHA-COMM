@@ -1,8 +1,6 @@
 ﻿# Arduino Hackathon
 
-## Objective
-
-Objective: To evaluate participants' Arduino programming skills and their ability to solve complex problems within a specified timeframe.
+To evaluate participants' Arduino programming skills and their ability to solve complex problems within a specified timeframe.
 
 ## Rules
 

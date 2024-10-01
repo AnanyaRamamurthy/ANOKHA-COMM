@@ -1,7 +1,5 @@
 ﻿# Follow the line
 
-## Objective
-
 To test participants' engineering skills, problem-solving abilities, and understanding of robotics by designing and building an autonomous robot capable of navigating a predefined path on a white surface marked with black lines.
 
 ## Rules

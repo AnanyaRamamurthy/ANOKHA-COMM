@@ -1,7 +1,5 @@
 ﻿# CAD modeling - Rapid prototyping showdown
 
-## Objective
-
 The objective is to evaluate participants' CAD modeling skills by assessing their ability to efficiently and precisely create 3D models in response to specific problem statements. The focus is on measuring their technical proficiency, speed, and accuracy in translating requirements into detailed models.
 
 ## Rules
