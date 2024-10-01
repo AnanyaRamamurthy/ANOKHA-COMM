@@ -1,12 +1,10 @@
 # Home Server Showdown
 
-## Description
-
 A one-day hands-on competition for students, developers, and tech enthusiasts focused on server technologies and home automation. This event offers a unique opportunity to enhance skills, collaborate, and demonstrate innovative automation projects in a competitive and engaging setting, building creative solutions for IoT and smart homes.
 
 ## Registration Fee
 
-Rs.300
+Rs.300/-
 
 ## Event Schedule
 
@@ -25,9 +23,9 @@ Rs.300
 
 ## Prize Money
 
-1st place- Rs. 2500
+1st place- Rs.5000
 
-2nd place- Rs. 1500
+2nd place- Rs.3000
 
 ## Organized By
 
