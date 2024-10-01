@@ -16,15 +16,12 @@ Rs. 300/- per head
 
 ## Rules
 
-- Participants will be divided into teams of 3, each representing a historical figure.
-- There will be a series of rounds where participants will be encouraged to develop creative solutions to the different aspects of the problem statement.
-- Round 1 -- Will encourage contestants to come up with creative solutions to the given problem, keeping in mind the entities they represent (historical figures in this case).
-
-- Round 2 -- They will be encouraged to form alliances to build more viable solutions (eg: A king could collaborate with an administrator, who may have better policies.)
-
-- Round 3 -- This is the ultimate round carrying the most weightage, wherein each solution will be subjected to scrutiny from a panel of judges. Here, contestants must exhibit their speaking and critical thinking skills and fortify their arguments. Teams will aim to convince the judges that their solution is worthy of deeper thought and implementation.
-
-- Each team will be graded on a set of criteria for their solution.
+* Participants are requested to dress in Formal wear or Traditional attire that is modest and complies to the rules of the institution
+* Participants must arrive by 8:30 AM and be on time.
+* Participants are requested to use only parliamentary language. Any talks of sex, religion and modern-day politics is prohibited.
+* If contestants would like to swap teams, they are requested to convey the same to the organising committee within 2 hours of release of the teams list.
+* After allotment of topic, no change in team or topic is permitted.
+* The use of ChatGPT and other AI tools for any purpose is strictly prohibited.
 
 ## Prize Money
 
