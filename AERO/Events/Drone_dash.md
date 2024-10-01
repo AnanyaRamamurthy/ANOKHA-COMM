@@ -10,19 +10,35 @@ Rs. 7000 per team
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| TBD  | TBD  | TBD   | 2 days   |
+| 17-10-2024  | TBD  | TBD   | 1 day   |
 
 ## Rules
 
-- Each team must consist of 7 members.
-- The required materials will be provided on the day of the event.
-- In the event of discrepancies or conflicts, the decision of the judge shall be deemed final.
+1. Each team, comprising of 7 people, will be given a zip folder with all the necessary instructions to run the drone autonomously.
+
+2. All drones are given of 2 attempts to complete the mission.
+
+3. The mission comprises of 2 parts. One is the path following for which the coordinates are given.
+
+4. The second part requires the individual teams to program their drones to collect water from a tank and splash it onto a designated target.
+
+5. The drone should have sensors to collect positional data at all times. This data must be provided to the panel in the form of an Excel sheet.
+
+6. The delta in the path and the final target will play a major part in the scoring system.
+
+7. The team with the shortest mission time and least deviation in path will be declared winners.
+
+8. Participants are given 5 mins at the mission bay to input all the necessary information into the drone.
+
+9. The entire mission must be completed within 15 mins.
+
+10. Participants stand to win prize money, with the victor claiming a grand prize of Rs 60000, while the runner-up will be awarded Rs 30000.
 
 ## Prize Money
 
-- First Prize: Rs. 40000
+- First Prize: Rs. 60000
 - Second Prize: Rs. 30000
-- Third Prize: Rs. 20000
+
 
 ## Organised by
 
