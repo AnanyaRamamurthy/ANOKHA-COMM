@@ -37,7 +37,7 @@ By the end of this workshop, participants will:
 
 | Date     | Time | Venue | Duration |
 | -------- | ---- | ----- | -------- |
-| xx-04-24 | TBD  | TBD   | 3 days   |
+| 17-10-24 | TBD  | TBD   | 3 days   |
 
 ## Registration
 
