@@ -31,11 +31,11 @@ Company: WoWExp: India's 1st Metaverse
 
 | Date       | Time     | Duration | Venue        |
 | ---------- | -------- | -------- | ------------ |
-| 17.10.2024 | 09:00 AM | 2 Hours  | Acharya Hall |
+| 17.10.2024 | 10:30 AM | 2 Hours  | Acharya Hall |
 
 ## Registration Fee
 
-Rs 150/- per person
+Rs 300/- per person
 
 ## Organized By
 
