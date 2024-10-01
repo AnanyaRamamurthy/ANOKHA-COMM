@@ -35,4 +35,8 @@ Rs 150/- per person
 ## Organized By
 Department of Mathematics
 
-For further details, contact:
+For any queries, contact:
+
+Arul Aaron Kingsley - 7200482254
+
+Prathiksa P K - 8608066777
