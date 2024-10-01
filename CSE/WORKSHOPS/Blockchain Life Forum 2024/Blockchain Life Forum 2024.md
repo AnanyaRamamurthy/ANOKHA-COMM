@@ -12,15 +12,18 @@ Company:
 
 ## Objectives
 
-Aims to provide an in-depth understanding of blockchain technology, from its architecture to its role in security and transparency.
+* Aims to provide an in-depth understanding of blockchain architecture, including its structure and operation.  
+* Focuses on the role of blockchain in enhancing security and maintaining transparency across digital transactions.
 
 ## Outcomes
 
-Participants will be able to design and utilize blockchain for applications like secure data storage and transaction verification.
+* Participants will be able to design blockchain-based applications for secure data storage, ensuring transparency and immutability.
+* They will gain the skills to implement blockchain solutions for verifying transactions, enhancing security and trust in digital systems.
 
 ## Participant Engagement
 
-Interative sessions, hands-on experience using leading blockchain platforms
+* Experience real-time, interactive sessions that simplify blockchain concepts through live demos and collaborative problem-solving.  
+* Gain hands-on mastery of leading blockchain platforms by deploying smart contracts and building decentralized applications.
 
 ## Event Schedule
 
