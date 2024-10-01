@@ -29,6 +29,5 @@ The Department of Cyber Security
 
 ## Contact
 
-Anagh Shaji
-
-Contact: 7994084338
+- Anagh Shaji - 7994084338
+- Soffia - 9360008466
