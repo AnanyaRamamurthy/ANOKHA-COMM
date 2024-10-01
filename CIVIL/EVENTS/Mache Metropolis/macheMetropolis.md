@@ -10,8 +10,8 @@ Test your ingenuity and inventiveness! Construct the sturdiest structures using 
 
 | Date | Time | Content               | Venue |
 | ---- | ---- | --------------------- | ----- |
-| TBD  | TBD  | Material Distribution | TBD   |
-| TBD  | TBD  | Submission Day        | TBD   |
+| 17-10-2024  | 10:00 AM  | Material Distribution | Strength and Materials Lab  |
+| 19-10-2024  | 9:00 AM | Submission Day        | Strength and Materials Lab   |
 
 ## Rules
 
