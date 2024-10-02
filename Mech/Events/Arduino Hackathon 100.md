@@ -1,3 +1,4 @@
 ﻿## Arduino Hackathon
 
-Get Ready with a strong understanding of Arduino programming fundamentals and problem-solving skills for this Event
+
+Join our Arduino Hackathon to tackle coding challenges, showcase skills, and compete for prizes!
