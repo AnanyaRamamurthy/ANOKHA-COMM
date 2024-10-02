@@ -38,7 +38,7 @@ Organisation: Jet Aerospace Group of Companies
 
 | Date     | Time | Venue | Duration |
 | -------- | ---- | ----- | -------- |
-| 17-10-24 | 9:00 | TBD   | 3 days   |
+| 17-10-24 | 9:00 | Amrita Viswa Vidhyapeetham  | 3 days   |
 
 ## Registration
 
