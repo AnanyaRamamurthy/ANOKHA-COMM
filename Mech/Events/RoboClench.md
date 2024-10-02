@@ -1,28 +1,45 @@
-﻿# Roboclench
+## ROBO CLENCH
 
-To test participants' creativity, engineering skills, and problem-solving abilities by designing and building gripper robots capable of completing complex tasks.
+Get ready for ROBO CLENCH, a high-energy competition where teams design and build advanced gripper robots to tackle a series of exciting tasks! From navigating intricate puzzles to completing precision-based challenges, this event is a true test of creativity, technical expertise, and problem-solving skills. Push the boundaries of innovation and compete against the best to emerge victorious! 
 
-## Rules
+## Rules and Regulations
 
-Participants will design and build gripper robots that must complete two rounds of tasks. The robots will be judged on their speed and efficiency in completing these challenges.
+### Team Specification:
+- Maximum of 4 members per team.
+- All students with a valid identity card from their respective educational institution are eligible to participate.
 
-Round 1: Robots must pick up three cubes and place them individually within a designated circle.
+### Bot Specifications:
+- **Dimensions**: The bot must fit within 30cm x 30cm x 30cm (excluding the gripper, but including tires). The bot can extend its dimensions after the run starts. An error of ±5% is permitted.
+- **Weight**: The bot must weigh between 1.5 Kg and 5 Kg. Any deviation will lead to disqualification.
+- **Boxes**: Maximum box size is 10 cm x 10 cm x 10 cm.
+- **Control**: The bot must be manually controlled using a wired control mechanism. Wire length must not exceed 1.5 meters. Only one person is allowed to control the robot.
+- **Components**: Ready-made Lego parts and gripping mechanisms are not allowed. Ready-made gear assemblies are permitted.
+- **Power Supply**: The bot must have an onboard DC power supply. The voltage between any two points must not exceed 24V at any time. AC power is not allowed.
 
-Round 2: Robots must pick up the cubes and stack them vertically on top of each other after ascending a ramp.
+### Objective: RoboGoal Challenge (Round 1)
+- Two players compete at a time, each using specific-colored blocks.
+- Goals worth 50 points must be completed before attempting the 100-point goal.
+- All blocks will be cube-shaped with identical dimensions.
+- The team that scores the most points moves to the next round.
 
-Criteria: The total time taken to complete both rounds will determine the winners. The two teams with the fastest combined times will be declared champions.
+### Objective: The Ultimate Challenge (Round 2)
+- Gripper bots navigate a course and complete tasks within a limited time.
+- Points are awarded for crossing hurdles such as picking up and placing boxes, filling deposits, climbing inclines/ramps, navigating declines, zig-zag paths, circular turns, and bridges.
+- The team with the highest score and the shortest completion time wins the competition.
 
-Number of participants in a Team: 3
+### Additional Rules:
+- **Disqualification**: Failure to meet any bot specifications or rules will result in immediate disqualification.
+- **Modifications**: The committee reserves the right to modify rules at any time in case of discrepancies.
 
 ## Registration Fee
 
-₹ 300/- per team
+₹ 900/- per team
 
 ## Event Schedule
 
 | Date       | Time | Venue                   | Duration |
 | ---------- | ---- | ----------------------- | -------- |
-| 17-10-2024 | TBA  | Robotics Building Block | 3 hrs    |
+| 17-10-2024 | 9:00 AM  | Robotics Building Block | 3 Hours    |
 
 ## Prize Money
 
@@ -32,7 +49,5 @@ Number of participants in a Team: 3
 
 Department of Mechanical Engineering
 
-Student coordinator:
-
-Santhosh Sharma S S - 8056592997
-Yashashvi Agarwal - 7904332011
+For any queries, contact:
+- SIDHARTH RAJ KR - 9344110466 
