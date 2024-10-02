@@ -1,6 +1,4 @@
-# Hands-On with Vision-Language Models: From Theory to Practice.md
-
-## Description
+# Hands-On with Vision-Language Models: From Theory to Practice
 
 In this interactive workshop, dive into the fascinating world of Vision-Language Models (VLMs), a cutting-edge technology that integrates image and text understanding to revolutionize AI applications. From autonomous systems to enhanced human-computer interaction, VLMs represent the future of AI-driven innovations. The session will introduce key concepts of how VLMs work, followed by hands-on experience fine-tuning a model using QLoRA, and will conclude with an evaluation and interactive Q&A to clarify doubts and deepen understanding.
 
@@ -9,7 +7,6 @@ In this interactive workshop, dive into the fascinating world of Vision-Language
 Ramji: senior machine learning engineer with over 4 + years experince. Expertise in Vision Language Model, LLM, AWS(self employed)
 
 Harini: Senior Data Scientist at Eagleview with over 4+years experince, expertise in Deep Learning, GAN, VLM, LLM.
-
 
 ## Objectives
 
