@@ -1,3 +1,4 @@
 ﻿## ROBOCLENCH
 
-Design and build gripper robots that must complete two rounds of tasks.
+
+Prepare to showcase your engineering skills and battle it out in this fast-paced, innovative gripper robot showdown. Will your team claim victory in ROBO CLENCH?
