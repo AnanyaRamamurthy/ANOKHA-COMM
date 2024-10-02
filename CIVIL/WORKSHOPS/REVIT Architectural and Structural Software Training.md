@@ -8,8 +8,18 @@ Join us to your creativity and elevate your architectural design expertise in ou
 - Company: CADPOINT, CAD Training Center, Gandhipuram, Coimbatore
 
 ## Objectives
+- To introduce the fundamental concepts of tunnel design and construction, emphasizing interdisciplinary approaches.
+- To explore various excavation methods and challenges encountered in tunneling projects, such as geological complexities, water ingress, and surface subsidence.
+- To showcase ongoing research efforts, including those at IIT Madras, aimed at mitigating key issues and improving the efficiency of tunneling operations.
 
 ## Outcomes
+- Enhanced understanding of the complexities involved in tunnel construction and the significance of suitable site selection in diverse geological conditions.
+- Familiarity with modern excavation methods, tunnel support systems, and strategies to address common construction challenges.
+- Insight into the latest research and technological advancements in tunneling, equipping participants with practical knowledge to solve real-world issues.
+
+## Participant Engagement
+- Hands-on discussions and case studies on real-world tunnel projects, encouraging participants to analyze and propose solutions for common tunneling challenges.
+- Interactive Q&A sessions with experts, allowing participants to share their thoughts and queries on tunneling techniques and research innovations.
 
 ## Registration Fee
 Rs. 300/-
