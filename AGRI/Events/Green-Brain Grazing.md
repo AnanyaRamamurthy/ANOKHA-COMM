@@ -4,14 +4,14 @@ Green Brain Grazing is a memory and cognition competition designed to engage par
 
 ## Registration fee
 
-Rs. 200 per team
+Rs. 300 per team
 
 ## Event Schedule
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| 17.10.24 
-  18.10.24  | TBA  | TBA   | 2 Days  |
+| 17.10.24 | 9:00 am | TBA | 2 Days |
+| 18.10.24  | 9:00 am  | TBA   | 2 Days  |
 
 ## Rules
 
@@ -39,17 +39,14 @@ Rs. 200 per team
 
 ## Prizes
 
-1<sup>st </sup> Prize - Rs. 1250
+1<sup>st </sup> Prize - Rs. 4000
 
-2<sup>nd </sup> Prize - Rs. 750
-
-3<sup>rd </sup> Prize - Rs. 500
+2<sup>nd </sup> Prize - Rs. 2000
 
 ## Organised by
 
 School of Agricultural Sciences
 
 Student Coordinators:
-
 - Mehaa S - 9047362323
 - Ajay Praveen V - 8940486750
