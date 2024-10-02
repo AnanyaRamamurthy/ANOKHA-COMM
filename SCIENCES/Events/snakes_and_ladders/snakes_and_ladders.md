@@ -12,23 +12,25 @@ Rs. 100
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| 17-10-2024  | 9:00 AM | AB2 Entrance | 2-3 Hours  |
+| 17-10-2024  | 10:00 AM | AB2 Entrance | 2-3 Hours  |
+
+## Rules and Regulations 
+
+- Participants need to answer science-related questions to progress through the game.
+- Correct answers move the player up the board, while wrong answers bring them down.
+- The fastest person to reach the end wins.
+- This is an individual game.
 
 ## Prize
 
 - 1st prize – Rs. 200/-
 - 2nd prize – Rs. 150/-
-- 3rd prize – Rs. 100/-
-
-The best three participants aggregated from all the rounds conducted will be
-winning a special painting created using Foucault’s pendulum from the _Science Fair_ event.
 
 ## Organised by
 
 Department of Physical Sciences
 
-For any Queries: Contact:
+For any Queries, Contact:
 
-K Sasidhar : 9515441927
-
-Thanuj Venugopal : 8714491087
+Malavika K - CB.PS.I5CHM22009 – 9562148387
+Sangavi G - CB.PS.I5PHY22024 – 9080576887
