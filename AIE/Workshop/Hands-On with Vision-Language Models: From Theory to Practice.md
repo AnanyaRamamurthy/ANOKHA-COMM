@@ -6,9 +6,10 @@ In this interactive workshop, dive into the fascinating world of Vision-Language
 
 ## Speaker
 
-Name: Harini Narasimhan (Data Scientist) and Ramji Balasubrmanian (ML Engineer)
+Ramji: senior machine learning engineer with over 4 + years experince. Expertise in Vision Language Model, LLM, AWS(self employed)
 
-Company: Eagleview
+Harini: Senior Data Scientist at Eagleview with over 4+years experince, expertise in Deep Learning, GAN, VLM, LLM.
+
 
 ## Objectives
 
