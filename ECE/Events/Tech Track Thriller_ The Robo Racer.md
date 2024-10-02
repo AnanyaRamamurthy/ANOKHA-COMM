@@ -48,7 +48,7 @@ Rs. 1000/- per team
 - 1<sup>st </sup> Prize - Rs. 15000/-
 - 2<sup>nd </sup> Prize - Rs. 10000/-
 - 3<sup>nd </sup> Prize - Rs. 5000/-
-- - Certificate for participation and winners
+- Certificate for participation and winners
 
 ## Organised by
 
