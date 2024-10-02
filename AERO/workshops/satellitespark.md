@@ -10,34 +10,35 @@ Name: Ms. Krithiga RS
 
 Organisation: Jet Aerospace Group of Companies
 
-## Objectives
+OBJECTIVES:
 
-- To provide strong foundation on how to Design and Analysis of a NanoSat right from scratch.
+· To provide strong foundation on how to Design and Analysis of a NanoSat right from scratch.
 
-- To provide knowledge on Integration and Programming of the Nanosat.
+· To provide knowledge on Integration and Programming of the Nanosat.
 
-- To introduce the sensors of Nanosat.
+· To introduce the sensors of Nanosat.
 
-## Outcomes
+OUTCOMES:
 
-By the end of this workshop, participants will:
+· Ability to articulate and apply mission objectives in the design process of Nanisat
 
-- Demonstrate the ability to articulate and integrate mission objectives into the NanoSat design process.
-- Apply seamless integration and programming techniques for efficient NanoSat operation.
-- Conduct comprehensive simulations and testing to ensure the optimal performance of NanoSats.
-- Effectively network and collaborate, utilizing connections for continuous learning and project success.
+· Ability to implement seamless integration and programming for efficient NanoSat operation.
 
-## Participant Engagement
+· Ability to conduct thorough simulations and tests to ensure optimal NanoSat performance.
 
-- Hands-on Involvement in Component Integration and Programming.
+· Ability to network effectively, leveraging connections for ongoing learning and project collaboration.
 
-- Immersive Learning through Advanced Simulation and Testing Of Nanosat.
+PARTICIPANT ENGAGEMENT:
+
+· Hands-on Involvement in Component Integration and Programming.
+
+· Immersive Learning through Advanced Simulation and Testing Of Nanosat.
 
 ## Event Schedule
 
 | Date     | Time | Venue | Duration |
 | -------- | ---- | ----- | -------- |
-| 17-10-24 | TBD  | TBD   | 3 days   |
+| 17-10-24 | 9:00 | TBD   | 3 days   |
 
 ## Registration
 
