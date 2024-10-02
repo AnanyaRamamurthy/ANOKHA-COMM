@@ -10,8 +10,8 @@ Join us for an exciting event where creativity meets engineering! Dive into the 
 
 | Date | Time | Content               | Venue |
 | ---- | ---- | --------------------- | ----- |
-| 17-10-2024  | 11:30 AM  | Material Distribution | Construction Materials Lab  |
-| 19-10-2024  | 9:00 AM  | Submission Day        | Construction Materials Lab  |
+| 17-10-2024  | 11:30 AM  | Material Distribution | Strength and Materials Lab  |
+| 19-10-2024  | 9:00 AM  | Submission Day        | Strength and Materials Lab  |
 
 ## Rules:
 
