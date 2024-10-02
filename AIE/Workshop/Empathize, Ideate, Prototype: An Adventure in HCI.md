@@ -1,26 +1,15 @@
 ## Empathize, Ideate, Prototype: An Adventure in HCI
-In this immersive workshop, participants will embark on an adventure into Human-Computer Interaction (HCI), focusing on solving real-world problems through empathy-driven design. The workshop will begin with fieldwork, where participants explore various campus locations to gather unbiased data using voice notes, transcripts, and text. This hands-on experience will help participants identify local issues and user pain points.
+Have you ever wondered where design, humans, and technology intersect? This one-day event will provide the best immersive experience to explore the basic trappings of Human-Computer Interaction, learn how to map your designs to the real world, and enhance user experience. This event does not involve coding.
 
 After field research, participants will document their findings, create storyboards, and develop preliminary design solutions during a mini hackathon. A checkpoint system will track progress, and presentations will take place at each stage. The most innovative ideas will be ranked on a leaderboard, with top submissions receiving awards. This workshop offers a unique blend of research, ideation, and prototyping, providing participants with essential skills for collaborative problem-solving in HCI.
 
-## Speaker
+## Speakers
 
-- Nirmal Karthikeyan
-  
-  Msc in Newcastle University
-
-- Arun Joshua
-  
-  Company : Commvault
-  
-- Ayush Barik
-  
-  Company : Optum
-  
-- Soorya S Rajan
-  
-  Company : Chargebee
-
+Nirmal Karthikeyan, with an MSc in Human Computer Interaction from Newcastle University, UK, works as a Customer Technology Engineer at Perro.
+Arun Joshua is a Software Engineer at Commvault
+Ayush Barik is an Associate Software Engineer II at Optum
+Soorya S Rajan is a Full Stack Developer at Chargebee.
+Drawing from their industry experience, they aim to share practical insights and lessons learned from the field.
 
 
 ## Objectives
