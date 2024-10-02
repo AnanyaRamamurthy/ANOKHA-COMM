@@ -1,12 +1,12 @@
 # (Jail) Breaking Large Language Models
 
-Participants will dive into the inner workings of large language models, such as ChatGPT, and explore how these models can be both leveraged and manipulated. The workshop will introduce key concepts in prompt engineering and highlight vulnerabilities, including a technique known as "jailbreaking." Attendees will gain practical experience in crafting prompts that optimize the model's performance, as well as uncovering potential weaknesses in commercial dialogue agents. This hands-on session will challenge participants to experiment with prompts and collaborate in teams of 2-3 to find innovative solutions or expose hidden risks within LLMs.
+Step into the exciting world of large language models like ChatGPT, and explore how they can be both leveraged and manipulated. This workshop will introduce key concepts in prompt engineering and highlight vulnerabilities, including a technique known as "jailbreaking." Attendees will gain practical experience in crafting prompts that optimize the model's performance, as well as uncovering potential weaknesses in commercial dialogue agents. This interactive session will encourage participants to team up, experiment with prompts, and find innovative solutions or expose risks within LLMs, offering an engaging opportunity to push the boundaries of AI.
 
 ## Speaker
 
 Name: Bharathi Ganesh
 
-Company: RGB.AI
+- Dr. Bharathi Ganesh is a trailblazing AI technologist with over a decade of experience driving AI-powered digital transformations across diverse sectors like Automotive, BFSI, Education, and E-Commerce. As a Ph.D. research scholar with 60+ publications, 30+ AI certifications, and hands-on experience with cutting-edge technologies like Large Language Models (LLMs), Natural Language Processing, and Computer Vision, Dr. Bharathi Ganesh seamlessly integrates AI into business strategies. His expertise in blending tech innovations with business goals has led to cost-effective, high-performance solutions that redefine industry standards, making him a thought leader at the forefront of AI innovation.
 
 ## Objectives
 
@@ -16,17 +16,19 @@ Company: RGB.AI
 
 ## Outcomes
 
-The workshop will provide theoretical insights into smart language models, alongside hands-on experience in prompt engineering and jailbreaking.
+The workshop will provide:
+- Theoretical insights into smart language models.
+- Hands-on experience in prompt engineering and jailbreaking.
 
 ## Participant Engagement
 
-The audience will be actively involved in hands-on sessions focused on prompt engineering.
+- The audience will be actively involved in hands-on sessions focused on prompt engineering.
 
 ## Event Schedule
 
-| Date       | Time | Duration |
-| ---------- | ---- | -------- |
-| 18 October | TBD  | 1 Day    |
+| Date       | Time | Duration | Venue |
+| ---------- | ---- | -------- | ----- |
+| 18-10-2024 | 09:00 AM  | 1 Day    | Anugraha Hall, AB3 |
 
 ## Registration Fee
 
@@ -36,4 +38,8 @@ Rs 600/- per person
 
 School of Artificial Intelligence and The Center for Excellence in Computational Engineering and Networking (CEN)
 
-For further details, contact:
+For any queries, contact:
+
+S Likhitha Shree - 6300031116
+
+Subhashini Sudhakar - 9025230774
