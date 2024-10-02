@@ -1,7 +1,7 @@
 ## Empathize, Ideate, Prototype: An Adventure in HCI
 Have you ever wondered where design, humans, and technology intersect? This one-day event will provide the best immersive experience to explore the basic trappings of Human-Computer Interaction, learn how to map your designs to the real world, and enhance user experience. This event does not involve coding.
 
-After field research, participants will document their findings, create storyboards, and develop preliminary design solutions during a mini hackathon. A checkpoint system will track progress, and presentations will take place at each stage. The most innovative ideas will be ranked on a leaderboard, with top submissions receiving awards. This workshop offers a unique blend of research, ideation, and prototyping, providing participants with essential skills for collaborative problem-solving in HCI.
+After field research, participants will document their findings, create storyboards, and develop preliminary design solutions during a mini hackathon. A checkpoint system will track progress, and presentations will take place at each stage. The most innovative ideas will be ranked on a leaderboard, with top submissions receiving prizes. This workshop offers a unique blend of research, ideation, and prototyping, providing participants with essential skills for collaborative problem-solving in HCI.
 
 ## Speakers
 
