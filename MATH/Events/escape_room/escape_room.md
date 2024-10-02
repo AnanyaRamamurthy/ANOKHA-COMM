@@ -1,6 +1,6 @@
 # Escape Room
 
-Join us at our Escape Room that features a captivating blend of mathematical and logic-based puzzles, designed to challenge your mind while providing an exciting and suspense-filled experience. you'll find yourselves "locked" in a meticulously themed room, facing a 15-minute countdown to unravel a series of intriguing puzzles, and ultimately escape before time runs out. Gather your teammates, bring your A-game, and prepare for a thrilling journey where only the sharpest minds will emerge victorious!
+Step into the ancient world of Egypt, where the sands of time hold secrets, and the tombs are filled with mysteries waiting to be unravelled. "Escape the Pharaoh’s Curse" is an exhilarating, immersive escape room experience that challenges you to solve puzzles, unlock ancient secrets, and escape the tomb before it’s too late! The escape room consists of logic based puzzles, fun games and critical thinking. Each puzzle in the escape room emphasizes teamwork and analytical thinking, pushing participants to collaborate and pool their resources to decrypt the clues and solve the challenges. So gather your teammates, bring your A-game, and prepare for a thrilling journey where only the sharpest minds will emerge victorious!
 
 ## Registration Fee
 
@@ -23,20 +23,20 @@ Rs. 300/- per team
 
 2. **Time Limit**:
 
-   - Each team has 15 minutes to solve three puzzles
+   - Each team has 15 minutes to solve three puzzles.
    - After the completion of a puzzle, the next team’s puzzles will be rearranged within 5 minutes, ensuring a seamless flow of the event.
-   - There will be obstacles during the game and the team should be able to handle it within alotted time.
+   - Participants will not be allowed to use mobile phones. 
 
 ## Prize
 
-- **1st Prize**: Surprise
+- **1st Prize**: Rs.3000/-
+- **2nd Prize**: Rs.1500/-
 
 ## Organized by
 
 The Department of Mathematics
 
-## For any queries contact:
-
+For any queries contact:
 - Balaaparajitha: 7418044592
 - Aparna K S: 9940816128
 
