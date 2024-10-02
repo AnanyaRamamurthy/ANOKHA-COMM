@@ -5,7 +5,8 @@ Do you aspire to take a short but fascinating journey through the realms of scie
 ## Registration Fee :
 
 Rs. 100   
-**REGISTRATION FOR THIS EVENT WILL BE DONE ON SPOT ON THE DAY OF THE EVENT**
+
+***Note: Registration for this event will be done on the spot on the day of the event.***
 
 ## Event Schedule
 
