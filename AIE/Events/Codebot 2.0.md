@@ -4,13 +4,14 @@ Immerse yourself in the elegance of Codebot2.0, where teams of three refine Larg
 
 ## Registration Fee
 
-Rs.300/- per team
+Rs.450/- per team
 
 ## Event Schedule
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| TBD  | TBD  | TBD   | 8 Hours  |
+| 17-10-2024 | 9:00 am | D-404, AB-3 | 2 Days |
+| 18-10-2024 | 9:00 am | D-404, AB-3 | 2 Days |
 
 ## Rules
 
@@ -22,11 +23,9 @@ Rs.300/- per team
 
 ## Prize Money
 
-1<sup>st </sup> Prize - Rs. 2000/-
+First Prize - Rs. 4000/-
 
-2<sup>nd </sup> Prize - Rs. 1500/-
-
-3<sup>rd </sup> Prize - Rs. 1000/-
+Second Prize - Rs. 2000/-
 
 ## Organised by
 
