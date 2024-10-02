@@ -20,10 +20,6 @@ Join us to your creativity and elevate your architectural design expertise in ou
 ## Participant Engagement
 Designed to actively engage civil engineering students by merging theoretical concepts with practical applications. Participants will gain insights into BIM's significance in construction management and engage in hands-on sessions using industry-standard software to design structural elements. Through case study discussions, students will explore real-world BIM applications, enhancing their analytical skills. A live Q&A session will allow participants to address queries and engage in collaborative problem-solving, ensuring a comprehensive learning experience.
 
-Case Study Discussions: Real-world BIM case studies will be presented, encouraging participants to analyze, discuss, and offer solutions based on their understanding of BIM functionalities.
-
-Live Q&A and Problem-Solving: Participants will have the opportunity to engage in a live Q&A session, where they can ask questions about BIM implementation and solve practical challenges in real-time with guidance from the instructor.
-
 ## Registration Fee
 Rs. 300/-
 
