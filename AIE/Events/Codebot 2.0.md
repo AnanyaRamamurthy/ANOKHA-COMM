@@ -33,6 +33,6 @@ Department of Artificial Intelligence
 
 For any queries, contact:
 
-Pranish Kumar - 9398345873
+- Pranish Kumar - 9398345873
 
-Anerud Thiyagarajan - 9444798447
+- Anerud Thiyagarajan - 9444798447
