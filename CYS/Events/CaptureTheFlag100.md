@@ -1,3 +1,3 @@
-# Capture the Flag
+# Xiomara 3.0 - CTF
 
-Embark on an exhilarating 24-hour CTF adventure where your coding prowess will shine as you capture flags and solve intricate puzzles!
+Xiomara 3.0: Unleash your hacking prowess, conquer challenges, and network, all while Capturing the Flag!
