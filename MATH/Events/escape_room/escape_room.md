@@ -17,15 +17,11 @@ Rs. 300/- per team
 
 ## Rules
 
-1. **Team Size**:
+- Team Size: 4 members per team.
+- Each team has 15 minutes to solve three puzzles.
+- After the completion of a puzzle, the next team’s puzzles will be rearranged within 5 minutes, ensuring a seamless flow of the event.
+- Participants will not be allowed to use mobile phones. 
 
-   - 4 members per team.
-
-2. **Time Limit**:
-
-   - Each team has 15 minutes to solve three puzzles.
-   - After the completion of a puzzle, the next team’s puzzles will be rearranged within 5 minutes, ensuring a seamless flow of the event.
-   - Participants will not be allowed to use mobile phones. 
 
 ## Prize
 
