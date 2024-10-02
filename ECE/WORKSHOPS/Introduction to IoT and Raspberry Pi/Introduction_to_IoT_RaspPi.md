@@ -6,7 +6,6 @@ Embark on an exhilarating journey into IoT and Raspberry Pi at our exclusive wor
 
 
 
-  Company:Volvo
 
 ## Objectives
 
