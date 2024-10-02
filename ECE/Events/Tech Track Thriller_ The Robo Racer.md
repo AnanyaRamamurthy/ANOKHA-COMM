@@ -17,8 +17,7 @@ Rs. 1000/- per team
 - Participants can compete in groups of up to 5 members.
 - If the bot comes out of the course completely or is immobile for more than 10 seconds at any point in the course it will be given a second chance to restart the race from the end of the previous obstacle.
 - The design specifications must be strictly followed; any violation will lead to penalties and disqualification.
-- If the robot by any chance falls from the bridge, it will be kept back to the
-  previous checkpoint crossed with a penalty. The decision of the judges will be final and abiding.
+- If the robot by any chance falls from the bridge, it will be kept back to the previous checkpoint crossed with a penalty. The decision of the judges will be final and abiding.
 - In case of any technical breakdown or physical damage during the race, the bot can be repaired and can be continued from the end of the previous obstacle, but the timer remains running. Additionally, the repair time will be added to the total race time, and any repair exceeding 5 minutes will result in the disqualification of the bot from the current race.
 - The safety of the bot is the complete responsibility of the team.
 - All regular students with a valid identity card from their respective educational institutes are eligible to participate in the event.
