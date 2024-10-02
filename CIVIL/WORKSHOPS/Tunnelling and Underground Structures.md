@@ -14,8 +14,17 @@ Dr. V. B. Maji is a seasoned academic and researcher, currently serving as a Pro
 Rs. 450/- per person
 
 ## Objectives
+- Equip participants with a thorough understanding of tunnel design and construction principles, focusing on key aspects such as geological considerations, excavation techniques, support systems, and effective risk management strategies.
+- Identify and analyze common challenges encountered in tunnel projects across India, while discussing innovative solutions and effective mitigation strategies to overcome these obstacles.
+- Showcase ongoing research initiatives at IIT Madras and other esteemed institutions, emphasizing their contributions to resolving critical issues in tunnel engineering and enhancing industry practices.
 
 ## Outcomes
+- Participants will acquire in-depth knowledge and advanced skills in tunnel design and construction, enhancing their technical proficiency.
+- Attendees will be better prepared to identify and address complex challenges in their own tunnel projects, fostering more effective and efficient solutions.
+- The workshop will inspire participants to explore and implement innovative solutions to tackle emerging challenges in tunnel engineering.
+
+## Participant Engagement
+Through engaging activities and a focus on practical applications, this workshop will contribute to the advancement of tunnel engineering, empowering participants to successfully lead future projects with greater confidence and innovation.
 
 ## Event Schedule
 
