@@ -1,2 +1,2 @@
 ## Follow The Line
-Just Build a Robot that follows a specified path and show your talent.
+Design, build, and race autonomous robots in an exciting line-following robot challenge. Speed your way to victory!
