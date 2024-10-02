@@ -1,7 +1,5 @@
 # (Jail) Breaking Large Language Models
 
-## Description
-
 Participants will dive into the inner workings of large language models, such as ChatGPT, and explore how these models can be both leveraged and manipulated. The workshop will introduce key concepts in prompt engineering and highlight vulnerabilities, including a technique known as "jailbreaking." Attendees will gain practical experience in crafting prompts that optimize the model's performance, as well as uncovering potential weaknesses in commercial dialogue agents. This hands-on session will challenge participants to experiment with prompts and collaborate in teams of 2-3 to find innovative solutions or expose hidden risks within LLMs.
 
 ## Speaker
@@ -12,9 +10,9 @@ Company: RGB.AI
 
 ## Objectives
 
-1. Cover the fundamentals of language models.
-2. Explore prompt engineering for effective responses.
-3. Dive deep into jailbreaking LLMs.
+- Cover the fundamentals of language models.
+- Explore prompt engineering for effective responses.
+- Dive deep into jailbreaking LLMs.
 
 ## Outcomes
 
