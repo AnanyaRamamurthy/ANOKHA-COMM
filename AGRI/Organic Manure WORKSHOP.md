@@ -35,7 +35,7 @@ Attendees will engage in:
 
 ## Registration Fee
 
-Rs.500/- per person
+Rs.900/- per person
 
 ## Event Schedule
 
