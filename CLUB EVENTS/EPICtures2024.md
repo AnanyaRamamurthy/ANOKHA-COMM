@@ -9,6 +9,7 @@ Dive into EPICtures, where Team Media's pioneering short film contest meets a sy
 Last day for Registration: October 5, 2024
 
 Last day for submission of Short film: October 10, 2024
+
 | Date | Time | Venue | Duration |
 | ------- | ---- | --------------------- |
 | TBD | 10:30 AM to 12:30 PM | TBD | 2HRS |
