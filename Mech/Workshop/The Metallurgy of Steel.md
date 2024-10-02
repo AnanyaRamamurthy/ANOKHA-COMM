@@ -1,4 +1,4 @@
-## Steel Metallurgy in Engineering Applications‬
+## Steel Metallurgy in Engineering Applications
 
 Dive into the essentials of Steel Metallurgy in this detailed 2-hour lecture designed for engineers. Discover the pivotal role of steel properties and processing across multiple engineering applications, with a special focus on the Automotive Sector. Understand the criteria for material selection and the performance implications. Equip yourself with knowledge that drives innovation in steel utilization and technology.
 
