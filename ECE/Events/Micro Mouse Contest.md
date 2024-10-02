@@ -54,5 +54,5 @@ Department of Electronics and Communication Engineering
 
 For any queries, contact:
 
-- Harshini K - 8778897896
+- Harshini M - 9884245441
 - Sri Abhishek Kulkarni - 7989387517
