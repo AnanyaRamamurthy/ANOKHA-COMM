@@ -6,7 +6,7 @@ Do you aspire to take a short but fascinating journey through the realms of scie
 
 Rs. 100   
 
-***Note: Registration for this event will be done on the spot on the day of the event.***
+***Note: Registration for this event will be done on the spot on the day of the event and NOT ON THE WEBSITE.***
 
 ## Event Schedule
 
