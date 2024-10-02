@@ -8,18 +8,21 @@ Join us to your creativity and elevate your architectural design expertise in ou
 - Company: CADPOINT, CAD Training Center, Gandhipuram, Coimbatore
 
 ## Objectives
-- Equip participants with a thorough understanding of tunnel design and construction principles, focusing on key aspects such as geological considerations, excavation techniques, support systems, and effective risk management strategies.
-- Identify and analyze common challenges encountered in tunnel projects across India, while discussing innovative solutions and effective mitigation strategies to overcome these obstacles.
-- Establish a dynamic platform for knowledge sharing and collaboration among tunnel professionals in India, encouraging the exchange of ideas, experiences, and best practices.
-- Showcase ongoing research initiatives at IIT Madras and other esteemed institutions, emphasizing their contributions to resolving critical issues in tunnel engineering and enhancing industry practices.
+- To introduce participants to the fundamentals of Building Information Modeling (BIM) and its application in construction management.
+- To provide hands-on experience in using BIM software for creating, interpreting, and managing structural and architectural elements.
+- To expose students to advanced BIM functionalities like 3D and 5D BIM technology for efficient project visualization and execution.
 
 ## Outcomes
-- Participants will acquire in-depth knowledge and advanced skills in tunnel design and construction, enhancing their technical proficiency.
-- Attendees will be better prepared to identify and address complex challenges in their own tunnel projects, fostering more effective and efficient solutions.
-- The workshop will inspire participants to explore and implement innovative solutions to tackle emerging challenges in tunnel engineering.
+- Participants will gain a clear understanding of BIM technology and its role in modern civil engineering and construction projects.
+- Students will acquire practical skills in creating 3D models, including architectural elements and structural detailing, using BIM software.
+- Participants will be equipped to interpret BIM data, generate 3D documents, and use interactive scheduling for construction project management.
 
 ## Participant Engagement
-Through engaging activities and a focus on practical applications, this workshop will contribute to the advancement of tunnel engineering, empowering participants to successfully lead future projects with greater confidence and innovation.
+Designed to actively engage civil engineering students by merging theoretical concepts with practical applications. Participants will gain insights into BIM's significance in construction management and engage in hands-on sessions using industry-standard software to design structural elements. Through case study discussions, students will explore real-world BIM applications, enhancing their analytical skills. A live Q&A session will allow participants to address queries and engage in collaborative problem-solving, ensuring a comprehensive learning experience.
+
+Case Study Discussions: Real-world BIM case studies will be presented, encouraging participants to analyze, discuss, and offer solutions based on their understanding of BIM functionalities.
+
+Live Q&A and Problem-Solving: Participants will have the opportunity to engage in a live Q&A session, where they can ask questions about BIM implementation and solve practical challenges in real-time with guidance from the instructor.
 
 ## Registration Fee
 Rs. 300/-
