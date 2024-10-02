@@ -1,14 +1,22 @@
 # Scavenger Hunt
 
+Join us for an exhilarating scavenger hunt, where registered teams will solve mind-bending puzzles to uncover hidden clues spread across the campus. Each clue leads to the next, guiding teams toward the ultimate destination. It’s a fun and engaging way to foster a sense of community and friendly competition. Gather your team, explore the campus, and be the first to unlock the final mystery!
+
 ## Registration Fee
 
 Rs. 300/- per team
 
 ## Event Schedule
 
-| Date | Time | Venue |
-| ---- | ---- | ----- |
-| TBD  | TBD  | TBD   |
+| Date | Time | Reporting Venue | Destination |
+| ---- | ---- | ----- | ------ |
+| 17-10-2024  | 10:00 AM  | AB3 (D-204, D-208)  | 3 Hours |
+
+## Rules and Regulations
+
+- Teams are prohibited from photographing or sharing clues or answers with other teams. Any team caught sharing clues or engaging in any form of malpractice will be immediately disqualified.
+- Teams are allowed to use the internet to assist in solving the puzzles.
+- All answers must be shown to the designated coordinators or volunteers for verification. Only after verification will teams receive the next puzzle and the location of the hidden clue.
 
 ## Prize
 
