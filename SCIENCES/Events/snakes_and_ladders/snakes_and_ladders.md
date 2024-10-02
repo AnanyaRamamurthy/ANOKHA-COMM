@@ -2,15 +2,15 @@
 
 Do you aspire to take a short but fascinating journey through the realms of science with us? Join our thrilling game where every roll of the dice gauges your skills and understanding of various scientific topics. In a fast-paced, 10-minute round, put your knowledge to the test as you navigate the life-sized board. Make sure to avoid slippery snakes and climb the ladders of knowledge to advance further in the game. With exciting cash prizes up for grabs, will you become a contender and emerge victorious?
 
-## Registration Fee
+## Registration Fee :
 
-Rs. 50/- per person
+Rs. 100 **ON SPOT REGISTRATION**
 
 ## Event Schedule
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| TBD  | TBD  | TBD   | 5 Hours  |
+| 17-10-2024  | 9:00 AM | AB2 Entrance | 2-3 Hours  |
 
 ## Prize
 
