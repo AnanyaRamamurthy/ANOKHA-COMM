@@ -28,7 +28,7 @@ Rs. 300/-
 ## Event Schedule
 | Date              | Time | Duration | Venue                        |
 | ----------------- | ---- | -------- | ---------------------------- |
-| 18.10.2024 | 10:00 am - 1:00 pm  | 4hrs | CAD Lab AB1, CP Lab 1 AB1, CP Lab 2 AB1 |
+| 18-10-2024 | 10:00 am - 1:00 pm  | 4hrs | CAD Lab AB1, CP Lab 1 AB1, CP Lab 2 AB1 |
 
 
 ## Organized by
