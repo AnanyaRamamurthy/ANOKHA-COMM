@@ -1,7 +1,5 @@
 ﻿# (JAIL)BREAKING LARGE LANGUAGE MODELS
 
-## Description
-
 Embark on an Exciting Journey to Uncover the Inner Workings of Next-Generation AI Models like ChatGPT! Delve Deep into the World of Prompt Engineering and Vulnerability Mitigation while Exploring the Fundamentals of Language Models. Engage in Hands-On Exercises and Practical Techniques to Safeguard Dialogue Agents from Potential Threats. Join Us for an Eye-Opening Experience and Gain Invaluable Insights into the Cutting-Edge Landscape of AI Language Models!
 
 ## Speaker
@@ -23,6 +21,10 @@ The workshop will address theoretical background corresponding to the smart lang
 | Date | Time | Duration |
 | ---- | ---- | -------- |
 | TBD  | TBD  | TBD      |
+
+## Registration
+
+Rs. 600/-
 
 ## Organized By
 
