@@ -1,4 +1,4 @@
-# Mastering Deep Learning for Image Classification and Object Detection
+# TechEdge: Design the hardware for Image Classification and Object 
 
 Join us for an exciting workshop on Convolutional Neural Networks (CNNs) for image classification and object detection! Participants will explore key concepts like transfer learning and pre-trained networks, followed by hands-on sessions using Jetson Nano to build their own image classifiers and object detectors with YOLO (You Only Look Once). They will also create custom models and learn how to optimize deep learning techniques for real-world applications.
 
@@ -6,7 +6,7 @@ Join us for an exciting workshop on Convolutional Neural Networks (CNNs) for ima
 
 Name: Lomin Joy
 
-Lomin Joy V, holding an M.Tech in Computer and Communication from Karunya University and a B.Tech in Computer Science and Engineering from the University of Calicut, is a Senior Project Engineer at IPTIF, IIT Palakkad. He has worked extensively in the field of embedded systems and wireless sensor networks, with a notable role as a Junior Research Fellow in an ISRO project focused on landslide prediction through sensor-based networks. His career spans various roles, including Assistant Professor and Embedded System Development Engineer, where he collaborated on multiple projects in software, firmware and hardware and embedded systems.
+- Lomin Joy V, holding an M.Tech in Computer and Communication from Karunya University and a B.Tech in Computer Science and Engineering from the University of Calicut, is a Senior Project Engineer at IPTIF, IIT Palakkad. He has worked extensively in the field of embedded systems and wireless sensor networks, with a notable role as a Junior Research Fellow in an ISRO project focused on landslide prediction through sensor-based networks. His career spans various roles, including Assistant Professor and Embedded System Development Engineer, where he collaborated on multiple projects in software, firmware and hardware and embedded systems.
 
 ## Objectives
 
