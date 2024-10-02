@@ -1,34 +1,44 @@
-﻿# Follow the line
+# Follow the Line
+Join us for an exhilarating line-follower robot competition, where teams will design and build their autonomous robots to achieve maximum speed on a specified track. The challenge? To follow a black line on a white background and reach the destination in the shortest time. Robots must be within the defined dimensions and operate autonomously without external control, ensuring a fair and intense competition. The event will consist of a qualifying round and a thrilling finale, with testing phases to ensure all robots meet the competition rules. Get ready to showcase your innovation, engineering skills, and speed as you race to victory in this exciting event!
 
-To test participants' engineering skills, problem-solving abilities, and understanding of robotics by designing and building an autonomous robot capable of navigating a predefined path on a white surface marked with black lines.
+## Rules and Regulations: 
 
-## Rules
+### Team Specification:
+- Maximum of 4 members per team.
+- All students with a valid identity card from their respective educational institution are eligible to participate.
 
-Participants will design and build autonomous robots within the dimensions of 20x20x20 cm. These robots must follow a black line on a white background without deviating from the path. The robots will compete in two rounds
+### Event Rules:
 
-Round 1: Qualification Round
+- The participating robots must be wireless, autonomous, and may be circular or rectangular in design.
+- Robots must fit within a box measuring 20 x 20 x 20 centimeters at all times, and must not exceed 5 kg in weight (with a 5% tolerance).
+- Batteries must be sealed, immobilized electrolyte types (gel cell, lithium, NiCad, or dry cells), and electric voltage must not exceed 16.8V DC at any point.
+- Infrared light-reflecting materials are not permitted on the exterior. Surfaces, if painted, must be matte. Minor parts that reflect infrared light are allowed only if they don't interfere with other robots.
+- Robots must not drop any objects or cause damage to the arena during operation.
+- Robots must operate autonomously and move in all directions. No wireless communication (e.g., Bluetooth, RF modules) between the robot and its operator is allowed.
+- Any robotic parts or building materials may be used, provided the design and construction are primarily the original work of the team. Ready-made robots are not allowed.
+- Robots must not interfere with each other, and claims of interference must be confirmed by referees.
+- Decisions made by the coordinators and judges are final.
+- Penalties may be enforced for rule violations, potentially leading to disqualification.
 
-● A relatively simple path will be provided.
+### Disqualification Clause:
+- Teams will be disqualified if their robot does not meet the specified dimensions or violates any competition rules.
 
-● The top 5 teams with the fastest completion times will qualify for Round 2.
+### Structure of the Competition:
+- The competition will consist of two rounds: a qualifying round and a finale.
+- Testing phases will ensure compliance with all rules.
+- The arena layout will be revealed during the competition.
+- The committee reserves the right to modify the rules at any time in case of discrepancies.
 
-Round 2: Final Round
-
-● A more complex path will be provided.
-
-● The team with the fastest completion time in this round will be declared the winner.
-
-Number of participants in a Team: 2-3
 
 ## Registration Fee
 
-₹ 175/- per team
+₹ 450/- per team
 
 ## Event Schedule
 
 | Date       | Time | Venue                   | Duration |
 | ---------- | ---- | ----------------------- | -------- |
-| 17-10-2024 | TBA  | Robotics Block Building | 3 hrs    |
+| 17-10-2024 | 9:00 AM  | Robotics Block Building | 3 Hours   |
 
 ## Prize Money
 
@@ -39,7 +49,6 @@ Number of participants in a Team: 2-3
 
 Department of Mechanical Engineering
 
-Student coordinator:
+For any queries, contact:
 
-Santhosh Sharma S S - 8056592997
-Yashashvi Agarwal - 7904332011
+- Shravan A P - 9481229933 
