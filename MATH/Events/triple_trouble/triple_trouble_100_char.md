@@ -1,3 +1,4 @@
 # Triple Trouble
 
-Dive into Triple Trouble, put your mathematical knowledge to test by solving problems and auctioning.
+
+Join Triple Trouble to challenge your math skills by solving problems and engaging in fun auctions!
