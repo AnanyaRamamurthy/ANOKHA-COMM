@@ -39,10 +39,14 @@ Rs.900/- per person
 
 ## Event Schedule
 
-| Date       | Time | Duration |
-| ---------- | ---- | -------- |
-| xx-04-2024 | TBD  | 1 day    |
+| Date       | Time | Duration | Venue |
+| ---------- | ---- | -------- | ------ |
+| 17-10-2024 | 9:00  | 1 day    | Amrita Viswa Vidhyapeetham |
 
 ## Organized By
 
 Department of Agricultural Sciences
+
+For further information , Contact :
+
+Ajay Praveen K - 8940486750
