@@ -1,7 +1,5 @@
 # Mastering Deep Learning for Image Classification and Object Detection
 
-## Description
-
 Join us for an exciting workshop on Convolutional Neural Networks (CNNs) for image classification and object detection! Participants will explore key concepts like transfer learning and pre-trained networks, followed by hands-on sessions using Jetson Nano to build their own image classifiers and object detectors with YOLO (You Only Look Once). They will also create custom models and learn how to optimize deep learning techniques for real-world applications.
 
 ## Speaker
