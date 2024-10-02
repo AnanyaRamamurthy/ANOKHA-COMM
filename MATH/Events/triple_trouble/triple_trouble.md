@@ -20,19 +20,19 @@ Rs. 300/- per team
 
 - Teams must consist of 3 members. Each participant can only be part of one team.
 - All the teams must be present at the venue at least 10 mins before the start time.
-- Round 1, Teams will draw lots from a box containing 7-8 games, with around 30 teams advancing to the next round. 
+- In Round 1, Teams will draw lots from a box containing 7-8 games, with around 30 teams advancing to the next round. 
 
  
 
-- Round 2, dubbed "EX-QUIZ-ME!!", features participants solving 30 questions related to aptitude and critical thinking within a 30-minute time frame, with the top 16 teams progressing. 
+- In Round 2, dubbed "EX-QUIZ-ME!!", features participants solving 30 questions related to aptitude and critical thinking within a 30-minute time frame, with the top 16 teams progressing. 
 
  
 
-- Round 3, titled "Bottle Bomb", sees teams divided into groups of 4, where volunteers flip water bottles, and the last person holding the bottle when time expires must solve a math quiz in 30 seconds to avoid elimination; two teams from each group move forward. 
+- In Round 3, titled "Bottle Bomb", sees teams divided into groups of 4, where volunteers flip water bottles, and the last person holding the bottle when time expires must solve a math quiz in 30 seconds to avoid elimination; two teams from each group move forward. 
 
  
 
-- Round 4, named "AUCTION", involves teams bidding on players using base game credits, with each player pre-assigned a rating; teams must form a 7-player team, and the top 4 teams with the lowest total player ratings advance. 
+- In Round 4, named "AUCTION", involves teams bidding on players using base game credits, with each player pre-assigned a rating; teams must form a 7-player team, and the top 4 teams with the lowest total player ratings advance. 
 
  
 
@@ -49,6 +49,6 @@ Rs. 300/- per team
 
 The Department of Mathematics
 
-## For any queries contact:
-
-- Vishnu: 8220152817
+For any queries contact:
+- Balaaparajitha: 7418044592
+- Aparna K S: 9940816128
