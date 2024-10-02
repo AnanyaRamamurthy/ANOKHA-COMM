@@ -10,7 +10,8 @@ Rs. 7000 per team
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| 17-10-2024  | TBD  | TBD   | 1 day   |
+| 17-10-2024  | 9:00 AM  | ground  | 1 day   |
+| 18-10-2024  | 9:00 AM  | ground   | 1 day   |
 
 ## Rules
 
