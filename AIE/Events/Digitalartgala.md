@@ -4,35 +4,34 @@ Participate in the Design Artistry Challenge! This event invites teams of two to
 
 ## Registration Fee
 
-Rs.150/- per team
+Rs.300/- per team
 
 ## Event Schedule
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| TBD  | TBD  | TBD   | 2 Hours  |
+| 19-10-2024  | 9:00 am  | A-402, AB-3 | 3 Hours  |
 
 ## Rules
 
-1. Participants must be in teams of 1-2.
+- Participants must be in teams of 1-2.
 
-2. Designs must be submitted within the specified deadline
+- Designs must be submitted within the specified deadline
 
-3. All must be original creations of the participants. Plagiarism is strictly prohibited.
+- All must be original creations of the participants. Plagiarism is strictly prohibited.
 
-4. Designs will be judged based on creativity, artistic quality and adherence to the theme.
+- Designs will be judged based on creativity, artistic quality and adherence to the theme.
 
-5. Any form of cheating will result in the immediate disqualification of the respected team.
+- Any form of cheating will result in the immediate disqualification of the respected team.
 
-6. Participants must maintain respectful and professional behaviour throughout the event.
+- Participants must maintain respectful and professional behaviour throughout the event.
 
 ## Prize Money
 
-1<sup>st </sup> Prize - Rs. 1000/-
+First Prize - Rs. 3000/-
 
-2<sup>nd </sup> Prize - Rs. 750/-
+Second Prize - Rs. 1500/-
 
-3<sup>rd </sup> Prize - Rs. 500/-
 
 ## Organised by
 
