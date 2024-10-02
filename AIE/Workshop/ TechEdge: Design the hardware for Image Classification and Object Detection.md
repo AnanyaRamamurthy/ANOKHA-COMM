@@ -7,6 +7,7 @@ Join us for an exciting workshop on Convolutional Neural Networks (CNNs) for ima
 ## Speaker
 
 Name: Lomin Joy
+
 Lomin Joy V, holding an M.Tech in Computer and Communication from Karunya University and a B.Tech in Computer Science and Engineering from the University of Calicut, is a Senior Project Engineer at IPTIF, IIT Palakkad. He has worked extensively in the field of embedded systems and wireless sensor networks, with a notable role as a Junior Research Fellow in an ISRO project focused on landslide prediction through sensor-based networks. His career spans various roles, including Assistant Professor and Embedded System Development Engineer, where he collaborated on multiple projects in software, firmware and hardware and embedded systems.
 
 ## Objectives
