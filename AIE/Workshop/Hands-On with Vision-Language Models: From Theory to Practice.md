@@ -10,9 +10,9 @@ Harini: Senior Data Scientist at Eagleview with over 4+years experince, expertis
 
 ## Objectives
 
-1. Provide a comprehensive understanding of how vision and language are integrated in AI models for multi-modal learning tasks.
-2. Guide participants through the process of fine-tuning Vision-Language Models using QLoRA on real-world datasets.
-3. Demonstrate practical implementations of VLMs through project walkthroughs on platforms like Kaggle or Colab.
+- Provide a comprehensive understanding of how vision and language are integrated in AI models for multi-modal learning tasks.
+- Guide participants through the process of fine-tuning Vision-Language Models using QLoRA on real-world datasets.
+- Demonstrate practical implementations of VLMs through project walkthroughs on platforms like Kaggle or Colab.
 
 ## Outcomes
 
