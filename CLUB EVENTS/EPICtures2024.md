@@ -27,7 +27,7 @@ Rs.500/- per Team
 - Films can be in any language, but non-English films must have English subtitles.
 - Participants may be allowed to submit multiple films, but each submission must be registered separately.
 - Films must be submitted before the given deadline. Late submissions may not be considered unless extensions are provided.
-- Films should not include offensive, illegal, or inappropriate content such as hate speech,drug influence ,extreme violence, or nudity (if prohibited by the competition).
+- Films should not include offensive, illegal, or inappropriate content such as hate speech,drug influence ,extreme violence, or nudity 
 - By submitting, filmmakers grant the competition the right to screen their films publicly and to use them in promotional material for the competition.Copyright remains with the filmmaker.
 -The competition organizers are not responsible for any lost, damaged, or corrupted files.
 -The organizers are not liable for any disputes that arise regarding ownership or copyright issues.
