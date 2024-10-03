@@ -4,36 +4,35 @@ Step into the world of electronic brilliance with the BJT Challenge – where in
 
 ## Registration fee
 
-Rs. 200/- per team
+Rs. 450/- per team
 
 ## Event Schedule
 
 | Date       | Time | Venue | Duration  |
 | ---------- | ---- | ----- | --------- |
-| 17.10.2024 | TBD  | TBD   | 2.5 hours |
+| 17.10.2024 | 9 am  | AB2  | 3 hours |
 
 
 ## Rules
 
-- Only the teams clearing round 1 will be moved on to round 2.
-- The teams will be assessed based on the time taken to complete the task, accuracy, and
-  complexity with which the task is completed.
+- Only the teams clearing Round 1 will be moved to Round 2.
+- The teams will be assessed based on the time taken to complete the task, the accuracy, and the complexity with which the task is completed.
 - In case of discrepancies, the Judges' decisions will be considered final.
 - Engaging in any unfair conduct will lead to immediate disqualification.
 
 ### Guidelines
 
 - Each team must consist of 3 members.
-- Participants must bring their own laptops with Spice software for simulating circuits in Round 2.
-- Boys are required to have neatly tucked-in shirts, while girls should have their hair neatly tied up.
+- Participants must bring their laptops with Spice software to simulate circuits in Round 2.
+- Boys must have neatly tucked-in shirts, while girls should have their hair neatly tied up.
 - Participants must avoid clothing that may become entangled in circuits. It is mandatory to wear securely laced shoes with rubber soles.
 - Floaters, slippers, slip-ons, or any other casual footwear are not allowed.
 
 ## Prizes
 
-1<sup>st </sup> Prize - Rs. 2500/-
+1<sup>st </sup> Prize - Rs. 4000/-
 
-2<sup>nd </sup> Prize - Rs. 1000/-
+2<sup>nd </sup> Prize - Rs. 2000/-
 
 Certificates will be awarded to both participants and winners.
 
