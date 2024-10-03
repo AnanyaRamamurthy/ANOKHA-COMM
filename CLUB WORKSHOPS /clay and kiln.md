@@ -1,18 +1,31 @@
 # Clay and Kiln
 
-## Description
+The Clay and Kiln is a celebration of cultural heritage through hands-on engagement with the timeless art of pottery. Participants will have the opportunity to learn hand-pressed pottery techniques. Understand the fundamentals of traditional pottery-making, guided by experienced instructors who specialize in preserving and passing on the intricate stories intertwined with age-old techniques.
 
-The Clay and Kiln is a celebration of cultural heritage through hands-on engagement with the timeless art of pottery. Delve into the fundamentals of traditional pottery-making, guided by experienced instructors who specialize in preserving and passing on the intricate stories intertwined with age-old techniques.
+## RESOURCE PERSON/SPEAKER:
 
-## Outcomes
+- **Name**: Guru
+- **Company**: WhatTheFun Chennai
+- **Contact Details**: whatthefunchennai@gmail.com
 
-- Participants will create their own unique pieces and be immersed in the art of traditional pottery.
-- Participants will learn from the best artisans and get exposed to the intricate stories embedded in this craft.
+## OBJECTIVES:
 
-## Participant Engagement
+- Introduce participants to the basics of pottery-making.
+- Provide hands-on experience in hand-pressed pottery techniques.
+- Encourage creativity and the development of new skills in art and design.
 
-- Hands on, immersive traditional pottery sessions.
-- Inclusive experience, caters to a diverse skill level
+## OUTCOMES:
+
+- Participants will gain practical knowledge of hand-pressed pottery techniques.
+- Each participant will create their own pottery piece to take home.
+- A creative and engaging experience for all participants.
+
+## PARTICIPANT ENGAGEMENT:
+
+- Direct hands-on learning with guidance from experienced instructors.
+- Engaging demonstrations on hand-pressed pottery techniques.
+- Interactive Q&A sessions to clarify concepts.
+
 
 ## Registration Fee
 
@@ -22,7 +35,7 @@ Rs. 350/- per person
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| TBD  | TBD  | TBD   | 2 hours  |
+| 18-10-2024  | 10:00 AM  | Seminar Hall 1 (Above Sudhamani Hall)  | 2 Hours |
 
 ## Organized By
 
