@@ -49,7 +49,7 @@ Company:
 
 ## Registration Fee
 
-Rs. 549/- per person
+Rs. 650/- per person
 
 ## Organized By
 
