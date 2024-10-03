@@ -6,9 +6,9 @@ Step into the world of Cloud Computing with this hands-on workshop, where you'll
 
 ## Speaker
 
-Name:
+Workshop convened by:
 
-Company:
+- Company: Accenture
 
 ## Objectives
 
@@ -35,7 +35,7 @@ Company:
 
 ## Registration Fee
 
-Rs. 549/- per person
+Rs. 650/- per person
 
 ## Organized By
 
