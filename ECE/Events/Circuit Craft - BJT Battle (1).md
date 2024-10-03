@@ -1,4 +1,4 @@
-﻿# Circuit craft - BJT Battle
+﻿# Circuit Craft - BJT Battle
 
 Step into the world of electronic brilliance with the BJT Challenge – where innovation flows through every circuit! The challenge begins with a high-energy electronics-themed crossword in Round 1, where contestants must solve quickly to beat the clock. Those who succeed become electronic detectives in Round 2, tasked with unraveling mysteries within a faulty circuit adorned with BJT transistors. Armed with SPICE software, they must swiftly diagnose, rectify, and breathe life back into the circuit, seamlessly merging theory with hands-on expertise. Can you rise to the challenge and electrify the competition?
 
