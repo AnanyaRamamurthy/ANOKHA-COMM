@@ -42,7 +42,7 @@ Organisation: Jet Aerospace Group of Companies
 
 ## Registration
 
-Rs 1870 /-
+Rs 1770 /-
 
 ## Organised by
 
