@@ -4,7 +4,7 @@ Enter the exciting world of the Technical Dungeon, where teams face ultimate tes
 
 ## Registration Fee
 
-Rs 400/- per team
+Rs 350/- per team
 
 ## Event Schedule
 
