@@ -6,27 +6,28 @@ Ready to become a cyber defense powerhouse? Join our Cyber Ops Associate Certifi
 
 ## Speaker
 
-Name:
+Workshop convened by:
 
-Company:
+- Company: Palo Alto
 
 ## Objectives
 
-* Aims to equip participants with a solid understanding of basic security concepts, laying the foundation for effective cybersecurity practices.  
-* Focuses on security monitoring techniques to identify and respond to potential threats in real-time.  
-* Covers host-based analysis methods to assess and secure individual systems against vulnerabilities.  
-* Explores network intrusion analysis to detect and mitigate unauthorized access attempts.  
-* Provides insights into developing and implementing effective security policies and procedures.
+- Aims to equip participants with a solid understanding of basic security concepts, laying the foundation for effective cybersecurity practices.
+- Focuses on security monitoring techniques to identify and respond to potential threats in real-time.
+- Covers host-based analysis methods to assess and secure individual systems against vulnerabilities.
+- Explores network intrusion analysis to detect and mitigate unauthorized access attempts.
+- Provides insights into developing and implementing effective security policies and procedures.
 
 ## Outcomes
-* Participants will leave equipped with essential skills in cybersecurity, including threat identification and risk assessment.  
-* They will gain knowledge of best practices for implementing security measures and safeguarding digital assets.  
+
+- Participants will leave equipped with essential skills in cybersecurity, including threat identification and risk assessment.
+- They will gain knowledge of best practices for implementing security measures and safeguarding digital assets.
 
 ## Participant Engagement
 
-* Interactive sessions to engage participants and reinforce blockchain concepts in real-time.  
-* Practical labs that offer hands-on experience with blockchain platforms and tools.  
-* Q&A segments designed to address participant queries and deepen understanding through discussion.
+- Interactive sessions to engage participants and reinforce blockchain concepts in real-time.
+- Practical labs that offer hands-on experience with blockchain platforms and tools.
+- Q&A segments designed to address participant queries and deepen understanding through discussion.
 
 ## Event Schedule
 
@@ -36,7 +37,7 @@ Company:
 
 ## Registration Fee
 
-Rs. 549/- per person
+Rs. 650/- per person
 
 ## Organized By
 
