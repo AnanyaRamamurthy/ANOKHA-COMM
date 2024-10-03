@@ -4,13 +4,13 @@ Welcome to Farm Frenzy, where players embark on an adventurous journey as imagin
 
 ## Registration fee
 
-Rs. 90 per participant
+Rs. 200 per participant
 
 ## Event Schedule
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| 18.10.24 | TBA  | TBA   | 1 day    |
+| 18.10.24 | 9 am    | TBD   | 1 day    |
 
 ## Rules
 
@@ -22,11 +22,9 @@ Rs. 90 per participant
 
 ## Prizes
 
-1<sup>st </sup> Prize - Rs. 1250
+1<sup>st </sup> Prize - Rs. 4000
 
-2<sup>nd </sup> Prize - Rs. 750
-
-3<sup>rd </sup> Prize - Rs. 500
+2<sup>nd </sup> Prize - Rs. 2000
 
 ## Organised by
 
