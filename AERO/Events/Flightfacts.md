@@ -4,27 +4,25 @@ Flight Facts is a thrilling trivia competition that lets quizzers showcase their
 
 ## Registration
 
-- Rs. 300 /- per team
+- Rs. 200 /- per team
 
 ## Event Schedule
 
-| Date | Time | Venue | Duration |
-| ---- | ---- | ----- | -------- |
-| 19-10-2024  | 9:00 am  | AB-1  | 1 day    |
+| Date       | Time    | Venue | Duration |
+| ---------- | ------- | ----- | -------- |
+| 19-10-2024 | 9:00 am | AB-1  | 1 day    |
 
 ## Rules
 
 - Each team must consist of 2 members.
-  
 - The competition will consist of 3 rounds.
 
 - Round 1 will be conducted on forms where each team will be sent a link and the answers filled within a speculated amount of time. The teams will be sorted based on the scores and the amount of time taken to answer.
-  
--  The teams will have 3 such rounds to prove their fast fingers.
+- The teams will have 3 such rounds to prove their fast fingers.
 
--  Participants are requested to bring their own devices (phone or laptop) for the first round of the competition.
+- Participants are requested to bring their own devices (phone or laptop) for the first round of the competition.
 
--  7 Teams will be selected from Round 1 and will move to Round 2.
+- 7 Teams will be selected from Round 1 and will move to Round 2.
 
 - In round 2 every team will get a question one after the other.
 
@@ -55,4 +53,3 @@ The Department of Aerospace Engineering
 
 For any queries, contact:
 Aditya TR - 9361770145
-

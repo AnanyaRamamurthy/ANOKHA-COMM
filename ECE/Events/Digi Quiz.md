@@ -4,7 +4,7 @@ Get ready to put your digital electronics knowledge to the test! This exciting t
 
 ## Registration fee
 
-Rs. 200/- per team
+Rs. 300/- per team
 
 ## Event Schedule
 
@@ -24,9 +24,9 @@ Rs. 200/- per team
 
 ## Prizes
 
-1<sup>st </sup> Prize - Rs. 2500/-
+1<sup>st </sup> Prize - Rs. 5000/-
 
-2<sup>nd </sup> Prize - Rs. 1500/-
+2<sup>nd </sup> Prize - Rs. 3000/-
 
 - Certificate will be awarded for both participation and winners.
 

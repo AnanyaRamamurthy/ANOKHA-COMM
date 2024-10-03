@@ -4,7 +4,7 @@ Step into the world of electronic brilliance with the BJT Challenge – where in
 
 ## Registration fee
 
-Rs. 450/- per team
+Rs. 300/- per team
 
 ## Event Schedule
 

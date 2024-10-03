@@ -8,10 +8,10 @@ Rs. 7000 per team
 
 ## Event Schedule
 
-| Date | Time | Venue | Duration |
-| ---- | ---- | ----- | -------- |
-| 17-10-2024  | 9:00 AM  | ground  | 1 day   |
-| 18-10-2024  | 9:00 AM  | ground   | 1 day   |
+| Date       | Time    | Venue  | Duration |
+| ---------- | ------- | ------ | -------- |
+| 17-10-2024 | 9:00 AM | ground | 1 day    |
+| 18-10-2024 | 9:00 AM | ground | 1 day    |
 
 ## Rules
 
@@ -38,7 +38,6 @@ Rs. 7000 per team
 - First Prize: Rs. 40000
 - Second Prize: Rs. 30000
 - Third Prize: Rs. 20000
-
 
 ## Organised by
 
