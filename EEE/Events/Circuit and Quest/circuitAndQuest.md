@@ -11,9 +11,9 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 
 ## Event Schedule
 
-| Date       | Time | Venue | Duration  |
-| ---------- | ---- | ----- | --------- |
-| 17.10.2024 | TBD  | TBD   | 2 Hours |
+| Date       | Time | Venue | Duration |
+| ---------- | ---- | ----- | -------- |
+| 17.10.2024 | TBD  | TBD   | 2 Hours  |
 
 ## Rules
 
@@ -38,5 +38,3 @@ Department of Electrical and Electronics Engineering
 
 - Adithya - 9363161016
 - Hemasri: 9597681226
-
----
