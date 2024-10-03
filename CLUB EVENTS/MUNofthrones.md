@@ -10,7 +10,7 @@ Rs.350/- per person
 
 | Date       | Time               | Venue | Duration |
 | ---------- | ------------------ | ----- | -------- |
-| 17-10-2024 | 9:30 AM to 5:30 PM | TBD   | 8 hrs    |
+| 17-10-2024 | 9:30 AM to 5:30 PM | Gokul Krishna Hall | 8 hrs    |
 
 ## Rules
 
