@@ -2,7 +2,6 @@
 
 A guided tutorial on Artificial Intelligence of Things (AIoT), perfect for students, developers, and tech enthusiasts to explore the integration of AI and IoT using Edge Impulse and the ESP32 microcontroller. Build a smart facial recognition and authentication system from scratch.
 
-**!!WHAT IS THE COMPETITION ABOUT!!**
 
 ## Registration Fee
 
@@ -26,10 +25,8 @@ Rs.300/-
 
 Intel IOT Club
 
-## Contact
+## For any queries contact: 
 
-Name: Mangalasridharan Sankar Eswaran
+Mangalasridharan Sankar Eswaran: 9843873666
 
-Contact Number: 9843873666
 
-Position: Club Head
