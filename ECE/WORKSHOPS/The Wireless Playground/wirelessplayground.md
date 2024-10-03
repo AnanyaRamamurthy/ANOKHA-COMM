@@ -37,8 +37,8 @@ Rs.1200/- per person
 
 | Date              | Time | Duration | Venue                               |
 | ----------------- | ---- | -------- | ----------------------------------- |
-| 17th October 2024 | TBD  | TBD      | Communication Engineering Lab (AB2) |
-| 18th October 2024 | TBD  | TBD      | Communication Engineering Lab (AB2) |
+| 17th October 2024 | 9:00  | TBD      | Communication Engineering Lab (AB2) |
+| 18th October 2024 | 9:00  | TBD      | Communication Engineering Lab (AB2) |
 
 ## Organized By
 
