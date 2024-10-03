@@ -13,7 +13,7 @@ Rs. 150/- per team
 
 | Date | Time | Venue |
 | ---- | ---- | ----- |
-| TBD  | TBD  | TBD   |
+| 19-10-2024 | TBD  | TBD   |
 
 ## Rules
 
