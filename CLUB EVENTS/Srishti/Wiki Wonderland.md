@@ -1,8 +1,8 @@
-# WIKI WANDERLAND
+# WIKI Surfing
 
 ## Description
 
-Embark on an intellectual adventure with Wiki Wanderland, an event that invites participants
+Embark on an intellectual adventure with Wiki Surfing, an event that invites participants
 to explore the vast world of knowledge within Wikipedia. Organized by Srishti, the literary club of Amrita, this event encourages participants
 to navigate through interconnected topics, discovering fascinating facts and connections.
 Participants delve into different wiki articles, showcasing their ability to navigate and absorb information swiftly.
