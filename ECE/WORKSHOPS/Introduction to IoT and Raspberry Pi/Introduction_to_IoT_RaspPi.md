@@ -35,8 +35,8 @@ Rs.1200/- per person
 
 | Date              | Time | Duration (per session) | Venue                        |
 | ----------------- | ---- | ---------------------- | ---------------------------- |
-| 16th October 2024 | TBD  | 3 hours                | Embedded Computing Lab (AB2) |
-| 17th October 2024 | TBD  | 3 hours                | Embedded Computing Lab (AB2) |
+| 16th October 2024 | 9:00  | 3 hours                | Embedded Computing Lab (AB2) |
+| 17th October 2024 | 9:00  | 3 hours                | Embedded Computing Lab (AB2) |
 
 ## Organized By
 
