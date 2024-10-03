@@ -5,7 +5,7 @@ Unleash your soldering skills as you embark on a thrilling journey to craft flaw
 
 ## Registration fee
 
-Rs. 200/- per individual
+Rs. 100/- per individual
 
 ## Event Schedule
 
