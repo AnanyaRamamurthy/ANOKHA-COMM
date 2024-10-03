@@ -15,7 +15,7 @@ Rs. 125/- per head
 
 | Date              | Time | Venue |
 | ----------------- | ---- | ----- |
-| 17th October 2024 | TBD  | TBD   |
+| 18-10-2024 | TBD  | TBD   |
 
 # Rules
 
