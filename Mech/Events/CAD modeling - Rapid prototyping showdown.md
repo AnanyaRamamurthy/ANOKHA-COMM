@@ -1,4 +1,5 @@
 ﻿# CAD modeling - Rapid prototyping showdown
+
 Join our CAD Modelling event, where creativity and technical skill collide in an exhilarating challenge for aspiring designers, engineers, and architects! Participants will dive into real-world design scenarios, crafting innovative and functional digital models using CAD software. At the start, you’ll receive a problem statement, and your creations will be evaluated based on accuracy, efficiency, and aesthetic appeal. This event is a fantastic opportunity to enhance your skills, learn from peers, and compete in a dynamic atmosphere. Whether you're a student or a professional, this experience will sharpen your CAD abilities and immerse you in a vibrant, hands-on environment at the fest!
 
 ## Rules
@@ -11,7 +12,7 @@ Join our CAD Modelling event, where creativity and technical skill collide in an
 - All submissions must be completed within the allotted time; no extra time will be given.
 - The use of external help (instructors, online forums, GrabCAD, and other CAD sites) is prohibited.
 - Participants should be familiar with CAD/CAM software and have experience creating 3D models.
--  Participants must adhere to professional conduct throughout the event. Disruptive behavior will lead to disqualification.
+- Participants must adhere to professional conduct throughout the event. Disruptive behavior will lead to disqualification.
 
 ## Registration Fee
 
@@ -19,14 +20,13 @@ Join our CAD Modelling event, where creativity and technical skill collide in an
 
 ## Event Schedule
 
-| Date       | Time | Venue         | Duration |
-| ---------- | ---- | ------------- | -------- |
-| 18-10-2024 | 09:00 am  | CAD Lab - AB1 | 2 hrs    |
+| Date       | Time     | Venue         | Duration |
+| ---------- | -------- | ------------- | -------- |
+| 18-10-2024 | 09:00 am | CAD Lab - AB1 | 2 hrs    |
 
 ## Prize Money
 
-- 1st prize - Rs.1500/-
-- 2nd prize - Rs.750/-
+- 1st prize - Rs.2000/-
 
 ## Organised by
 
@@ -34,4 +34,4 @@ Department of Mechanical Engineering
 
 For any queries, contact:
 
-- Chamarthi Manikanta Rishi : 8143989806 
+- Chamarthi Manikanta Rishi : 8143989806
