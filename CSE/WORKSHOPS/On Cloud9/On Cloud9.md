@@ -8,7 +8,7 @@ Step into the world of Cloud Computing with this hands-on workshop, where you'll
 
 Workshop convened by:
 
-- Company: Accenture
+- Company: Salesforce
 
 ## Objectives
 

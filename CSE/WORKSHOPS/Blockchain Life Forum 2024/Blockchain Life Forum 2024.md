@@ -6,9 +6,9 @@ Unleash the magic of blockchain technology in this exciting workshop! Dive into 
 
 ## Speaker
 
-Name:
+Workshop convened by:
 
-Company:
+- Company: Accenture
 
 ## Objectives
 
@@ -33,7 +33,7 @@ Company:
 
 ## Registration Fee
 
-Rs. 549/- per person
+Rs. 650/- per person
 
 ## Organized By
 
