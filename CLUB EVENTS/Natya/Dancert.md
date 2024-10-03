@@ -1,8 +1,6 @@
 # Dancert
 
-## Description
-
-Dancert is an exhilarating group dance event that unites college dance teams in a celebration of rhythm, creativity, and collaboration. This unique performance showcases a diverse array of dance styles, from semi-classical to contemporary to hip-hop and folk, all brought together through meticulous synchronization. The event emphasizes the beauty of unity, as dancers from different backgrounds and disciplines blend their talents to create a cohesive and mesmerizing spectacle.
+Dancert is an exciting group dance event that brings college teams together to celebrate rhythm, creativity, and collaboration. It showcases a wide range of dance styles, from semi-classical and contemporary to hip-hop and folk, all performed with perfect synchronization. The event highlights the power of unity, as dancers from diverse backgrounds blend their talents to create a mesmerizing performance.
 
 ## Registration Fee
 
@@ -12,19 +10,20 @@ Rs.2500/- per team
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-|      |      |       |          |
+|  TBD    |  TBD    |    TBD   |  2 Hours |
 
 ## Rules
 
-- Number of members per team: 6-8
+- A team must consist of 6 to 8 members.
+- The duration of every performance must be 5 to 6 minutes.
 
 ## Prize Money
 
-First Prize: Rs. 7,500/-
+First Prize: Rs. 10,000/-
 
-Second Prize: Rs. 5,000/-
+Second Prize: Rs. 7,500/-
 
-Third Prize: Rs. 2,500/-
+Third Prize: Rs. 5,000/-
 
 ## Organized By
 
@@ -34,7 +33,6 @@ Natyasudha
 
 For any queries contact:
 
-\* M.V.S.N Roshan Reddy: 8903418770
-
+- M.V.S.N Roshan Reddy: 8903418770
 - Sree Gayathry A.R: 7736539166
-  Position: Club Presidents
+
