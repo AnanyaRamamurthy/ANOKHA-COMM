@@ -31,5 +31,5 @@ The Department of Mathematics
 
 ## For any queries contact
 
-- Balaaparajitha: 7418044592
-- Aparna K S: 9940816128
+- Sribalakrishnan - 8668038727
+- Sandeep - 8248189736
