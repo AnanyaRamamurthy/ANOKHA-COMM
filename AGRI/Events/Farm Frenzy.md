@@ -8,9 +8,9 @@ Rs. 200 per participant
 
 ## Event Schedule
 
-| Date | Time | Venue | Duration |
-| ---- | ---- | ----- | -------- |
-| 18.10.24 | 9 am    | TBD   | 1 day    |
+| Date     | Time | Venue | Duration |
+| -------- | ---- | ----- | -------- |
+| 18.10.24 | 9 am | TBD   | 1 day    |
 
 ## Rules
 

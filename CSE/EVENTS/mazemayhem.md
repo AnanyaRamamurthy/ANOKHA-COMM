@@ -8,9 +8,9 @@ Rs. 600/- per team
 
 ## Event Schedule
 
-| Date       | Time              | Venue                                                                            | Duration |
-| ---------- | ----------------- | -------------------------------------------------------------------------------- |----------------- |
-| 17.10.2024 | 9:30 am - 4:00 pm | AB3 classrooms (Round 1 & 2), AB3 Computer Labs (PG & Hardware Labs for Round 3) | 6.5 hours
+| Date       | Time              | Venue                                                                            | Duration  |
+| ---------- | ----------------- | -------------------------------------------------------------------------------- | --------- |
+| 17.10.2024 | 9:30 am - 4:00 pm | AB3 classrooms (Round 1 & 2), AB3 Computer Labs (PG & Hardware Labs for Round 3) | 6.5 hours |
 
 ## Rules
 

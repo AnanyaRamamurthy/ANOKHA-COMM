@@ -36,9 +36,9 @@ Rs. 1200/- per team
 
 ## Prize
 
-- **1st Place**: Rs. 20,000/-
-- **2nd Place**: Rs. 9,000/-
-- **3rd Place**: Rs. 6,000/-
+- **1st Place**: Rs. 10,000/-
+- **2nd Place**: Rs. 6,000/-
+- **3rd Place**: Rs. 4,000/-
 
 ## Organized by
 
