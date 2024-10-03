@@ -4,7 +4,11 @@ Step into the ancient world of Egypt, where the sands of time hold secrets, and 
 
 ## Registration Fee
 
-Rs. 300/- per team
+- Rs. 300/- per team
+- Only on spot registrations are allowed.
+- Do not register on the website.
+- Please be there at the venue during the event timings.
+
 
 ## Event Schedule
 
@@ -22,11 +26,6 @@ Rs. 300/- per team
 - After the completion of a puzzle, the next team’s puzzles will be rearranged within 5 minutes, ensuring a seamless flow of the event.
 - Participants will not be allowed to use mobile phones. 
 
-
-## Prize
-
-- **1st Prize**: Rs.3000/-
-- **2nd Prize**: Rs.1500/-
 
 ## Organized by
 
