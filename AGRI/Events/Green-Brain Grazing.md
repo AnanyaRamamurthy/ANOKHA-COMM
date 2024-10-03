@@ -4,7 +4,7 @@ Green Brain Grazing is a memory and cognition competition designed to engage par
 
 ## Registration fee
 
-Rs. 300 per team
+Rs. 200 per team
 
 ## Event Schedule
 
