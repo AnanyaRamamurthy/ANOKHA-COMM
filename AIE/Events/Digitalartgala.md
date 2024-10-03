@@ -8,30 +8,24 @@ Rs.300/- per team
 
 ## Event Schedule
 
-| Date | Time | Venue | Duration |
-| ---- | ---- | ----- | -------- |
-| 19-10-2024  | 9:00 am  | A-402, AB-3 | 3 Hours  |
+| Date       | Time    | Venue       | Duration |
+| ---------- | ------- | ----------- | -------- |
+| 19-10-2024 | 9:00 am | A-402, AB-3 | 3 Hours  |
 
 ## Rules
 
-- Participants must be in teams of 1-2.
-
-- Designs must be submitted within the specified deadline
-
-- All must be original creations of the participants. Plagiarism is strictly prohibited.
-
-- Designs will be judged based on creativity, artistic quality and adherence to the theme.
-
-- Any form of cheating will result in the immediate disqualification of the respected team.
-
-- Participants must maintain respectful and professional behaviour throughout the event.
+-     Participants have to generate an image using only DALL-E, CanvaAI, PicsArt, Photoshop.
+-     Use of AI assistance is encouraged, but participants are responsible for ensuring the originality and creativity of their submission.
+-     Participants must adhere to the theme that is given to them.
+-     The generated artwork must not include any offensive, not safe for work content. Any violation will lead to disqualification.
+-     Plagiarized content will lead to disqualification.
+-     Submission timing will be a criterion for evaluation process.
 
 ## Prize Money
 
 First Prize - Rs. 3000/-
 
 Second Prize - Rs. 1500/-
-
 
 ## Organised by
 

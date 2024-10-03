@@ -8,18 +8,21 @@ Rs.450/- per team
 
 ## Event Schedule
 
-| Date | Time | Venue | Duration |
-| ---- | ---- | ----- | -------- |
-| 17-10-2024 | 9:00 am | D-404, AB-3 | 2 Days |
-| 18-10-2024 | 9:00 am | D-404, AB-3 | 2 Days |
+| Date       | Time    | Venue       | Duration |
+| ---------- | ------- | ----------- | -------- |
+| 17-10-2024 | 9:00 am | D-404, AB-3 | 2 Days   |
+| 18-10-2024 | 9:00 am | D-404, AB-3 | 2 Days   |
 
 ## Rules
 
-- Participants must be in teams of 3.
-- All submissions and tasks must be completed within the specified deadline.
-- The decisions made by the judges are final.
-- Any and all forms of cheating will result in the immediate disqualification of the respected team.
-- Participants must maintain respectful and professional behaviour throughout the event.
+-     Participants must build chatbot with a user interface.
+-     Participants must stick to the given prompt to fine-tune the LLM.
+-     Participants are allowed to use LLAMA 3.1 and ChatGPT for fine-tuning.
+-     Participants must make the chatbot using in-context learning, prompting or RAG based approaches.
+-     Participants will also have to provide the model’s performance based on specified evaluation metrics.
+-     Teams will need to explain their fine-tuning process including dataset preparation and hyperparameter adjustments.
+-     Usage of any Generative AI tools like Claude, Gemini etc are strictly prohibited, and will lead to disqualification.
+-     Any submissions past the specified time limit will not be evaluated.
 
 ## Prize Money
 
