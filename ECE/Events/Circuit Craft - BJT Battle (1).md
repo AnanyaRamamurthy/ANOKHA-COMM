@@ -10,7 +10,7 @@ Rs. 450/- per team
 
 | Date       | Time | Venue | Duration  |
 | ---------- | ---- | ----- | --------- |
-| 17.10.2024 | 9 am  | AB2  | 3 hours |
+| 17.10.2024 | 9:30 am  | AB2  | 3 hours |
 
 
 ## Rules
