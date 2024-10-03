@@ -50,5 +50,4 @@ Rs. 300/- per team
 The Department of Mathematics
 
 For any queries contact:
-- Balaaparajitha: 7418044592
-- Aparna K S: 9940816128
+- Vishnu - 8220152817
