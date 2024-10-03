@@ -1,4 +1,5 @@
 # Sumo Bots
+
 The Sumo Bots competition is an exciting event where teams design and build autonomous
 robots to engage in head-to-head battles in a circular arena. Each robot's goal is to
 outmaneuver and push its opponent out of the ring. Teams must employ strategic design
@@ -6,6 +7,7 @@ and innovative technology to enhance their robots' performance, focusing on spee
 strength, and agility.
 
 ## Rules (NA)
+
 - Number of participants in a Team: 3
 - A Sumo Bot must fit within a square box of 30cm X 30cm X 30cm. The bot may expand in size after a match begins, but must not physically separate into pieces, and must remain a single centralized bot. Bots violating these restrictions shall lose the match. Screws, nuts, and other robot parts with a total mass of less than 5 grams falling off from a robot's body shall not cause the loss of match.
 - Maximum weight should not be more than 5Kgs (including battery for wirelessly controlled bots. However, a tolerance of 5% is acceptable.).
@@ -24,9 +26,9 @@ strength, and agility.
 
 ## Event Schedule
 
-| Date       | Time | Venue           | Duration |
-| ---------- | ---- | --------------- | -------- |
-| 18-10-2024 | 9:00  |   AB1 | 3 hrs    |
+| Date       | Time | Venue | Duration |
+| ---------- | ---- | ----- | -------- |
+| 18-10-2024 | 9:00 | AB1   | 3 hrs    |
 
 ## Prize Money
 
