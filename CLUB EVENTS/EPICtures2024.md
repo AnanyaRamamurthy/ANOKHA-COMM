@@ -31,7 +31,7 @@ Rs.500/- per Team
 - By submitting, filmmakers grant the competition the right to screen their films publicly and to use them in promotional material for the competition.Copyright remains with the filmmaker.
 -The competition organizers are not responsible for any lost, damaged, or corrupted files.
 -The organizers are not liable for any disputes that arise regarding ownership or copyright issues.
--Entries must be submitted through an online platform (FilmFreeway, Dropbox, etc.) or via email as specified by the competition.
+-Entries must be submitted through an online platform (FilmFreeway, Dropbox, etc.) or email to teammedia@cb.amrita.edu
 - ***Submission deadline: 12 oct***
 - Number of members in a Team: 5-7
 
