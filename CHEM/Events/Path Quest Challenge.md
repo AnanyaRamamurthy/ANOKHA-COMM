@@ -8,9 +8,9 @@ Rs 350/- per team
 
 ## Event Schedule
 
-| Date       | Time              | Venue |
-| ---------- | ----------------- | ----- |
-| 18.10.2024 | 9:30 am - 3:30 pm | TBD   |
+| Date       | Time              | Venue | Duration |
+| ---------- | ----------------- | ----- | -------- |
+| 18.10.2024 | 9:30 am - 3:30 pm | TBD   | 6 hours  |
 
 ## Rules
 
