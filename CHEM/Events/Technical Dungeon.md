@@ -12,6 +12,9 @@ Rs 350/- per team
 | ---------- | ----------------- | ----- |
 | 17.10.2024 | 9:30 am - 3:30 pm | TBD   |
 
+## Event Duration
+- 6 hours
+
 ## Rules
 
 Game 1: Task Completion
@@ -31,8 +34,9 @@ Game 3: Mirror Challenge
 
 ## Prize
 
-- **1st Place**: Rs. 4000/-
-- **2nd Place**: Rs. 3000/-
+- **1st Place**: Rs. 1000/-
+- **2nd Place**: Rs. 750/-
+- **3rd Place**: Rs. 500/-
 
 ## Organized by
 
