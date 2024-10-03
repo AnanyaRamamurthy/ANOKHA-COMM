@@ -11,7 +11,7 @@ Dive into EPICtures, where Team Media's pioneering short film contest meets a sy
 
   | Date       | Time                | Venue | Duration |
   | ---------- | ------------------- | ----- | -------- |
-  | 19-10-2024 | 10:30 AM to 12:30 PM | AB3   | 2 hrs    |
+  | 19-10-2024 | 10:30 AM to 12:30 PM | Amrita Viswa Vidhyapeetham  | 2 hrs    |
 
 
 ## Registration
