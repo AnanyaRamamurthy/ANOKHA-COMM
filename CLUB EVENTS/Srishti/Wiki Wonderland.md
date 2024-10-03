@@ -9,7 +9,7 @@ Participants delve into different wiki articles, showcasing their ability to nav
 
 ## Registration Fee
 
-Rs. 125/- per head
+Rs. 200/- per head
 
 # Event Schedule
 
