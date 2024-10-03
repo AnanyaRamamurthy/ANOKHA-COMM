@@ -20,13 +20,13 @@ strength, and agility.
 
 ## Registration Fee
 
-₹ 400/- per team
+₹ 900/- per team
 
 ## Event Schedule
 
 | Date       | Time | Venue           | Duration |
 | ---------- | ---- | --------------- | -------- |
-| 18-10-2024 | TBA  | Mech Lab at AB1 | 3 hrs    |
+| 18-10-2024 | 9:00  |   AB1 | 3 hrs    |
 
 ## Prize Money
 
