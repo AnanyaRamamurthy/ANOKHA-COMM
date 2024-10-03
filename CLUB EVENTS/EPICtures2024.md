@@ -8,7 +8,10 @@ Dive into EPICtures, where Team Media's pioneering short film contest meets a sy
 
 - ***Registration deadline : 8 oct***
 - ***Submission deadline: 12 oct***
-- 
+  | Date       | Time                | Venue | Duration |
+| ---------- | ------------------- | ----- | -------- |
+| 19-10-2024 | 10:30 AM to 12:30 PM | AB3   | 2 hrs    |
+
 
 ## Registration
 
@@ -33,9 +36,8 @@ Rs.500/- per Team
 
 ## Prize Money:
 
-- First prize: Rs. 6000/-
-- Second prize: Rs. 4000/-
-- Third prize: Rs. 2000/-
+- First prize: Rs. 4000/-
+- Second prize: Rs. 3000/-
 - Special awards: Best Director, Best Editor, Best D.O.P, Best Music Director, Best Actor
 
 ## Organised by
