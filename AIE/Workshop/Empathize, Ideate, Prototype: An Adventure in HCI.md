@@ -21,6 +21,7 @@ Drawing from their industry experience, they aim to share practical insights and
 ## Outcomes
 
 By the end of the workshop, participants will:
+
 - Understand the importance of unbiased user research.
 - Learn and apply the double diamond design process, including fieldwork, ideation, and prototyping.
 - Develop skills in data collection, inference-making, and visual design, while experiencing the collaborative and iterative nature of the design process.
@@ -30,20 +31,20 @@ By the end of the workshop, participants will:
 - The hands-on sessions will engage participants in identifying and understanding problems, brainstorming solutions, and presenting case studies to address the identified challenges.
 
 ## Registration Fee
+
 Rs.900/- per person
 
 ## Event Schedule
 
-| Date         | Time | Duration | Venue |
-| ------------ | ---- | -------- | ----- |
-| 18th October | 09:00 AM  | 1 Day    | Sudhamani Hall |
-
+| Date         | Time     | Duration | Venue          |
+| ------------ | -------- | -------- | -------------- |
+| 18th October | 09:00 AM | 1 Day    | Sudhamani Hall |
 
 ## Organized By
 
 School of Artificial Intelligence and The Center for Excellence in Computational Engineering and Networking (CEN)
 
-For any queries, contact: 
+For any queries, contact:
 
 S Likhitha Shree - 6300031116
 
