@@ -6,9 +6,9 @@ Join us for the Generative AI: A Deep Dive Workshop, which is offering an immers
 
 ## Speaker
 
-Name:
+Workshop convened by:
 
-Company:
+- Company: Guide Wire
 
 ## Objectives
 
