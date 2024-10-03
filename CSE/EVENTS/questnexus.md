@@ -8,9 +8,9 @@ Rs. 750/- per team
 
 ## Event Schedule
 
-| Date       | Time              | Venue                                                                                                           |
-| ---------- | ----------------- | --------------------------------------------------------------------------------------------------------------- |
-| 19.10.2024 | 9:30 am - 4:00 pm | PG, Hardware Lab (Round 1 & 2), Entire Campus (Round 3), Hardware Lab (Round 4), AB3 Classrooms (Sorting Teams) |
+| Date       | Time              | Venue   | Duration |
+| ---------- | ----------------- | ------- | -------- |
+| 19.10.2024 | 9:30 am | AB3 | 7 Hours |
 
 ## Rules
 
