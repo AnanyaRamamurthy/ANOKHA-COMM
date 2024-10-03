@@ -39,7 +39,7 @@ By the end of this workshop, participants will :
 
 ## Registration Fee
 
-Rs 1870/- per person
+Rs 900/- per person
 
 ## Organized By
 
