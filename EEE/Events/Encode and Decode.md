@@ -27,7 +27,7 @@ Prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where b
 
 | Date       | Time | Venue | Duration |
 | ---------- | ---- | ----- | -------- |
-| 17.10.2024 | TBD  | B201 AB2   | 3 Hours  |
+| 17.10.2024 | 9:00 AM  | B201 AB2   | 3 Hours  |
 
 ## Prize Money
 
