@@ -13,7 +13,7 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 
 | Date       | Time | Venue | Duration |
 | ---------- | ---- | ----- | -------- |
-| 17.10.2024 | TBD  | TBD   | 2 Hours  |
+| 17.10.2024 | TBD  | C205, AB2  | 2 Hours  |
 
 ## Rules
 
