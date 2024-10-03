@@ -10,7 +10,7 @@ Rs.2500/- per team
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-|  TBD    |  TBD    |    TBD   |  2 Hours |
+|  TBD    |  2:30 PM |    TBD   |  2 Hours |
 
 ## Rules
 
