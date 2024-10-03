@@ -4,7 +4,7 @@ Join us for an exciting event where creativity meets engineering! Dive into the 
 
 ## Registration Fee:
 
-- Rs. 1200/-
+- Rs. 1200/- per team
 
 ## Event Schedule:
 

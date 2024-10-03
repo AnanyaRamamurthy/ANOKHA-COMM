@@ -4,7 +4,7 @@ Step up to the challenge and showcase your integration mastery! Our two-day comp
 
 ## Registration Fee
 
-Rs. 100/- per person
+Rs. 300/- per person
 
 ## Event Schedule
 

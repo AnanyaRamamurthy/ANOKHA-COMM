@@ -4,14 +4,14 @@ Test your ingenuity and inventiveness! Construct the sturdiest structures using 
 
 ## Registration Fee:
 
-- Rs. 600/-
+- Rs. 600/- per team
 
 ## Event Schedule
 
-| Date | Time | Content               | Venue |
-| ---- | ---- | --------------------- | ----- |
-| 17-10-2024  | 10:00 AM  | Material Distribution | Strength and Materials Lab  |
-| 19-10-2024  | 9:00 AM | Submission Day        | Strength and Materials Lab   |
+| Date       | Time     | Content               | Venue                      |
+| ---------- | -------- | --------------------- | -------------------------- |
+| 17-10-2024 | 10:00 AM | Material Distribution | Strength and Materials Lab |
+| 19-10-2024 | 9:00 AM  | Submission Day        | Strength and Materials Lab |
 
 ## Rules
 

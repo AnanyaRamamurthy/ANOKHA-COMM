@@ -9,29 +9,26 @@ Step into the ancient world of Egypt, where the sands of time hold secrets, and 
 - Do not register on the website.
 - Please be there at the venue during the event timings.
 
-
 ## Event Schedule
 
-| Date                    | Time               | Venue      |
-| ----------------------- | ------------------ | ---------- |
+| Date       | Time               | Venue      |
+| ---------- | ------------------ | ---------- |
 | 17.10.2024 | 9:00 am to 5:00 pm | C 109 AB 1 |
 | 18.10.2024 | 9:00 am to 5:00 pm | C 109 AB 1 |
 | 19.10.2024 | 9:00 am to 4:00 pm | C 109 AB 1 |
-
 
 ## Rules
 
 - Team Size: 4 members per team.
 - Each team has 15 minutes to solve three puzzles.
 - After the completion of a puzzle, the next team’s puzzles will be rearranged within 5 minutes, ensuring a seamless flow of the event.
-- Participants will not be allowed to use mobile phones. 
-
+- Participants will not be allowed to use mobile phones.
 
 ## Organized by
 
 The Department of Mathematics
 
 For any queries contact:
+
 - Balaaparajitha: 7418044592
 - Aparna K S: 9940816128
-
