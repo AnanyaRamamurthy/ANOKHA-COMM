@@ -34,9 +34,9 @@ Rs. 100/- per individual
 
 ## Prizes
 
-1<sup>st </sup> Prize - Rs. 2000
+1<sup>st </sup> Prize - Rs. 4000
 
-2<sup>nd </sup> Prize - Rs. 1000
+2<sup>nd </sup> Prize - Rs. 2000
 
 - Certificate will be awarded for both participation and winners.
 
