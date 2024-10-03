@@ -38,7 +38,7 @@ Be prepared to spark your ingenuity in the Circuit Conundrum, an electrifying ch
 
 | Date       | Time | Venue | Duration |
 | ---------- | ---- | ----- | -------- |
-| 18.10.2024 | TBD  | TBD   | 5 Hours  |
+| 18.10.2024 | TBD  | C206, AB2   | 5 Hours  |
 
 ## Prize Money
 
