@@ -19,9 +19,6 @@ To provide a practical, hands-on experience guiding participants to understand t
 
 ## Participant Engagement
 
-- Experience real-time, interactive sessions that simplify blockchain concepts through live demos and collaborative problem-solving.
-- Gain hands-on mastery of leading blockchain platforms by deploying smart contracts and building decentralized applications.
-
 ## Event Schedule
 
 | Date              | Time              | venue | Duration |
