@@ -11,7 +11,7 @@ Join us for a dynamic workshop focused on understanding Foundation Models (FMs) 
 
 - Have ~ 4 years’ experience in delivering cutting edge analytical solutions to multiple fortune 100 clients in CPG, Freight Transportation and Pharma industry.
 
--Part of innovation lab @ shell and was part of gen ai pioneering group @ the math company, I have experience in implementing pilots as well as full-fledged project implementations using Gen Ai and MLOps.
+- Part of innovation lab @ shell and was part of gen ai pioneering group @ the math company, I have experience in implementing pilots as well as full-fledged project implementations using Gen Ai and MLOps.
 
 ## Objectives
 
