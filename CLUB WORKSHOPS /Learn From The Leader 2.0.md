@@ -1,8 +1,15 @@
 # Learn From The Leader 2.0
 
-## Description
 
-Leveraging the triumph of its predecessor, the ELITE Club is excited to unveil the highly anticipated second edition of the "Learn From The Leader" workshop. This exclusive event provides participants with a unique opportunity to interact with industry luminaries, affording them a rare chance to glean invaluable insights from the wealth of experience these leaders bring to the table. Building on the success of the first workshop, this second edition promises an even more enriching experience, fostering a dynamic platform for knowledge exchange and networking within the realm of leadership and business management.
+
+Join us for the much-anticipated second edition of the "Learn From The Leader" workshop, hosted by the ELITE Club! Building on the success of its predecessor, this exclusive event offers participants a unique opportunity to engage directly with industry luminary Mr. Raj Kishore Naik, Vice President of Ashok Leyland. Attendees will gain invaluable insights into leadership strategies and industry trends, while expanding their professional networks through dynamic interactions. With an engaging format that includes group discussions, hands-on activities, and Q&A sessions, this workshop is designed to inspire and empower participants to excel in their academic and professional pursuits. Don't miss this chance to elevate your leadership skills and explore new ideas in a collaborative atmosphere!
+
+
+## Resource Person
+
+Name: Mr. Raj Kishore Naik
+
+Company: Vice President, Ashok Leyland
 
 ## Objectives
 
@@ -24,28 +31,23 @@ Leveraging the triumph of its predecessor, the ELITE Club is excited to unveil t
 - Hands-on activities
 - Q&A sessions
 - Multimedia usage
-- Positive atmosphere and clear objectives
+
 
 ## Event Schedule
 
 | Date     | Time | Venue              | Duration |
 | -------- | ---- | ------------------ | -------- |
-| 17.10.24 | TBD  | TBD  | 3 hours  |
+| 17.10.24 | 09:00 am | Murli Krishna Hall  | 2 hours  |
 
 ## Registration
 
-Rs. 150/-
+Rs. 300/- per head
 
-## Resource Person
-
-Name: Mr. Raj Kishore Naik
-
-Company: Vice President, Ashok Leyland
 
 ## Organised by
 
 The ELITE Club
 
-## Contact
+For any queries, contact:
+- Arman Mahapatra - 9360290989
 
-Mehul Sharma - 8529480797
