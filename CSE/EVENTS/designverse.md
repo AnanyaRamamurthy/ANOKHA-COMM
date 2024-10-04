@@ -1,4 +1,4 @@
-# DesignVerse: The Battle of Creativity and Skill
+# DesignVerse: The Battle of Creativity
 
 Step into the thrilling world of **DesignVerse**, where creativity, teamwork, and programming skills are tested in this half-day event! Prepare for a series of challenges that blend design and coding prowess, inspired by famous cinematic universes. Starting with **Thumbnail Designing**, teams will recreate iconic movie or TV show posters. Then, in **Music Recreation**, teams will remix cinematic soundtracks. Finally, showcase your creative journey in **Video Creation**, where you'll combine design and music to craft an unforgettable short film. It's a race against time and your competitors, so gather your team and get ready to bring your creativity to life!
 

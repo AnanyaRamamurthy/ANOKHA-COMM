@@ -1,4 +1,4 @@
-# “On Cloud9”- An Immersive Cloud Computing Workshop
+# "On Cloud 9"- An Immersive Cloud Computing Workshop
 
 ## Description
 
