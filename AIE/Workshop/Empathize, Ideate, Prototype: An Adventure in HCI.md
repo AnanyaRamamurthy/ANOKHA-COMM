@@ -7,12 +7,19 @@ After field research, participants will document their findings, create storyboa
 ## Speakers
 
 - Nirmal Karthikeyan
-  Nirmal Karthikeyan is a Customer Technology Engineer at Perro and a UX Designer pursuing an MSc in Human-Computer Interaction at Newcastle University, UK. With a background in Computer Science Engineering from Amrita UNiversity, he specializes in creating intuitive, user-centered experiences and excels in user research, interaction design, and prototyping.  
+  
+  Nirmal Karthikeyan is a Customer Technology Engineer at Perro and a UX Designer pursuing an MSc in Human-Computer Interaction at Newcastle University, UK. With a background in Computer Science Engineering from Amrita UNiversity, he specializes in creating intuitive, user-centered experiences and excels in user research, interaction design, and prototyping.
+  
 - Arun Joshua
-  Arun J is a Software Engineer at Commvault, having joined the team in July 2023. He holds a Bachelor's degree in Computer and Communication Engineering from Amrita Vishwa Vidyapeetham. Before his current role, he gained hands-on experience during a Software Engineer Internship at Commvault and previously worked as a Software Developer Intern at AppViewX in 2020. Arun also holds multiple certifications, including Microsoft Azure Fundamentals and AWS, and has focused on cloud computing and deep learning technologies throughout his career.
-- Ayush Barik 
+  
+  Arun J is a Software Engineer at Commvault, having joined the team in July 2023. An Amrita Vishwa Vidyapeetham alumnus with a degree in Computer and Communication Engineering, Arun has gained practical experience through internships at Commvault and AppViewX. He is certified in Microsoft Azure Fundamentals and AWS, with a keen interest in cloud computing and deep learning technologies.
+  
+- Ayush Barik
+  
 Ayush Barik is an Associate Software Engineer II at Optum, specializing as a designer-developer focused on usability and human factors. He blends aesthetics with functionality, driven by a passion for seamlessly merging technology and design to create impactful digital experiences. He is also an Amrita alumnus.
+
 - Soorya S Rajan
+  
   Soorya S Rajan is a Full Stack Developer at Chargebee, specializing in web and mobile development. Proficient in Java, Spring Boot, React, and Flutter, he is known for delivering high-quality solutions and thrives in fast-paced, deadline-driven environments. Soorya is also an Amrita alumnus.
 
 ## Objectives
