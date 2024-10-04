@@ -38,7 +38,7 @@ Join us for a dynamic workshop focused on understanding Foundation Models (FMs) 
 
 | Date              | Time | venue | Duration |
 | ----------------- | ---- | ----- | -------- |
-| 17th October 2024 | TBD  | AB3   | 7 hrs    |
+| 19th October 2024 | TBD  | AB3   | 7 hrs    |
 
 ## Registration Fee
 
