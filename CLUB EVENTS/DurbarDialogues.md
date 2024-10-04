@@ -1,6 +1,7 @@
 # Durbar Dialogues
 
 Ever wondered how Sethu Lakshmi Bayi of Travancore would deal with a siege? Or how Chanakya would approach the problem of plague? How would the administrators and thinkers of the past find ideal solutions to navigate problems of the world? What would you do if you found yourself in their shoes? 
+
 Come, join us in 'Durbar Dialogues', and battle it out as the royalty of yore and conquer the challenges that come with it.
 
 ## Registration Fee
