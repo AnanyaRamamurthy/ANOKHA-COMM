@@ -1,3 +1,3 @@
 ## Durbar Dialogues
 
-Historical figures face off in a battle of solving modern day issues like unemployment and illiteracy.
+Welcome to the Durbar, where historical figures face off in a battle of strategies!
