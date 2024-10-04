@@ -7,7 +7,7 @@ Get ready for a whirlwind of creativity at SHIFT & SCRIPT: THE GENRE FLIP, hoste
 
 ## Registration Fee
 
-Rs. 100/- per head
+Rs. 200/- per head
 
 # Event Schedule
 
