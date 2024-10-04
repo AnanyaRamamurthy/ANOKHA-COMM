@@ -1,9 +1,9 @@
 # SHIFT & SCRIPT: THE GENRE FLIP
 
-## Description
 
-Embark on a creative and fun-filled genre-bending competition by Amrita's official writing wing, Clarion.
-Participants will create a short scene from a randomly assigned genre —be it horror, romance, or sci-fi using a provided prompt. After a set time, it's time to switch gears and explore a new genre, showcasing their versatility and creativity.
+
+Get ready for a whirlwind of creativity at SHIFT & SCRIPT: THE GENRE FLIP, hosted by Amrita's official writing wing, Clarion! In this exciting competition, participants will dive into a randomly assigned genre—whether it’s spine-chilling horror, heartwarming romance, or mind-bending sci-fi—using a prompt to spark their imagination. With just 30 minutes on the clock, you’ll craft a captivating scene, armed with all the stationery you need. But that’s not all! Once the time is up, you’ll flip the script as you’re assigned a new genre, challenging you to showcase your versatility and ingenuity. Join us for a fun-filled journey where genres collide and imagination knows no bounds!
+
 
 ## Registration Fee
 
@@ -11,13 +11,18 @@ Rs. 100/- per head
 
 # Event Schedule
 
-| Date | Time | Venue |
-| ---- | ---- | ----- |
-| TBD  | TBD  | TBD   |
+| Date | Time | Venue | Duration |
+| ---- | ---- | ----- | -------- |
+| 17-10-2024  | 09:00 am  | Amrita Vishwa Vidyapeetham   | 1 hr |
 
 # Rules
 
-- This is a solo event
+- Participants will be provided with a random initial genre and prompt corresponding to the selected genre.
+- Participants will have 30 minutes to write a short scene based on their respective prompt/genre. All necessary stationery shall be provided on-site for participants.
+- After the initial time has elapsed, a different genre shall be chosen for each participant. The participants must then resume their work in the new genre.
+- Participants will submit their sheets at the end of the competition for judging.
+- All work must be original and created during the competition.  
+- The results shall be announced later, and participants will be notified accordingly. 
 
 ## Prize Money
 
@@ -29,6 +34,5 @@ Rs. 100/- per head
 
 Srishti, The Literary Club of Amrita
 
-## Contact
-
-Adithya Anish Nair - 9544978899
+For any queries, contact:
+- Adithya Anish Nair - 9544978899
