@@ -22,7 +22,7 @@ Bhargav Rathod is a Security Analyst at Salesforce with a strong focus on macOS 
 
 ## Registration Fee
 
-Rs. 650/- per person
+Rs. 600/- per person
 
 ## Organized By
 
