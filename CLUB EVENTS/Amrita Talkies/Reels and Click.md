@@ -1,20 +1,20 @@
 # Reels and Click
 
-## Description
+This is a competition arranged for the creative, talented, artistic and skillful reels and photo makers of the college and participants of Anokha 2024.Reels competition is initiated by Amrita talkies and Photography competition by Amrita Photography club.
 
-Do you have what it takes to be a short-format content creator? Are you a photography enthusiast? Well, this event is for you.
+## Rules
 
-Capture the moment in your style - reel it, photograph it - and stand a chance to win!
+Winners will be announced on the third day of Anokha. Themes for both the competitions will be informed on the spot. Reels should be made using mobile phone. Same applied for photography.
 
 ## Registration Fee
 
-Rs.100/- per person (to be confirmed)
+Rs.100/- per person
 
 ## Event Schedule
 
-| Date | Time | Venue | Duration |
-| ---- | ---- | ----- | -------- |
-| TBD  | TBD  | TBD   | TBD      |
+| Date       | Time | Venue | Duration |
+| ---------- | ---- | ----- | -------- |
+| 18.10.2024 | TBD  | TBD   | 2hrs     |
 
 ## Rules
 
@@ -23,11 +23,13 @@ Rs.100/- per person (to be confirmed)
 
 ## Prize Money
 
-First Prize: Rs. 5000/- (to be confirmed)
+First Prize: Rs. 5000/-
 
-Second Prize: Rs. 3000/- (to be confirmed)
+Second Prize: Rs. 3000/-
 
-Third Prize: Rs. 2000/- (to be confirmed)
+Third Prize: Rs. 2000/-
+
+Three consolation prizes: Rs. 1000/-
 
 ## Organized By
 
@@ -35,8 +37,6 @@ Amrita Talkies & Amrita Photography Clubs
 
 ## Contact
 
-Names: Sandeep Pandey (Amrita Talkies) & Jana Nithish (???)
-
-Contact Number:
-
-Position: Club Presidents (???)
+Club Presidents
+Sandeep Pandey 9334613395
+Jana Nithish 7708789552
