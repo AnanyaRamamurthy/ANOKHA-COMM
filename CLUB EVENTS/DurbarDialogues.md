@@ -1,8 +1,7 @@
 # Durbar Dialogues
 
-Ever wondered how Sethu Lakshmi Bayi of Travancore would deal with unemployment? How would Chanakya approach the problem of illiteracy? How would the administrators and thinkers of the past navigate the problems of our world? What would you do if you found yourself in their shoes?
-
-Come, join us in 'Durbar Dialogues', and turn a historical gaze to modern problems. Sharpen your imagination and research skills and convince our judges that the minds of yore are keen enough for the problems of today.
+Ever wondered how Sethu Lakshmi Bayi of Travancore would deal with a siege? Or how Chanakya would approach the problem of plague? How would the administrators and thinkers of the past find ideal solutions to navigate problems of the world? What would you do if you found yourself in their shoes? 
+Come, join us in 'Durbar Dialogues', and battle it out as the royalty of yore and conquer the challenges that come with it.
 
 ## Registration Fee
 
@@ -12,7 +11,7 @@ Rs. 300/- per head
 
 | Date       | Time                | Venue | Duration |
 | ---------- | ------------------- | ----- | -------- |
-| 19-10-2024 | 9:00 AM to 12:00 PM | AB3   | 3 hrs    |
+| 19-10-2024 | 9:00 AM to 1:00 PM | Anugraha Hall, AB-3   | 4 hrs    |
 
 ## Rules
 
@@ -21,7 +20,7 @@ Rs. 300/- per head
 * Participants are requested to use only parliamentary language. Any talks of sex, religion and modern-day politics is prohibited.
 * If contestants would like to swap teams, they are requested to convey the same to the organising committee within 2 hours of release of the teams list.
 * After allotment of topic, no change in team or topic is permitted.
-* The use of ChatGPT and other AI tools for any purpose is strictly prohibited.
+* The use of electronic devices and the internet during the event is strictly prohibited. 
 
 ## Prize Money
 
