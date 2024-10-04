@@ -23,7 +23,16 @@ Join us for a dynamic workshop focused on understanding Foundation Models (FMs) 
 
 ## Outcomes
 
+- Understanding of AI Concepts : FMs and RAGs
+- Familiarity with RAG Workflows
+- Tool Proficiency: Participants confidently use specific tools for implementing FMs and RAG.
+
 ## Participant Engagement
+
+- Hands-on activities with FMs and RAGs
+- Interactive Discussions
+- Live Demos
+- Case Studies
 
 ## Event Schedule
 

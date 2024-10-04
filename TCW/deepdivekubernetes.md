@@ -19,6 +19,10 @@ To provide a practical, hands-on experience guiding participants to understand t
 
 ## Participant Engagement
 
+- Interactive Demos, with live coding sessions and hands-on-exercises
+- Q&A Sessions, for clearing doubts and exploring new views.
+- Small individual or group activities
+
 ## Event Schedule
 
 | Date              | Time              | venue | Duration |
