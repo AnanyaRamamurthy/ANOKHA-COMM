@@ -5,7 +5,7 @@ The workshop will provide an in-depth introduction to its architecture, pivotal 
 ## Speaker
 
 - **Mr. Harsha Vardhan**
-- **Company: Philips**
+- **Company: Google**
 
 ## Objectives
 
