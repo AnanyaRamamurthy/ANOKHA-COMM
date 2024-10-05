@@ -56,6 +56,7 @@ School of Artificial Intelligence and The Center for Excellence in Computational
 
 For any queries, contact:
 
-S Likhitha Shree - 6300031116
+- Pranish Kumar - 9398345873
 
-Subhashini Sudhakar - 9025230774
+- Anerud Thiyagarajan - 9444798447
+
