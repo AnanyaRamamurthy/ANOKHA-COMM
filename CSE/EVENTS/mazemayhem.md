@@ -34,9 +34,9 @@ Rs. 600/- per team
 
 ## Prize
 
-- **1st Place**: Rs. 7000/-
-- **2nd Place**: Rs. 5000/-
-- **3rd Place**: Rs. 3000/-
+- **1st Place**: Rs. 5000/-
+- **2nd Place**: Rs. 3000/-
+- **3rd Place**: Rs. 2000/-
 
 ## Organized by
 
@@ -44,4 +44,5 @@ Department of Computer Science and Engineering
 
 ## Contact
 
-Yejnkashari Meghana K : 9392967791
+- Naganathan MR – 9080800380
+- Potnuru Lowkik Sai - 8500710909
