@@ -6,13 +6,12 @@ The ALGO-ML challenge awaits your genius!
 ## Registration
 
 - Registration fee: Rs. 450/-
-- Limited spots are available
 
 ## Event Schedule
 
 | Date       | Time | Venue | Duration  |
 | ---------- | ---- | ----- | --------- |
-| 18.10.2024 | TBD  | TBD   | 4.5 Hours |
+| 18.10.2024 | 9:30 am  | AB2, IT - Lab 3  | 3 Hours |
 
 ## Rules
 
@@ -21,12 +20,12 @@ The ALGO-ML challenge awaits your genius!
 
 * A team must consist of 3 members.
 
-* **Round 1**: 90 minutes; **Round 2**: 180 minutes
+* **Round 1**: 45 minutes; **Round 2**: 135 minutes
 
 ## Prize Money
 
-- **1st Place:** ₹4000
-- **2nd Place:** ₹2000
+- **1st Place:** ₹4000/-
+- **2nd Place:** ₹2000/-
 - Participation certificates will be provided for every registered participant.
 
 ## Department
