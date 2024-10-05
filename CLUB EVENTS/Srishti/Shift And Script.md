@@ -13,7 +13,7 @@ Rs. 200/- per head
 
 | Date | Time | Venue | Duration |
 | ---- | ---- | ----- | -------- |
-| 17-10-2024  | 09:00 am  | Amrita Vishwa Vidyapeetham   | 1 hr |
+| 17-10-2024  | 10:30 - 12:00 | Amrita Vishwa Vidyapeetham   | 1:30 hr |
 
 # Rules
 
@@ -26,9 +26,9 @@ Rs. 200/- per head
 
 ## Prize Money
 
-1st - Rs. 1500/-
+1st - Rs. 3000/-
 
-2nd - Rs. 1000/-
+2nd - Rs. 2000/-
 
 ## Organized by
 
