@@ -1,4 +1,4 @@
-## **Innovations in EV Architecture and Charging Infrastructure: Challenges and Opportunities**
+## **Tech Talk on Innovations in EV Architecture and Charging Infrastructure**
 
 This workshop offers a comprehensive exploration of electric vehicle (EV) charging infrastructure within the context of the automotive technology landscape. Participants will understand the critical role that charging infrastructure plays in supporting the efficient and eco-friendly mobility delivered by electric vehicles. With a focus on the interaction between EV components, including advanced Battery Management Systems (BMS), Vehicle-to-Grid (V2G) technology, and smart inverters, the workshop will address the current challenges and innovations shaping the future of electric mobility. Participants will gain essential knowledge and hands-on experience, empowering them to contribute to the development of next-generation EV charging solutions.
 
