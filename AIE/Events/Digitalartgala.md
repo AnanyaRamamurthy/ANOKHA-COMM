@@ -13,13 +13,14 @@ Rs.300/- per team
 | 19-10-2024 | 9:00 am | A-402, AB-3 | 3 Hours  |
 
 ## Rules
-
--     Participants have to generate an image using only DALL-E, CanvaAI, PicsArt, Photoshop.
--     Use of AI assistance is encouraged, but participants are responsible for ensuring the originality and creativity of their submission.
--     Participants must adhere to the theme that is given to them.
--     The generated artwork must not include any offensive, not safe for work content. Any violation will lead to disqualification.
--     Plagiarized content will lead to disqualification.
--     Submission timing will be a criterion for evaluation process.
+- Team size: 2 members.
+- Participants have to generate an image using image generation tools like DALL-E, CanvaAI, PicsArt, Photoshop, etc.
+- Use of AI assistance is encouraged, but participants are responsible for ensuring the originality and creativity of their submission.
+- Participants must adhere to the theme that is given to them.
+- The generated artwork must not include any offensive, not safe for work content. Any violation will lead to disqualification.
+- Plagiarized content will lead to disqualification.
+- Submission timing will be a criterion for evaluation process.
+  
 
 ## Prize Money
 
