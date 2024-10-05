@@ -1,4 +1,4 @@
-# line Follower
+# Follow the line
 
 Teams are required to build their autonomous robots within the specified
 dimensions to achieve maximum speed on the given track and reach the
