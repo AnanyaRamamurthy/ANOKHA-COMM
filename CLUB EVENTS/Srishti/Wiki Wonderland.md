@@ -1,4 +1,4 @@
-# WIKI Wonderlnd
+# WIKI Wonderland
 
 ## Description
 
