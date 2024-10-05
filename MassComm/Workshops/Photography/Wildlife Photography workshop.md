@@ -34,17 +34,13 @@ Rs. 300/- per person
 
 | Date       | Time | Duration | Venue |
 | ---------- | ---- | -------- | ----- |
-| 18.10.2024 | TBD  | 4 hours  | TBD   |
+| 17.10.2024 | 9:30 AM  | 3 Hours  | Sudhamani Hall  |
 
 ## Organized By
 
 Department of Mass Communication
-For any queries, contact:
 
 For any queries, Contact:
+- A Jananithish - 7708789552
+- Neha - 9958923457
 
-Bharath Sunil Nair - 91880 97568
-
-Aardra Cis Kundukulam - 85901 71760
-
-Sandeep Pandey - 93346 13395
