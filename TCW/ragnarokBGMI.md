@@ -15,21 +15,21 @@ Rs.1000/- per team
 
 ## Rules
 
-- A team(squad) must consist of 6 members.
-- Participants are required to bring their own laptops with Valorannt installed, and headphones (if required).
-- A bracket elimination format will be followed, and top 8 teams will advance to Quarterfinals, Semi-finals, and Finals.
-- Quarterfinals and Semi-finals will follow a Best of 3 (BO3) format.
-- The Finals will follow a Best of 5 (BO5) format.
-- 
-
+- A team(squad) must consist of 4 members.
+- Participants are required to bring their mobiles with Battegrounds Mobile India(BGMI)  installed, and headphones (if required).
+- Teams will compete in two primary game modes: Battle Royale, and Team Deathmatch.
+- The evaluation will be point-based for prizes. 
+- For the Battle Royale, points will be awarded based on in-game rankings.
+- For the Team Deathmatch, rankings will be determined by a points table system, and teams wil be awarded points accordingly.
+- The top 25 teams based on cumulative points from both modes will qualify for the finals.
 
 ## Prize Money
 
-First Prize: Rs. 9000/-
+First Prize: Rs. 10,000/-
 
-Second Prize: Rs. 6500/-
+Second Prize: Rs. 7000/-
 
-Third Prize: Rs. 3000/-
+Third Prize: Rs. 5000/-
 
 ## Organized By
 
@@ -38,4 +38,5 @@ TCW
 ## Contact
 
 For any queries contact:
-Aishwary Singh - 9718998171
+Sai Sri Nihal Velamuri - 6301939130
+
