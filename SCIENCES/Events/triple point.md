@@ -27,8 +27,8 @@ principles, scientists, etc.
 
 ## Prize Money
 
-- 1st prize - TBD
-- 2nd prize - TBD
+- 1st prize - Rs. 600
+- 2nd prize - Rs. 300
 
 ## Organised by
 
