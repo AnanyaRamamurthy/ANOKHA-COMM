@@ -11,7 +11,7 @@ Rs. 100/- per individual
 
 | Date       | Time | Venue | Duration  |
 | ---------- | ---- | ----- | --------- |
-| 18.10.2024 | TBD  | TBD   | 2.5 Hours |
+| 18.10.2024 | 11:00 am  | AB2 ( Biomedical Instrumentation Laboratory - B401 )  | 2.5 Hours |
 
 ## Rules
 
@@ -34,9 +34,9 @@ Rs. 100/- per individual
 
 ## Prizes
 
-1<sup>st </sup> Prize - Rs. 4000
+1<sup>st </sup> Prize - Rs. 2000/-
 
-2<sup>nd </sup> Prize - Rs. 2000
+
 
 - Certificate will be awarded for both participation and winners.
 
@@ -44,7 +44,8 @@ Rs. 100/- per individual
 
 Department of Electronics and Communication Engineering
 
-For any queries, Contact:
+For any queries, contact:
 
 - Harshini M - 9884245441
 - Sri Abhishek Kulkarni - 7989387517
+- Sanjay Vijay - 9489726952
