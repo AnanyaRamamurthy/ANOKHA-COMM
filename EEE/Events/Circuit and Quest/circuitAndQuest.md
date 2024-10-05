@@ -15,10 +15,6 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 | ---------- | ------- | --------- | --------- |
 | 18.10.2024 | 9:30 am | C205, AB2 | 4.5 Hours |
 
-- A basic technical hands-on experience on LTspice software before the rounds start - 1.5 hrs
-- Round 1 - 45 mins
-- Round 2 - 1hr 15 mins
-
 ## Rules
 
 **Become the Circuit and Quest Champion in 2 Rounds:**
@@ -29,6 +25,10 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 - **Round 2: Treasure Hunt:** Become a detective extraordinaire! Use QR codes to find the clues to complete the last circuit in LTspice. The team with the **most reliable** circuit takes home all the glory!
 
 4 members per team
+
+- A basic technical hands-on experience on LTspice software before the rounds start - 1.5 hrs
+- Round 1 - 45 mins
+- Round 2 - 1hr 15 mins
 
 ## Prize Money
 
