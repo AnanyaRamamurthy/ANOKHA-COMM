@@ -14,7 +14,7 @@ Rs.100/- per person
 
 | Date       | Time | Venue | Duration |
 | ---------- | ---- | ----- | -------- |
-| 18.10.2024 | TBD | TBD   | 2hrs     |
+| 18.10.2024 | TBD | TBD    | 3 Hours  |
 
 ## Rules
 
