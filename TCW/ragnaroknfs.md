@@ -16,8 +16,8 @@ Rs.300/- per individual
 
 ## Rules
 
-- Four participants will race against each other
 - Participants are required to bring their laptops with NFS Payback installed, and headphones (if required).
+- Four participants will race against each other
 
 
 ## Prize Money
