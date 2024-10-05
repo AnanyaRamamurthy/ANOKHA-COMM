@@ -4,7 +4,7 @@ The semiconductor industry lies at the heart of technological progress, powering
 
 ## Speaker
 
-- Ms. Swarnavalli Ramanathan
+- Ms. Swarna Ramanathan
 - Ms. Swarna is a seasoned expert in the field of technology, having accumulated over 25 years of rich experience across renowned organizations such as Texas Instruments, Broadcom, and Intel Technologies. She completed her education at PSG College of Technology, Coimbatore, where she laid the foundation for her extensive career. Throughout her professional journey, she has made significant contributions in areas including standard cell library development (starting from 90nm technology), CAD (specializing in the crosstalk domain), ASIC design (with a focus on P&R, IO planning), TestChip team management, Network Chip design
   implementation, Custom foundry operations, and Server implementation.
 
