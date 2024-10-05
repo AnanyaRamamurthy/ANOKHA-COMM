@@ -6,28 +6,34 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 
 ## Registration
 
-- Registration fee: Rs. 500/- per team
+- Registration fee: Rs. 350/- per team
 - Limited spots are available.
 
 ## Event Schedule
 
-| Date       | Time | Venue | Duration |
-| ---------- | ---- | ----- | -------- |
-| 17.10.2024 | TBD  | C205, AB2  | 2 Hours  |
+| Date       | Time    | Venue     | Duration  |
+| ---------- | ------- | --------- | --------- |
+| 18.10.2024 | 9:30 am | C205, AB2 | 4.5 Hours |
+
+- A basic technical hands-on experience on LTspice software before the rounds start - 1.5 hrs
+- Round 1 - 45 mins
+- Round 2 - 1hr 15 mins
 
 ## Rules
 
 **Become the Circuit and Quest Champion in 2 Rounds:**
 
+- Bring your own devices with LTspice software installed
+
 - **Round 1: Quiz:** Think fast and answer **25 challenging questions** related to circuits. The top 25% of teams will only make it to round 2.
-- **Round 2: Treasure Hunt:** Become a detective extraordinaire! Use QR codes to find the clues to complete the last circuit in MATLAB. The team with the **most reliable** circuit takes home all the glory!
+- **Round 2: Treasure Hunt:** Become a detective extraordinaire! Use QR codes to find the clues to complete the last circuit in LTspice. The team with the **most reliable** circuit takes home all the glory!
 
 4 members per team
 
 ## Prize Money
 
-- 1st Place: Rs. 4500/-
-- 2nd Place: Rs. 2500/-
+- 1st Place: Rs. 2000/-
+- 2nd Place: Rs. 1000/-
 - Participation certificates will be provided for every registered participant.
 
 ## Department
@@ -36,5 +42,5 @@ Department of Electrical and Electronics Engineering
 
 ## Contact Information
 
-- Adithya - 9363161016
-- Hemasri: 9597681226
+- Adithya R - 9363161016
+- Hemasri Meenaa Malini D S- 9597681226
