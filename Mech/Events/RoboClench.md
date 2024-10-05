@@ -48,7 +48,9 @@ Get ready for ROBO CLENCH, a high-energy competition where teams design and buil
 
 ## Prize Money
 
-- 1st prize - Rs.8000/-
+- 1<sup>st </sup> Prize - Rs. 1500/-
+
+- 2<sup>nd </sup> Prize - Rs. 1000/-
 
 ## Organised by
 
