@@ -24,7 +24,7 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 - **Round 1: Quiz:** Think fast and answer **25 challenging questions** related to circuits. The top 25% of teams will only make it to round 2.
 - **Round 2: Treasure Hunt:** Become a detective extraordinaire! Use QR codes to find the clues to complete the last circuit in LTspice. The team with the **most reliable** circuit takes home all the glory!
 
-4 members per team
+- 4 members per team
 
 - A basic technical hands-on experience on LTspice software before the rounds start - 1.5 hrs
 - Round 1 - 45 mins
