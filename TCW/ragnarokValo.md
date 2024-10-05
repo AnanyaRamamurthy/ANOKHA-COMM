@@ -1,5 +1,6 @@
 # Ragnarok: Valorant
 
+Welcome to the world
 
 ## Registration Fee
 
@@ -15,7 +16,7 @@ Rs.1200/- per team
 
 ## Rules
 
-- A team(squad) must consist of 6 members.
+- A team (squad) must consist of 5+1 members.
 - Participants are required to bring their own laptops with Valorannt installed, and headphones (if required).
 - A bracket elimination format will be followed, and top 8 teams will advance to Quarterfinals, Semi-finals, and Finals.
 - Quarterfinals and Semi-finals will follow a Best of 3 (BO3) format.
