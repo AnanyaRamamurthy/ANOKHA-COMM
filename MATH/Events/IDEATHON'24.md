@@ -6,7 +6,7 @@ Get ready for IDEATHON'24, where creativity meets competition! Hosted by the **D
 
 Rs. 100 
 
-***NOTE : registration must be done before 15 the of october ***
+***NOTE : registration must be done before 15 the of october***
 
 
 ### Problem Statements
