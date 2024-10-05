@@ -14,6 +14,7 @@ Rs.450/- per team
 | 18-10-2024 | 9:00 am | D-404, AB-3 | 1 Day   |
 
 ## Rules
+- Team size : 2-3 members.
 - Participants must build chatbot with a user interface.
 - Participants must stick to the given theme to design the LLM.
 - Participants are allowed to use models like LLAMA 3.1 and ChatGPT.
