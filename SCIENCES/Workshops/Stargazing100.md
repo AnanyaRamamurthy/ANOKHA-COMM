@@ -1,0 +1,1 @@
+Explore the cosmos with our Stargazing 101 workshop, perfect for beginners and astronomy enthusiasts alike!
