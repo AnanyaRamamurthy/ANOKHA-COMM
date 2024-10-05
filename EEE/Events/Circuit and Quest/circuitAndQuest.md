@@ -7,7 +7,6 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 ## Registration
 
 - Registration fee: Rs. 350/- per team
-- Limited spots are available.
 
 ## Event Schedule
 
@@ -16,8 +15,6 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 | 18.10.2024 | 9:30 am | C205, AB2 | 4.5 Hours |
 
 ## Rules
-
-**Become the Circuit and Quest Champion in 2 Rounds:**
 
 - Bring your own devices with LTspice software installed
 
@@ -40,7 +37,7 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 
 Department of Electrical and Electronics Engineering
 
-## Contact Information
+For any queries, contact:
 
 - Adithya R - 9363161016
 - Hemasri Meenaa Malini D S- 9597681226
