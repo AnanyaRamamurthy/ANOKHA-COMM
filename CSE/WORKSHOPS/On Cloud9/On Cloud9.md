@@ -29,9 +29,9 @@ Workshop convened by:
 
 ## Event Schedule
 
-| Date              | Time | Duration |
-| ----------------- | ---- | -------- |
-| 17th October 2024 | TBD  | 1 Day    |
+| Date              | Time | Duration | Venue |
+| ----------------- | ---- | -------- | ----- |
+| 17th October 2024 | 9:30 AM  | 3.5 Hours   | Anurgraha Hall (AB3) |
 
 ## Registration Fee
 
@@ -43,6 +43,4 @@ Department of Computer Science and Engineering
 
 For further details, contact:
 
-Yellina Sribhargav - 6300057149
-
-S Bharath - 9884330054
+- S Bharath - 9884330054
