@@ -14,14 +14,13 @@ Rs.450/- per team
 | 18-10-2024 | 9:00 am | D-404, AB-3 | 1 Day   |
 
 ## Rules
-
-- Participants must build chatbot with a user interface.
-- Participants must stick to the given theme to design the LLM.
-- Participants are allowed to use models like LLAMA 3.1 and ChatGPT. 
-- Participants must make the chatbot using in-context learning, prompting or RAG based approaches.
-- Participants will also have to provide the model’s performance based on specified evaluation metrics.
+- Participants must build chatbot with a user interface.
+- Participants must stick to the given theme to design the LLM.
+- Participants are allowed to use models like LLAMA 3.1 and ChatGPT.
+- Participants must make the chatbot using in-context learning, prompting or RAG based approaches.
+- Participants will also have to provide the model’s performance based on specified evaluation metrics.
 - Teams will need to explain their fine-tuning process including dataset preparation and hyperparameter adjustments.
-- Usage of any premium Generative AI tools like ChatGPT 4.0, Claude, Gemini Pro, etc. are strictly prohibited, and will lead to disqualification.
+- Usage of any premium Generative AI tools like ChatGPT 4.0, Claude, Gemini Pro, etc. are strictly prohibited, and will lead to disqualification.
 - Participants must upload their work in a GitHub link.
 - Any submissions past the specified time limit will not be evaluated.
 
