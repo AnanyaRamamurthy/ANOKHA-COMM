@@ -32,9 +32,8 @@ Game 3: Mirror Challenge
 
 ## Prize
 
-- **1st Place**: Rs. 1000/-
-- **2nd Place**: Rs. 750/-
-- **3rd Place**: Rs. 500/-
+- **1st Place**: Rs. 4000/-
+- **2nd Place**: Rs. 3000/-
 
 ## Organized by
 
