@@ -14,7 +14,7 @@ Rs.100/- per person
 
 | Date       | Time | Venue | Duration |
 | ---------- | ---- | ----- | -------- |
-| 18.10.2024 | TBD  | TBD   | 2hrs     |
+| 18.10.2024 | TBD | TBD   | 2hrs     |
 
 ## Rules
 
@@ -23,13 +23,13 @@ Rs.100/- per person
 
 ## Prize Money
 
-First Prize: Rs. 5000/-
+- First Prize: Rs. 5000/-
 
-Second Prize: Rs. 3000/-
+- Second Prize: Rs. 3000/-
 
-Third Prize: Rs. 2000/-
+- Third Prize: Rs. 2000/-
 
-Three consolation prizes: Rs. 1000/-
+- Three consolation prizes: Rs. 1000/-
 
 ## Organized By
 
@@ -37,6 +37,5 @@ Amrita Talkies & Amrita Photography Clubs
 
 ## Contact
 
-Club Presidents
-Sandeep Pandey 9334613395
-Jana Nithish 7708789552
+- Sandeep Pandey 9334613395
+- Jananithish 7708789552
