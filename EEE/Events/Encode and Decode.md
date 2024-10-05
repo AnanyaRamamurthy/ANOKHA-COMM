@@ -21,18 +21,18 @@ Prepare to unlock the secrets of ENCODE & DECODE, the ultimate challenge where b
 ## Registration
 
 - **Registration Fees:** ₹450 per team
-- **Limited spots available**
+
 
 ## Event Schedule
 
 | Date       | Time | Venue | Duration |
 | ---------- | ---- | ----- | -------- |
-| 17.10.2024 | TBD  | B201 AB2   | 3 Hours  |
+| 17.10.2024 | 9:30 am  | AB2, B201   | 1.5 Hours  |
 
 ## Prize Money
 
-- **1st Place:** ₹4000
-- **2nd Place:** ₹2000
+- **1st Place:** ₹4000/-
+- **2nd Place:** ₹2000/-
 
 ## Organised by
 
