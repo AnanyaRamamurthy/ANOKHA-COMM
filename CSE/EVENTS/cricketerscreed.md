@@ -1,6 +1,7 @@
 # Cricketer’s Creed - Auction
 
-Enter the thrilling arena of Cricketer's Creed: IPL Auction, where strategy and data manipulation collide! You’re not just bidding for players — you're crafting your dream team by issuing secret commands to add, update, or even remove underperformers. Keep your wits sharp because unexpected "queries" could turn the auction on its head. Compete against other teams in parallel auctions, and the squads with the best average player ratings will claim victory. It's all about quick thinking, smart queries, and auction domination!
+Welcome to the IPL Auction! The stage is set for you to build the ultimate dream team of cricket superstars. Strategize, bid wisely, and assemble a squad that will dominate the competition. Each player brings a unique set of skills and a predefined rating, so choose carefully to create the perfect balance.
+But beware — this auction isn't just about making bids! Surprises will pop up throughout the event, testing your ability to adapt and make quick decisions. Only those who can navigate these unexpected twists will sustain their momentum and come out on top.
 
 ## Registration Fee
 
