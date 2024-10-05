@@ -36,5 +36,5 @@ Department of Chemical Engineering and Materials Science
 
 Student Coordinators:
 
-- Prasad Prathibha - 9491550825
-- V Sugesan - 8248958935
+- Arjun Sriram - 8610904981
+- Abhinaya Bhaarath - 9505640572
