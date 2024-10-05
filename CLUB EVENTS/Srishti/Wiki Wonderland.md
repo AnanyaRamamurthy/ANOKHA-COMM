@@ -1,4 +1,4 @@
-# WIKI Surfing
+# WIKI Wonderlnd
 
 ## Description
 
@@ -15,7 +15,7 @@ Rs. 200/- per head
 
 | Date              | Time | Venue |
 | ----------------- | ---- | ----- |
-| 18-10-2024 | TBD  | TBD   |
+| 18-10-2024 | 10:00 - 12:30 |  TBD  |
 
 # Rules
 
@@ -23,11 +23,11 @@ Rs. 200/- per head
 
 ## Prize Money
 
-1st - Rs. 1500/-
+1st - Rs. 4000/-
 
-2nd - Rs. 1000/-
+2nd - Rs. 3000/-
 
-3rd - Rs. 500/-
+3rd - Rs. 2000/-
 
 ## Organized by
 
