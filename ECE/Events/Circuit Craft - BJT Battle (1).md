@@ -8,10 +8,9 @@ Rs. 300/- per team
 
 ## Event Schedule
 
-| Date       | Time | Venue | Duration  |
-| ---------- | ---- | ----- | --------- |
-| 17.10.2024 | 9:30 am  | AB2  (Round 1 - C301:Seminar Hall; Round 2 - B401:Biomedical
-Instrumentation Laboratory)  | 3 hours |
+| Date       | Time |  Duration  | Venue |
+| ---------- | ---- | ---------  | --------- |
+| 17.10.2024 | 9:30 am  | 3 hours  | AB2 (Round 1 : C301-Seminar Hall; Round 2 : B401-Biomedical Instrumentation Laboratory) |
 
 
 ## Rules
@@ -31,7 +30,7 @@ Instrumentation Laboratory)  | 3 hours |
 
 ## Prizes
 
-1<sup>st </sup> Prize - Rs. 4000/-
+1<sup>st </sup> Prize - Rs. 3500/-
 
 2<sup>nd </sup> Prize - Rs. 2000/-
 
@@ -45,3 +44,4 @@ For any queries, contact:
 
 - Harshini M - 9884245441
 - Sri Abhishek Kulkarni - 7989387517
+- Sanjay Vijay - 9489726952
