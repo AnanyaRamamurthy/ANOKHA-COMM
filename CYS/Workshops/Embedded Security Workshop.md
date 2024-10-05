@@ -9,10 +9,10 @@ Join us for an engaging workshop on IoT Security, where you will explore key har
 - Mr. G Eswar Kumar Raju is an experienced Security Engineer with a solid background in the research industry. He specializes in various areas of cybersecurity, including embedded security, reverse engineering, and wireless security. His expertise extends to securing web, mobile, and thick-client applications, as well as network and system infrastructure.
 
 ## Objectives
-- Understanding common flaws: Gain knowledge of vulnerabilities and common attacks in embedded systems, focusing on communication protocols and hardware.
-- Identifying threats: Develop skills to identify potential threats and attack vectors in embedded and IoT systems.
-- Understanding security standards: Learn about the latest security standards and best practices for securing embedded systems.
-- Integrating security: Learn methods to integrate security into system design, ensuring protection from common vulnerabilities.
+- Gain knowledge of vulnerabilities and common attacks in embedded systems, focusing on communication protocols and hardware.
+- Develop skills to identify potential threats and attack vectors in embedded and IoT systems.
+- Learn about the latest security standards and best practices for securing embedded systems.
+- Learn methods to integrate security into system design, ensuring protection from common vulnerabilities.
   
 ## Outcomes
 - Gain a comprehensive understanding of protecting IoT systems from hardware-related threats.
