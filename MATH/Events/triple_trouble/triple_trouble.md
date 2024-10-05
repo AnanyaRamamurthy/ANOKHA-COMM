@@ -19,11 +19,21 @@ Rs. 300/- per team
 - All the teams must be present at the venue at least 10 mins before the start time.
 
 ### Rounds
-- Round 1 : “Pick your Poison”. Teams will be randomly paired with other teams and draw lots from a box containing 7-8 mini games, with the winning team from the pair advancing to the next round.
+#### Round 1: “Pick Your Poison”
+- Teams will be randomly paired with other teams.
+- Each pair will draw lots from a box containing 7-8 mini-games.
+- The team winning the mini-game will advance to the next round.
 
-- Round 2 : "EX-QUIZ-ME!!", features participants solving 40 questions related to aptitude, general trivia within a 45-minute time frame, with the top 10 teams progressing.
+#### Round 2: "EX-QUIZ-ME!!"
+- Participants will solve 40 questions related to aptitude and general trivia.
+- Teams will have a 45-minute time frame to complete the quiz.
+- The top 10 teams will progress to the next round based on their scores.
 
-- Round 3 : "Cricket Auction", involves teams bidding on players using base game credits, with each player pre-assigned a rating. Teams must form a 11-player team and the top 3 teams with the highest total player ratings gets the podium.
+#### Round 3: "Cricket Auction"
+- Teams will bid on players using base game credits.
+- Each player will have a pre-assigned rating.
+- Teams must form an 11-player team through the auction.
+- The top 3 teams with the highest total player ratings will secure podium positions.
 
 ## Prize Money
 
