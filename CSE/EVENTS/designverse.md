@@ -43,4 +43,5 @@ Department of Computer Science and Engineering
 
 ## Contact
 
-Yejnkashari Meghana K : 9392967791
+- G Manasvi - 9971379065
+- Yejnkashari Meghana K : 9392967791
