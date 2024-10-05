@@ -8,7 +8,7 @@ Unleash the magic of blockchain technology in this exciting workshop! Dive into 
 
 Workshop convened by:
 
-- Company: Accenture
+- Company: IBM
 
 ## Objectives
 
@@ -27,9 +27,9 @@ Workshop convened by:
 
 ## Event Schedule
 
-| Date              | Time | Duration |
-| ----------------- | ---- | -------- |
-| 17th October 2024 | TBD  | 1 Day    |
+| Date              | Time | Duration | Venue |
+| ----------------- | ---- | -------- | ----- |
+| 18th October 2024 | 9:30  | 3.5 Hours   | Muralikrishna Hall (CIR) |
 
 ## Registration Fee
 
@@ -41,6 +41,7 @@ Department of Computer Science and Engineering
 
 For further details, contact:
 
-Yellina Sribhargav - 6300057149
+- Praneeth V- 9994352144
+- Yellina Sribhargav - 6300057149
 
-S Bharath - 9884330054
+
