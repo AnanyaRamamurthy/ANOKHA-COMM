@@ -4,7 +4,7 @@ Join us for Xiomara CTF 3.0, a thrilling 12-hour online event designed in a Jeop
 
 ## Registration Fee
 
-Rs. 100/- per team
+Rs. 200/- per team
 
 ## Event Schedule
 
