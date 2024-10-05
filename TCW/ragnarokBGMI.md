@@ -15,7 +15,7 @@ Rs.1000/- per team
 
 ## Rules
 
-- A team(squad) must consist of 4 members.
+- A team (squad) must consist of 4 members.
 - Participants are required to bring their mobiles with Battegrounds Mobile India(BGMI)  installed, and headphones (if required).
 - Teams will compete in two primary game modes: Battle Royale, and Team Deathmatch.
 - The evaluation will be point-based for prizes. 
