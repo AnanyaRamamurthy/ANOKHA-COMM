@@ -31,5 +31,5 @@ Amrita Model United Nations Society
 
 ## Contact
 
-- Mehul Sharma - 8529480797
 - Navanidh - 8667378365
+- Sanjeev - 9345196420
