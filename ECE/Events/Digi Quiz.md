@@ -10,7 +10,7 @@ Rs. 300/- per team
 
 | Date       | Time | Venue | Duration  |
 | ---------- | ---- | ----- | --------- |
-| 18.10.2024 | TBD  | TBD   | 2.5 Hours |
+| 18.10.2024 | 9:30 AM  | AB2 (Round – 1 – Digital Signal Processing Laboratory (D302) and Wireless Systems Laboratory (D303)  | 2.5 Hours |
 
 ## Rules
 
@@ -24,9 +24,9 @@ Rs. 300/- per team
 
 ## Prizes
 
-1<sup>st </sup> Prize - Rs. 5000/-
+1<sup>st </sup> Prize - Rs. 3400/-
 
-2<sup>nd </sup> Prize - Rs. 3000/-
+2<sup>nd </sup> Prize - Rs. 1800/-
 
 - Certificate will be awarded for both participation and winners.
 
@@ -38,3 +38,4 @@ For any queries, contact:
 
 - Harshini M - 9884245441
 - Sri Abhishek Kulkarni - 7989387517
+- Sanjay Vijay - 9489726952
