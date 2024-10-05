@@ -20,7 +20,7 @@ certain extent. This event would require an external judge.
 
 ## Registration Fee
 
-₹ 50/- per Team
+₹ 50/- per person
 
 ## Event Schedule
 
