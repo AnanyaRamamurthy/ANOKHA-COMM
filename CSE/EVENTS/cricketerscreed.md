@@ -4,7 +4,7 @@ Enter the thrilling arena of Cricketer's Creed: IPL Auction, where strategy and 
 
 ## Registration Fee
 
-Rs. 1200/- per team
+Rs. 1000/- per team
 
 ## Event Schedule
 
@@ -22,12 +22,12 @@ Rs. 1200/- per team
 
    - Teams will be divided into groups based on the number of registrations, with each group having its own simultaneous auction.
    - Players will have predefined ratings.
-   - Teams must use secret commands to add players to their team, update stats, or remove underperformers in real time.
    - Surprise player queries may be introduced during the auction to disrupt the process and add unpredictability.
 
 3. **Winning Criteria**:
-   - Teams will compete to assemble the squad with the highest average player rating.
+   - Teams will compete to assemble the squad with the highest average player rating and remaining purse.
    - The top 3 teams across all parallel auctions will be awarded based on the overall performance of their teams.
+   
 4. **General Rules**:
    - No external assistance or use of unauthorized online resources is allowed during the event.
    - Participants must bring their own devices for the auction.
@@ -36,9 +36,9 @@ Rs. 1200/- per team
 
 ## Prize
 
-- **1st Place**: Rs. 12,000/-
-- **2nd Place**: Rs. 9,000/-
-- **3rd Place**: Rs. 6,000/-
+- **1st Place**: Rs. 10,000/-
+- **2nd Place**: Rs. 6,000/-
+- **3rd Place**: Rs. 4,000/-
 
 ## Organized by
 
@@ -46,4 +46,4 @@ Department of Computer Science and Engineering
 
 For any queries, contact:
 
-Yejnkashari Meghana K - 9392967791
+Hari Prasaath.S.B - 9443409933
