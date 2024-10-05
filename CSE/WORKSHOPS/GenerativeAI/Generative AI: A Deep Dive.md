@@ -43,9 +43,9 @@ Workshop convened by:
 
 ## Event Schedule
 
-| Date              | Time | Duration |
-| ----------------- | ---- | -------- |
-| 18th October 2024 | TBD  | 1 Day    |
+| Date              | Time | Duration | Venue |
+| ----------------- | ---- | -------- | ----- |
+| 19th October 2024 | 9:30 AM | 3.5 Hours    | Muralikrishna Hall (CIR) |
 
 ## Registration Fee
 
@@ -57,6 +57,7 @@ Department of Computer Science and Engineering
 
 For further details, contact:
 
-Yellina Sribhargav - 6300057149
+- Sai Krishna K- 9344454025
+- Yellina Sribhargav - 6300057149
 
-S Bharath - 9884330054
+
