@@ -8,7 +8,6 @@ Rs. 100
 
 ***NOTE : registration must be done before 15 the of october ***
 
----
 
 ### Problem Statements
 
@@ -28,7 +27,7 @@ Rs. 100
 5. **Smart India Hackathon (SIH) Challenges**  
    Engage in solving diverse problem statements from SIH and contribute creative solutions through collaborative research.
 
----
+
 
 ### Rules & Regulations
 
@@ -37,7 +36,6 @@ Rs. 100
 - AI tools or pre-built models are strictly prohibited during both phases. Teams must independently develop their own solutions.
 - All team members must present a valid college ID card to participate in Phase 2.
 
---
 
 ### Event Schedule
 
@@ -47,7 +45,6 @@ Rs. 100
 | **Phase 1**     | Online Submission (Results Announced)         | 16/10/2024         | -                       | **Online**     |
 | **Phase 2**     | Online Mode (Final Presentations)             | 18/10/2024         | 08:30 AM – 04:30 PM     | **Online**     |
 
----
 
 ### Prize Money
 
