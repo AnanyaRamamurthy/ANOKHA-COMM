@@ -1,6 +1,6 @@
 # Ragnarok: Valorant
 
-Welcome to the world
+Welcome to the world where attackers and defenders clash in a high stakes duel over the sacred spike. Every round is a test of skill, strategy, and sacrifice as flashes pop, smokes rise, and bullets fly. Whether dodging recon darts or pushing through a toxic screen, the fight is fierce and unforgiving. Get your squad, lock in, Joke’s over.
 
 ## Registration Fee
 
