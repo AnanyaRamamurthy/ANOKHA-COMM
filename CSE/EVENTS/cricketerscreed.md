@@ -46,4 +46,5 @@ Department of Computer Science and Engineering
 
 For any queries, contact:
 
-Hari Prasaath.S.B - 9443409933
+- Hari Prasaath.S.B - 9443409933
+- Kabilan M D - 9790079384
