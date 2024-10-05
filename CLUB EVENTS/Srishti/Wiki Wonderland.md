@@ -19,7 +19,17 @@ Rs. 200/- per head
 
 # Rules
 
-- This is a solo event.
+- The task for participants is to traverse through Wikipedia from the starting page to the final page.
+
+- A document containing the words will be provided to the participants.
+
+- Participants must go through all the pages mentioned in the document (the titles will be highlighted in bold).
+
+- The participants with the least number of pages traversed to reach the final page or the shortest time taken for traversing the pages will be declared the winners (Top 3).
+
+- Plagiarism is not allowed, and any participant seen indulging in plagiarism will be disqualified immediately.
+
+- Participants must bring their own devices.
 
 ## Prize Money
 
