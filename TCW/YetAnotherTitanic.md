@@ -13,6 +13,7 @@ Rs. 40/-
 | 19-10-2024  | TBD |  In front of Library  | 
 
 ## Rules
+- Registrations will be done on spot on each day.
 - Teams of 3 will build boats in the specified timeframe.
 - The strength of these boats is tested by adding weights to them. The boats must not sink.
 - The boat that can take the highest load wins.
