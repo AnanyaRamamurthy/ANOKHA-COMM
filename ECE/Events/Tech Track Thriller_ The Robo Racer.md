@@ -25,7 +25,7 @@ Rs. 1000/- per team
 ### Bot Specifications
 
 - The Bot must not exceed the dimensions 30x30x30cm excluding the remote control. However, a tolerance of 10% is acceptable.
-- The Bot must be completely controllable using a wireless remote control.
+- The Bot can be controlled by either wireless or wired controller.
 - Any motor can be used, but all power supplies must be placed within the bot.
 - Any Bots containing weapon systems like saw blades, guns, cannons, flame throwers, etc. that can cause damage to other bots will be immediately disqualified.
 - The bot must be able to withstand minor pitfalls (approx. 15-20cm) and steer through turns and loops in the course.
