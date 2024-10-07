@@ -2,10 +2,6 @@
 
 Enter the exciting world of the Technical Dungeon, where teams face ultimate tests of knowledge, strategy, and teamwork! This fast-paced competition challenges participants through dynamic games that push scientific know-how and quick thinking to the limit. From timed tasks to luck-driven challenges, each round demands collaboration and problem-solving. Only the sharpest minds and swiftest strategies will prevail!
 
-## Registration Fee
-
-Rs 350/- per team
-
 ## Event Schedule
 
 | Date       | Time              | Venue | Duration |

@@ -34,10 +34,6 @@ Company: Nunnari Labs
 | ------------ | ------------- | -------- | ------------ |
 | 18th October | 10:30 - 12:30 | 2 Hours  | Acharya Hall |
 
-## Registration Fee
-
-Rs 300/- per person
-
 ## Organized By
 
 Department of Mathematics

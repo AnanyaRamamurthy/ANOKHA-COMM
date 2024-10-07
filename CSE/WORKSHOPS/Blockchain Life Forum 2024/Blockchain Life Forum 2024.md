@@ -12,28 +12,24 @@ Workshop convened by:
 
 ## Objectives
 
-* Aims to provide an in-depth understanding of blockchain architecture, including its structure and operation.  
-* Focuses on the role of blockchain in enhancing security and maintaining transparency across digital transactions.
+- Aims to provide an in-depth understanding of blockchain architecture, including its structure and operation.
+- Focuses on the role of blockchain in enhancing security and maintaining transparency across digital transactions.
 
 ## Outcomes
 
-* Participants will be able to design blockchain-based applications for secure data storage, ensuring transparency and immutability.
-* They will gain the skills to implement blockchain solutions for verifying transactions, enhancing security and trust in digital systems.
+- Participants will be able to design blockchain-based applications for secure data storage, ensuring transparency and immutability.
+- They will gain the skills to implement blockchain solutions for verifying transactions, enhancing security and trust in digital systems.
 
 ## Participant Engagement
 
-* Experience real-time, interactive sessions that simplify blockchain concepts through live demos and collaborative problem-solving.  
-* Gain hands-on mastery of leading blockchain platforms by deploying smart contracts and building decentralized applications.
+- Experience real-time, interactive sessions that simplify blockchain concepts through live demos and collaborative problem-solving.
+- Gain hands-on mastery of leading blockchain platforms by deploying smart contracts and building decentralized applications.
 
 ## Event Schedule
 
-| Date              | Time | Duration | Venue |
-| ----------------- | ---- | -------- | ----- |
-| 18th October 2024 | 9:30  | 3.5 Hours   | Muralikrishna Hall (CIR) |
-
-## Registration Fee
-
-Rs. 650/- per person
+| Date              | Time | Duration  | Venue                    |
+| ----------------- | ---- | --------- | ------------------------ |
+| 18th October 2024 | 9:30 | 3.5 Hours | Muralikrishna Hall (CIR) |
 
 ## Organized By
 
@@ -42,6 +38,5 @@ Department of Computer Science and Engineering
 For further details, contact:
 
 - Praneeth V- 9994352144
+- S Bharath - 9884330054
 - Yellina Sribhargav - 6300057149
-
-

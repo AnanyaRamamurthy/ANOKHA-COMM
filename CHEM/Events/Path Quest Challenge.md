@@ -2,10 +2,6 @@
 
 Path Quest is an exhilarating competition that challenges teams to showcase their problem-solving skills, creativity, and teamwork! With two thrilling rounds - Flow Craft and Triumph Trail - teams will have to craft solutions to real-world problems. From creating comprehensive process flow diagrams to devising innovative solutions, every step is a test of your ingenuity. Top teams advance to present their solutions to a panel of faculty judges, while others bid on proposed solutions for a chance to win. Gear up for an exhilarating adventure where innovation meets competition!
 
-## Registration Fee
-
-Rs 350/- per team
-
 ## Event Schedule
 
 | Date       | Time              | Venue | Duration |

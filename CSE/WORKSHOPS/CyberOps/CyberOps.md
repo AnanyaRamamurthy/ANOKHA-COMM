@@ -31,13 +31,9 @@ Workshop convened by:
 
 ## Event Schedule
 
-| Date              | Time | Duration | Venue |
-| ----------------- | ---- | -------- | ----- |
-| 17th October 2024 | 9:30 AM  | 3.5 Hours   | Muralikrishna Hall (CIR) |
-
-## Registration Fee
-
-Rs. 650/- per person
+| Date              | Time    | Duration  | Venue                    |
+| ----------------- | ------- | --------- | ------------------------ |
+| 17th October 2024 | 9:30 AM | 3.5 Hours | Muralikrishna Hall (CIR) |
 
 ## Organized By
 
@@ -46,5 +42,5 @@ Department of Computer Science and Engineering
 For further details, contact:
 
 - Ananthkrishnan Balajee - 9047258871
+- S Bharath - 9884330054
 - Yellina Sribhargav - 6300057149
-

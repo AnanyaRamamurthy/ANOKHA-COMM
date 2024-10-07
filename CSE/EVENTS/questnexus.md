@@ -2,15 +2,11 @@
 
 Prepare for an action-packed full-day event with Quest Nexus, where your technical skills and problem-solving abilities will be put to the test. Starting with navigating hidden files and directories, you'll then explore a maze of links to uncover hidden treasures. Next, embark on a campus-wide QR code hunt, solving cryptic clues to advance. Finally, race to assemble a high-performance PC using the components you've unlocked along the way. Gather your team and dive into this thrilling challenge, where strategy and speed are key to victory!
 
-## Registration Fee
-
-Rs. 600/- per team
-
 ## Event Schedule
 
-| Date       | Time              | Venue   | Duration |
-| ---------- | ----------------- | ------- | -------- |
-| 19.10.2024 | 9:30 am | AB3 | 7 Hours |
+| Date       | Time    | Venue | Duration |
+| ---------- | ------- | ----- | -------- |
+| 19.10.2024 | 9:30 am | AB3   | 7 Hours  |
 
 ## Rules
 
@@ -42,4 +38,4 @@ Department of Computer Science and Engineering
 
 - Kabilan M D- 9790079384
 - Dharun M - 9442560405
-
+- Yejnkashari Meghana K - 9392967791

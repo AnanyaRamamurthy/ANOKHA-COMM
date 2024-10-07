@@ -23,33 +23,22 @@ Workshop convened by:
 ## Outcomes
 
 - Participants will be able to design basic generative AI models tailored to specific applications and use cases.
-  
 - They will learn to generate and fine-tune AI-driven content to meet quality and relevance standards.
-  
 - Participants will develop troubleshooting skills to identify and resolve issues in AI models effectively.
-  
 - They will gain an understanding of the ethical implications surrounding generative AI and large language models.
 
 ## Participant Engagement
 
 - Interactive sessions to engage participants and reinforce generative AI concepts in real-time.
-  
 - Hands-on virtual labs that offer practical experience with generative AI tools and platforms.
-  
 - Coding exercises to apply theoretical knowledge in developing and refining AI models.
-  
 - Q&A segments designed to address participant queries and enhance understanding through discussion.
-
 
 ## Event Schedule
 
-| Date              | Time | Duration | Venue |
-| ----------------- | ---- | -------- | ----- |
-| 19th October 2024 | 9:30 AM | 3.5 Hours    | Muralikrishna Hall (CIR) |
-
-## Registration Fee
-
-Rs. 650/- per person
+| Date              | Time    | Duration  | Venue                    |
+| ----------------- | ------- | --------- | ------------------------ |
+| 19th October 2024 | 9:30 AM | 3.5 Hours | Muralikrishna Hall (CIR) |
 
 ## Organized By
 
@@ -58,6 +47,5 @@ Department of Computer Science and Engineering
 For further details, contact:
 
 - Sai Krishna K- 9344454025
+- S Bharath - 9884330054
 - Yellina Sribhargav - 6300057149
-
-

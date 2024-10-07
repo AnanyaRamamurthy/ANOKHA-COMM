@@ -3,10 +3,6 @@
 Welcome to the IPL Auction! The stage is set for you to build the ultimate dream team of cricket superstars. Strategize, bid wisely, and assemble a squad that will dominate the competition. Each player brings a unique set of skills and a predefined rating, so choose carefully to create the perfect balance.
 But beware — this auction isn't just about making bids! Surprises will pop up throughout the event, testing your ability to adapt and make quick decisions. Only those who can navigate these unexpected twists will sustain their momentum and come out on top.
 
-## Registration Fee
-
-Rs. 1000/- per team
-
 ## Event Schedule
 
 | Date       | Time              | Venue          |
@@ -28,7 +24,6 @@ Rs. 1000/- per team
 3. **Winning Criteria**:
    - Teams will compete to assemble the squad with the highest average player rating and remaining purse.
    - The top 3 teams across all parallel auctions will be awarded based on the overall performance of their teams.
-   
 4. **General Rules**:
    - No external assistance or use of unauthorized online resources is allowed during the event.
    - Participants must bring their own devices for the auction.
@@ -49,3 +44,4 @@ For any queries, contact:
 
 - Hari Prasaath.S.B - 9443409933
 - Kabilan M D - 9790079384
+- Harsha Tangudu - 9110522381

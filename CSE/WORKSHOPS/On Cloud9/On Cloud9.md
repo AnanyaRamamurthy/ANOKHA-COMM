@@ -29,13 +29,9 @@ Workshop convened by:
 
 ## Event Schedule
 
-| Date              | Time | Duration | Venue |
-| ----------------- | ---- | -------- | ----- |
-| 17th October 2024 | 9:30 AM  | 3.5 Hours   | Anurgraha Hall (AB3) |
-
-## Registration Fee
-
-Rs. 650/- per person
+| Date              | Time    | Duration  | Venue                |
+| ----------------- | ------- | --------- | -------------------- |
+| 17th October 2024 | 9:30 AM | 3.5 Hours | Anurgraha Hall (AB3) |
 
 ## Organized By
 
@@ -44,3 +40,5 @@ Department of Computer Science and Engineering
 For further details, contact:
 
 - S Bharath - 9884330054
+- V R Nitesh Varman - 9966009916
+- Yejnkashari Meghana K - 9392967791

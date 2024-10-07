@@ -26,9 +26,9 @@ Rs. 900/-
 
 ## Event Schedule
 
-| Date       | Time | Venue |
-| ---------- | ---- | ----- |
-| 19.10.2024 | 9:30 - 4:30  | TBD   |
+| Date       | Time              | Venue          |
+| ---------- | ----------------- | -------------- |
+| 19.10.2024 | 9:30 am - 4:30 pm | Sudhamani Hall |
 
 ## Organized By
 
