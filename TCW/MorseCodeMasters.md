@@ -17,7 +17,7 @@ Rs. 40 per team
 - Parking near ASB and Pandhal
 
 
-## Expected Participation:
+## Expected Participation
 
 - 25 teams per day
 
