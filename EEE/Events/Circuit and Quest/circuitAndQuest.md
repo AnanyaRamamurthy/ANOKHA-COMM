@@ -4,9 +4,7 @@ How well do you know your circuits? How well can you wrangle with puzzles under 
 
 With two electrifying rounds, Circuit and Quest is sure to tickle your inner circuit-tackling prodigy.
 
-## Registration
 
-- Registration fee: Rs. 350/- per team
 
 ## Event Schedule
 
@@ -16,7 +14,7 @@ With two electrifying rounds, Circuit and Quest is sure to tickle your inner cir
 
 ## Rules
 
-- Bring your own devices with LTspice software installed
+- Bring your own devices with LTspice software installed.
 
 - **Round 1: Quiz:** Think fast and answer **25 challenging questions** related to circuits. The top 25% of teams will only make it to round 2.
 - **Round 2: Treasure Hunt:** Become a detective extraordinaire! Use QR codes to find the clues to complete the last circuit in LTspice. The team with the **most reliable** circuit takes home all the glory!
