@@ -19,7 +19,7 @@ Rs.300/-
 - The tutorial covers the full workflow, from installing the operating system and setting up NAS to configuring Flask for web-based user interactions.
 - Additional services such as media servers or home automation systems will also be explored during the tutorial.
 - During the competition, participants will be given problem statements and must create customized server solutions using widgets and other features.
-- The top three server solutions will be selected as winners.
+- The top two server solutions will be selected as winners.
 
 ## Prize Money
 

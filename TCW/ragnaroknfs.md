@@ -14,7 +14,7 @@ Rs.300/- per individual
 | 18-10-2024  | 9:30 AM to 12:30 PM, 2:00 PM to 5:00 PM |   TBD   | 6 hours |
 | 19-10-2024  | 9:30 AM to 12:30 PM, 2:00 PM to 5:00 PM |   TBD   | 6 hours |
 
-## Rules
+## Rulesz
 
 - Participants are required to bring their laptops with NFS Payback installed, and headphones (if required).
 - Four participants will race against each other
