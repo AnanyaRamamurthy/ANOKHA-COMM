@@ -1,5 +1,6 @@
 # Ragnarok: Battlegrounds Mobile India(BGMI) 
 
+Gear up with your squad for the ultimate battle experience! Compete, strategize, and dominate the battlefield to be the last team standing. With high stakes and even higher rewards, this is your chance to prove your squad’s strength. Assemble, survive, and claim victory!
 
 ## Registration Fee
 
