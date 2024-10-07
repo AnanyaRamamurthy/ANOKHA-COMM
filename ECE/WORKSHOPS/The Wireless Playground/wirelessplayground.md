@@ -34,11 +34,10 @@ Join our hands-on workshop on ADALM-PLUTO and GNU Radio to become a wireless wiz
 Rs.1200/- per person
 
 ## Event Schedule
-
 | Date              | Time | Duration | Venue                               |
 | ----------------- | ---- | -------- | ----------------------------------- |
-| 17th October 2024 | 9:00  | TBD      | Communication Engineering Lab (AB2) |
-| 18th October 2024 | 9:00  | TBD      | Communication Engineering Lab (AB2) |
+| 18th October 2024 | 9:00 am - 4:30 pm  |  Full day    | Communication Engineering Lab (AB2 A203) |
+| 19th October 2024 | 9:00 am - 4:30 pm   | Full day   | VLSI Design PG laboratory (AB2 D301) |
 
 ## Organized By
 
