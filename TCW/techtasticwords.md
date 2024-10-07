@@ -1,6 +1,6 @@
 # Tech-tastic Words
 
-Scrabble and Tech enthusiasts, gather around! The perfect twist to the classic Scrabble game is here: Tech-tastic Words, where players form technical words using letter tiles. Win by using using letters and jargon rarely seen in the tech world. 
+Scrabble and tech enthusiasts, gather around! The classic word game just got a high-tech upgrade: Tech-tastic Words! In this twist, players race to form technical terms using letter tiles—more points for rare jargon and obscure letters in tech. Think you've got what it takes to spell your way to victory?
 
 ## Registration Fee
 
@@ -16,6 +16,7 @@ Rs.30/- per head
 
 ## Rules
 
+- The registration for this event will be on the spot. 
 - Each game session will last for 7 minutes, with multiple rounds throughout the day.
 - Four individuals will compete against each other in a given timeframe.
 - Letters will be allotted randomly, and the participants must build tech-related words using the given letters.
