@@ -18,15 +18,11 @@ Mr. Karthikeyan Palanisamy, Managing Director at Zeon Charging, and Mr. Tamilara
 - Participate in interactive discussions on the challenges and opportunities in EV architecture and charging infrastructure.
 - Analyze real-world case studies to understand the application and outcomes of EV innovations in infrastructure design and deployment.
 
-## **Registration Fee**
-
-Rs. 900/-
-
 ## **Event Schedule**
 
 | Date       | Time     | Duration | Venue |
 | ---------- | -------- | -------- | ----- |
-| 17.10.2024 | Full Day | TBD      | TBD   |
+| 19.10.2024 | Full Day | TBD      | TBD   |
 
 ## **Organized By**
 
