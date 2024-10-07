@@ -15,7 +15,9 @@ Rs. 1000/- per team
 ## Rules
 
 - The micro-mouse is granted a maximum of 10 minutes to navigate the maze, starting from the beginning of the timer.
-- There will be two penalties: one is a search penalty, which indicates how much time is spent on the maze to start its new run, and the other penalty is a touch penalty, indicating how many times the micro-mouse touched the walls.
+- There will be two penalties: one is a rotation penalty and the other is a touch penalty.
+- A maximum of 3 bot rotations are allowed, and for each rotation, 15 seconds will be added to the bot's reaching time.
+- A maximum of 3 touches are allowed, but for each touch, 10 seconds will be added to the bot's reaching time.
 - A runtime is noted after every run of a mouse, covering the distance from the starting position to the destination.
 - After revealing the maze, the participants are not allowed to make any changes to the micro mouse.
 - The first prize is awarded to the mouse with the shortest official time, excluding any interference from its owner. Subsequent prizes follow in order of decreasing time achievement.
