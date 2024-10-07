@@ -35,7 +35,11 @@ Rs. 1000/- per team
 - The robot must be powered by a power source such as a battery fixed on the robot. It cannot be powered by a stationary power source connected to the robot by a cord.
 - Throughout the event, there will be only one round.
 - Failing to comply with the guidelines or engaging in any unfair conduct will lead to immediate disqualification.
+### Maze Dimensions
 
+- The Maze will be 8ft x 8ft.
+- Cell dimensions are 20 cm x 20 cm.
+  
 ### Bot Dimensions
 
 • A micro-mouse shall not be larger in length or width than 15 cm.
