@@ -35,7 +35,7 @@ Rs.1200/- per person
 
 | Date              | Time | Duration (per session) | Venue                        |
 | ----------------- | ---- | ---------------------- | ---------------------------- |
-| 17th October 2024 | 9:00  | 3 hours                | VLSI Design PG Lab (AB2 D301) |
+| 17th October 2024 | 9:00  | 3 hours                | Intelligent Electronics Systems Lab (AB2) |
 | 18th October 2024 | 9:00  | 3 hours                | Intelligent Electronics Systems Lab (AB2) |
 
 ## Organized By
