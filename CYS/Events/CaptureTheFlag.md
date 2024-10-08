@@ -1,6 +1,13 @@
-# Xiomara CTF 3.0
+#  Ignite CTF 
 
-Join us for Xiomara CTF 3.0, a thrilling 12-hour online event designed in a Jeopardy-style format to push your cyber skills to the limit! Whether you're a beginner or a seasoned pro, you can form a team of up to 4 participants and compete in a wide range of challenges, including cryptography, web security, forensics, reverse engineering, OSINT, and more. Your score will determine the rankings, with tiebreakers based on how quickly you conquer the challenges. With every flag captured, you'll inch closer to victory, but the clock is ticking, and only the most skilled and strategic teams will emerge victorious. Gather your crew, sharpen your skills, and prepare for a non-stop adrenaline rush where every second counts!
+Join us in the Ignite CTF (Capture The Flag) Event, a thrilling 12-hour
+online event designed in the Jeopardy style to push your cyber skills to
+the limit! Whether you’re a beginner or a seasoned pro, form a team of up
+to 4 participants and compete in a wide range of challenges, including
+cryptography, web security, forensics, reverse engineering, OSINT, and
+more. Your score will determine the rankings, with tiebreakers based on
+how quickly you conquer the challenges. Don’t miss this opportunity to
+prove your expertise and climb the leaderboard!
 
 ## Registration Fee
 
@@ -10,7 +17,7 @@ Rs. 200/- per team
 
 | Date       | Time     | Mode   | Duration | Format         |
 | ---------- | -------- | ------ | -------- | -------------- |
-| 17-10-2024 | 12:00 PM | Online | 12 Hours | Jeopardy Style |
+| 17-10-2024 | 12:00 PM - 12:00 AM | Online | 12 Hours | Jeopardy Style |
 
 ## Rules and Regulations
 
@@ -45,10 +52,9 @@ Rs. 200/- per team
 
 - **Flag Format**
 
-  - Unless specified otherwise, flags will follow the format: `Xiomara{...}`.
+  - Unless specified otherwise, flags will follow the format: `igniteCTF{...}`.
 
-- **Acknowledgment**
-  - By participating, you acknowledge that you have read and agree to comply with all the rules.
+
 
 ## Prize
 
@@ -60,7 +66,7 @@ Rs. 200/- per team
 
 Department: TIFAC-CORE in Cyber Security
 
-## For any queries contact:
+For any queries contact:
 
-- Rahul Shankar V: 9940973791
-- Ponvedica M S: 9345979304
+- Rohit Sundar V : 8870096610
+- Mukesh R :  8637646353
