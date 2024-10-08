@@ -1,46 +1,41 @@
-
 # Morse Code Masters
 
-In Morse Code Masters, participants will work in teams to decipher a series of Morse codes to uncover words and their common link. With a time-limit of 10 minutes, this event tests participants’ knowledge of Morse code and their ability to think quickly under pressure. Teams will collaborate to decode all four words to win exciting prizes.
-
-## Format
-
-Teams of up to 4 members will compete together to solve the codes.
-
+Get ready to decode in a race against time! In Morse Code Masters, teams will unravel a series of cryptic Morse codes to reveal words and their hidden connections. With only 10 minutes on the clock, this exhilarating challenge will test your Morse code prowess and your ability to think on your feet. Collaborate closely with your teammates, crack all four codes, and compete for the chance to claim fantastic prizes before time runs out!
 
 ## Registration Fee
 
-Rs. 40 per team
+Rs.40/- per team
+**The registration for this event will be on the spot.**
+## Event Schedule
 
-## Venue
+| Date | Time | Venue | Duration |
+| ---- | ---- | ----- | -------- |
+| 17-10-2024  | All day | Parking near ASB and Pandhal  | All day |
+| 18-10-2024  | All day | Parking near ASB and Pandhal  | All day |
+| 19-10-2024  | All day | Parking near ASB and Pandhal  | All day |
 
-- Parking near ASB and Pandhal
+## Rules
+
+- Teams will consist of four members who must work together to decode the Morse code challenges within the given time frame.
+
+- A designated time limit of 10 minutes will be enforced for each challenge, ensuring all teams are on equal footing.
+
+- Teams are required to solve all Morse code challenges within the allotted time to qualify for prizes.
+
+- Any use of unfair means or plagiarism will result in immediate disqualification from the competition.
+
+- A comfortable area will be provided for teams to collaborate effectively while tackling the challenges.
 
 
-## Expected Participation
+## Prizes
 
-- 25 teams per day
+Win exciting prizes like pen drives, gadget cleaning kits, chocolates and more!
 
-## Resources Required
+## Organized By
 
-- 25 teams per day
+Technical Competitions and Workshops (TCW)
 
-## Potential Prizes
+## Contact
+For further details, contact: 
 
-- Goodies for the winning teams.
-
-## Budget
-
-Rs. 0
-
-## Event Logistics
-
-- Prepare and print Morse code challenges in advance.
-- Set up a comfortable area for teams to work together.
-- Have a timer and judges ready to monitor progress and declare winners
-
-## Event Logistics
-
-- Teams of 4 work together to crack the code and solve the problem within the given timeframe.
-- Use of unfair means or plagiarism will result in immediate disqualification.
-
+Adithya - 9544978899
