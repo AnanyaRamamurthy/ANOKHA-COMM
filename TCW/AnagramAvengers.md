@@ -1,37 +1,39 @@
-# Circuit and Quest
+# Anagram Avengers
+
 Think fast and unscramble even faster! Anagram Avengers puts your technical knowledge and speed to the test in a thrilling 120-second word scramble challenge. Tackle tricky anagrams solo or with a partner, and prove you have what it takes to outwit the competition. Dive into the world of engineering terminology and see if you can unlock victory before time’s up!
+## Registration Fee
 
-
+Rs.40/- per head
+**The registration for this event will be on the spot.**
 ## Event Schedule
 
-| Date       | Time    | Venue     | Duration  |
-| ---------- | ------- | --------- | --------- |
-| 3 days  | 9:30 am | C205, AB2 | 4.5 Hours |
+| Date | Time | Venue | Duration |
+| ---- | ---- | ----- | -------- |
+| 17-10-2024  | All day |  AB-1 staff parking | All day |
+| 18-10-2024  | All day |  AB-1 staff parking  | All day |
+| 19-10-2024  | All day |  AB-1 staff parking  | All day |
 
 ## Rules
 
-- Bring your own devices with LTspice software installed.
+- Participants can choose to compete either individually or in pairs. The level of difficulty will be adjusted based on the type of participation (individual or team).
+  
+- A strict 120-second time limit will be in place for each round. A buzzer will signal the end of the time period.
+  
+- Participants must solve the anagram within the allotted time to move forward or score points.
+  
+- Plagiarism or any form of cheating will result in immediate disqualification from the event.
+  
+- The complexity of the anagrams will increase progressively, keeping in line with whether participants are competing alone or with a partner.
 
-- **Round 1: Quiz:** Think fast and answer **25 challenging questions** related to circuits. The top 25% of teams will only make it to round 2.
-- **Round 2: Treasure Hunt:** Become a detective extraordinaire! Use QR codes to find the clues to complete the last circuit in LTspice. The team with the **most reliable** circuit takes home all the glory!
+## Prizes
 
-- 4 members per team
+Win exciting prizes like pen drives, gadget cleaning kits, chocolates and more!
 
-- A basic technical hands-on experience on LTspice software before the rounds start - 1.5 hrs
-- Round 1 - 45 mins
-- Round 2 - 1hr 15 mins
+## Organized By
 
-## Prize Money
+Technical Competitions and Workshops (TCW)
 
-- 1st Place: Rs. 2000/-
-- 2nd Place: Rs. 1000/-
-- Participation certificates will be provided for every registered participant.
+## Contact
+For further details, contact: 
 
-## Department
-
-Department of Electrical and Electronics Engineering
-
-For any queries, contact:
-
-- Adithya R - 9363161016
-- Hemasri Meenaa Malini D S- 9597681226
+Adithya - 9544978899
