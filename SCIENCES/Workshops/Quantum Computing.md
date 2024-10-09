@@ -33,7 +33,7 @@ Rs. 300/-
 
 | Date       | Time    | Duration | Venue       |
 | ---------- | ------- | -------- | ----------- |
-| 19.10.2024 | TBA | 2 Hours  | Sandeepani hall |
+| 19.10.2024 | 10AM - 12PM | 2 Hours  | Sandeepani hall |
 
 ## Organised by
 
