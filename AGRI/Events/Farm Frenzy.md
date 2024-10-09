@@ -4,7 +4,7 @@ Welcome to Farm Frenzy, where players embark on an adventurous journey as imagin
 
 ## Registration fee
 
-Rs. 200 per participant
+Rs. 200 per team
 
 ## Event Schedule
 
@@ -13,6 +13,7 @@ Rs. 200 per participant
 | 18.10.24 | 9 am | TBD   | 1 day    |
 
 ## Rules
+
 - Team Game: Each team of 2 operates independently, making strategic decisions to optimize their farming practices and maximize yields.
 - Coins as Resources: Participants are equipped with a set number of coins, representing the resources available for decision-making. Wise choices will help them make the most of their resources.
 - Precision Matters: The game values precise decision-making, with correct choices yielding higher returns. Every decision made by the players directly impacts the overall yield of their virtual farms.
