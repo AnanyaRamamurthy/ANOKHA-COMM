@@ -38,5 +38,6 @@ Rs. 300/-
 ## Organised by
 
 Department of Physical Sciences
+
 For any queries, contact:
-Wafiyah Ameen – 8432959990
+- Wafiyah Ameen – 8432959990
