@@ -13,12 +13,11 @@ Rs. 200 per participant
 | 18.10.24 | 9 am | TBD   | 1 day    |
 
 ## Rules
-
-- Individual Game: Each participant operates independently, making strategic decisions to optimize their farming practices and maximize yields.
+- Team Game: Each team of 2 operates independently, making strategic decisions to optimize their farming practices and maximize yields.
 - Coins as Resources: Participants are equipped with a set number of coins, representing the resources available for decision-making. Wise choices will help them make the most of their resources.
 - Precision Matters: The game values precise decision-making, with correct choices yielding higher returns. Every decision made by the players directly impacts the overall yield of their virtual farms.
 - Impactful Decisions: Favorable choices positively influence the yield, leading to a flourishing farm. On the other hand, unfavorable decisions can have a negative impact, challenging players to adapt and overcome setbacks.
-- Outcome Determines Winners: At the end of the game, participants' success is measured by the yield they manage to achieve.
+- Outcome Determines Winners: At the end of the game, team's success is measured by the yield they manage to achieve.
 
 ## Prizes
 
