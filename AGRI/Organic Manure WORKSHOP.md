@@ -33,10 +33,6 @@ Attendees will engage in:
 - Hands-on demonstrations: Participate in practical demonstrations of organic solution preparation techniques, including Jeevamirtham, Panchakavya, and others. Get directly involved in preparing these solutions, gaining real-world experience.
 - Q&A sessions: Engage in regular question-and-answer sessions throughout the workshop. These sessions allow participants to interact directly with the facilitators, ask questions, and deepen their understanding of organic solution techniques.
 
-## Registration Fee
-
-Rs.900/- per person
-
 ## Event Schedule
 
 | Date       | Time | Duration | Venue                      |
