@@ -43,15 +43,11 @@ ability to solve complex problems within a specified timeframe.
 - Presentation: Evaluate the clarity and effectiveness of the project's
   presentation.
 
-## Registration Fee
-
-₹ 450/- per Team
-
 ## Event Schedule
 
-| Date       | Time     | Venue                     | Duration |
-| ---------- | -------- | ------------------------- | -------- |
-| 17-10-2024 | 09:00 am | Mechatronics/Robotics Lab | 2 hrs    |
+| Date       | Time     | Venue          | Duration |
+| ---------- | -------- | -------------- | -------- |
+| 17-10-2024 | 09:00 am | Automation Lab | 2 hrs    |
 
 ## Prize Money
 

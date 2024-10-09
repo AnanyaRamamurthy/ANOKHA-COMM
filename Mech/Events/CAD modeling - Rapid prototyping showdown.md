@@ -93,7 +93,7 @@ will be given.
 
 | Date       | Time     | Venue         | Duration |
 | ---------- | -------- | ------------- | -------- |
-| 18-10-2024 | 09:00 am | CAD Lab - AB1 | 2 hrs    |
+| 18-10-2024 | 10:00 am | CAD Lab - AB1 | 3 hrs    |
 
 ## Prize Money
 

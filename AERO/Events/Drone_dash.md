@@ -2,16 +2,11 @@
 
 Join us for an autonomous multirotor challenge, where participants will program their quadrotors to navigate a predefined course filled with checkpoints and complete a final task. The challenge requires both speed and precision, as the quadrotors must traverse the course accurately while maintaining the correct trajectory. Upon reaching the final checkpoint, the quadrotor must autonomously complete the designated task. Teams will be judged on how quickly and accurately their quadrotor navigates the course and completes the task. The goal is to finish the fastest while maintaining maximum accuracy.
 
-## Registration Fee
-
-Rs. 7000 per team
-
 ## Event Schedule
 
 | Date       | Time    | Venue  | Duration |
 | ---------- | ------- | ------ | -------- |
 | 17-10-2024 | 9:00 AM | ground | 1 day    |
-| 18-10-2024 | 9:00 AM | ground | 1 day    |
 
 ## Rules
 

@@ -2,15 +2,11 @@
 
 Flight Facts is a thrilling trivia competition that lets quizzers showcase their wit and knowledge. Teams of 2 will face off across 3 dynamic rounds, each designed to challenge their skills in different ways. Exhibit your expertise in Aerospace and make your way to the top!
 
-## Registration
-
-- Rs. 200 /- per team
-
 ## Event Schedule
 
 | Date       | Time    | Venue | Duration |
 | ---------- | ------- | ----- | -------- |
-| 19-10-2024 | 9:00 am | AB-1  | 1 day    |
+| 18-10-2024 | 9:00 am | AB-1  | 1 day    |
 
 ## Rules
 

@@ -1,16 +1,12 @@
-# Scavenger Hunt
+# Click and Seek: The Scavenger Hunt
 
 Join us for an exhilarating scavenger hunt, where registered teams will solve mind-bending puzzles to uncover hidden clues spread across the campus. Each clue leads to the next, guiding teams toward the ultimate destination. It’s a fun and engaging way to foster a sense of community and friendly competition. Gather your team, explore the campus, and be the first to unlock the final mystery!
 
-## Registration Fee
-
-Rs. 300/- per team
-
 ## Event Schedule
 
-| Date | Time | Reporting Venue | Duration |
-| ---- | ---- | ----- | ------ |
-| 17-10-2024  | 10:00 AM  | AB3 (D-204, D-208)  | 3 Hours |
+| Date       | Time     | Reporting Venue    | Duration |
+| ---------- | -------- | ------------------ | -------- |
+| 17-10-2024 | 10:00 AM | AB3 (D-204, D-208) | 3 Hours  |
 
 ## Rules and Regulations
 
@@ -31,5 +27,5 @@ Department: TIFAC-CORE in Cyber Security
 
 ## For any queries contact:
 
-- Rahul Shankar V: 9940973791
-- Ponvedica M S: 9345979304
+- VISHAL R S : +91 94983 35950
+- ASHWIN K : +91 6385 786 788
