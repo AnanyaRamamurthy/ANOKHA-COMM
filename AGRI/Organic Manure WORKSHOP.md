@@ -39,9 +39,9 @@ Rs.900/- per person
 
 ## Event Schedule
 
-| Date       | Time | Duration | Venue |
-| ---------- | ---- | -------- | ------ |
-| 17-10-2024 | 9:00  | 1 day    | Amrita Viswa Vidhyapeetham |
+| Date       | Time | Duration | Venue                      |
+| ---------- | ---- | -------- | -------------------------- |
+| 17-10-2024 | 9:00 | 1 day    | Amrita Viswa Vidhyapeetham |
 
 ## Organized By
 
