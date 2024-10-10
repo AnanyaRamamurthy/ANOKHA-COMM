@@ -36,15 +36,31 @@ Get ready for ROBO CLENCH, a high-energy competition where teams design and buil
 - **Disqualification**: Failure to meet any bot specifications or rules will result in immediate disqualification.
 - **Modifications**: The committee reserves the right to modify rules at any time in case of discrepancies.
 
-## Registration Fee
+Penalising criteria:
 
-₹ 900/- per team
+- Hand Touch - +10 seconds
+
+- Restart from previous check point +5 seconds
+
+- Skipping checkpoints +15 seconds
+
+- Obstrucle/Line touch +2 seconds for each
+
+- Participants have to restart from the previous checkpoint if they drop the picked object
+
+- Committees’ decision will be final
+
+### Disclaimer:
+
+- The committee reserves the right to modify the rules at any time in case of discrepancies.
+
+- The arena will be revealed on the spot only.
 
 ## Event Schedule
 
 | Date       | Time    | Venue                   | Duration |
 | ---------- | ------- | ----------------------- | -------- |
-| 17-10-2024 | 9:00 AM | Robotics Building Block | 3 Hours  |
+| 17-10-2024 | 9:00 AM | Robotics Building Block | 6 Hours  |
 
 ## Prize Money
 
