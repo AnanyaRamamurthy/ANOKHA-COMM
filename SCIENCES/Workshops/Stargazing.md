@@ -24,15 +24,11 @@ In the unfortunate chance that the sky is cloudy, a lecture/talk would be given 
 - Hands on learning and discussion
 - Interaction with the telescopes
 
-## Registration Fee
-
-Rs. 200/-
-
 ## Event Schedule
 
 | Date       | Time    | Duration | Venue       |
 | ---------- | ------- | -------- | ----------- |
-| 18.10.2024 | 6:00 PM | 2 Hours  | Main Ground |
+| 17.10.2024 | 6:00 PM | 2 Hours  | Main Ground |
 
 ## Organised by
 
