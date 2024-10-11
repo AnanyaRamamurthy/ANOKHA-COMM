@@ -37,10 +37,6 @@ By the end of this workshop, participants will :
 | ---------- | -------- | -------- | --------------- |
 | 18-10-2024 | 09:00 AM | 1 Day    | Sandeepani Hall |
 
-## Registration Fee
-
-Rs 900/- per person
-
 ## Organized By
 
 School of Artificial Intelligence and The Center for Excellence in Computational Engineering and Networking (CEN)

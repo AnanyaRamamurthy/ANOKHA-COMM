@@ -1,10 +1,6 @@
 # Home Server Showdown
 
-A one-day hands-on competition for students, developers, and tech enthusiasts focused on server technologies and home automation. This event offers a unique opportunity to enhance skills, collaborate, and demonstrate innovative automation projects in a competitive and engaging setting, building creative solutions for IoT and smart homes.
-
-## Registration Fee
-
-Rs.300/-
+Step into the competition at "Home Server Showdown: A Server Competition Using Raspberry Pi!" and tackle a series of real-world challenges designed to test your technical skills. Armed with Raspberry Pi, participants will be given a set of problem statements to solve, ranging from media streaming and personal cloud storage to automation setups. Race against the clock to design, build, and customize your server solutions, showcasing creativity, functionality, and precision. Your creations will be judged based on how effectively you solve the challenges and the innovation behind your designs. Sign up now and prove you've got what it takes to be the ultimate server architect!
 
 ## Event Schedule
 
@@ -14,12 +10,12 @@ Rs.300/-
 
 ## Rules
 
-- The event begins with an introduction to home servers and Raspberry Pi for lightweight, cost-effective server setups, covering key concepts like file sharing, media streaming, NAS (Network Attached Storage), and home automation.
-- A guided tutorial will demonstrate setting up a home server using Raspberry Pi, integrating NAS for file storage and sharing, and developing a Flask-based user interface.
-- The tutorial covers the full workflow, from installing the operating system and setting up NAS to configuring Flask for web-based user interactions.
-- Additional services such as media servers or home automation systems will also be explored during the tutorial.
-- During the competition, participants will be given problem statements and must create customized server solutions using widgets and other features.
-- The top two server solutions will be selected as winners.
+- Participants must register individually. Teams will be formed at the event with 2-3 members.
+- Raspberry Pi boards will be provided. Participants must bring their own Laptops and USB drives with a minimum capacity of 16 GB.
+- All solutions must be created during the competition. Pre-built solutions and external assistance are not allowed.
+- Teams will have a set time 3 hours to complete the challenge
+- Top two server solutions will be selected as winners. Prize money will be split among the team members.
+- Solutions will be evaluated based on functionality, creativity, customization, and user interface.
 
 ## Prize Money
 
@@ -29,7 +25,7 @@ Rs.300/-
 
 ## Organized By
 
-Intel IOT Club
+Intel IoT Club
 
 ## Contact
 

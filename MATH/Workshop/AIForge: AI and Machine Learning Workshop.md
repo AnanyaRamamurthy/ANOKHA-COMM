@@ -30,9 +30,9 @@ Company: Nunnari Labs
 
 ## Event Schedule
 
-| Date         | Time          | Duration | Venue        |
-| ------------ | ------------- | -------- | ------------ |
-| 18th October | 10:30 - 12:30 | 2 Hours  | Acharya Hall |
+| Date         | Time    | Duration | Venue        |
+| ------------ | ------- | -------- | ------------ |
+| 17th October | 2:00 pm | 2 Hours  | Acharya Hall |
 
 ## Organized By
 

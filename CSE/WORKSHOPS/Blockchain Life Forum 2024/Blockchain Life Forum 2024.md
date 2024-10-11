@@ -8,7 +8,7 @@ Unleash the magic of blockchain technology in this exciting workshop! Dive into 
 
 Workshop convened by:
 
-- Company: IBM
+- Company: Infosys
 
 ## Objectives
 
