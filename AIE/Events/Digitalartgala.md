@@ -17,7 +17,7 @@ Rs.300/- per team
 - Participants have to generate an image using image generation tools like DALL-E, CanvaAI, PicsArt, Photoshop, etc.
 - Use of AI assistance is encouraged, but participants are responsible for ensuring the originality and creativity of their submission.
 - Participants must adhere to the theme that is given to them.
-- The generated artwork must not include any offensive, not safe for work content. Any violation will lead to disqualification.
+- The generated artwork must not include any hate/ offensive/ not safe for work content. Any violation will lead to disqualification.
 - Plagiarized content will lead to disqualification.
 - Submission timing will be a criterion for evaluation process.
   
