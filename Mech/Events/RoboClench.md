@@ -64,9 +64,7 @@ Penalising criteria:
 
 ## Prize Money
 
-- 1<sup>st </sup> Prize - Rs. 1500/-
-
-- 2<sup>nd </sup> Prize - Rs. 1000/-
+- 1<sup>st </sup> Prize - Rs. 8500/-
 
 ## Organised by
 
