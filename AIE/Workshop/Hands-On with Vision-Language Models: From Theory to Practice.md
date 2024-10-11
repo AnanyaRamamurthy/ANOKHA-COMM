@@ -35,7 +35,7 @@ By the end of this workshop, participants will :
 
 | Date       | Time     | Duration | Venue           |
 | ---------- | -------- | -------- | --------------- |
-| 17-10-2024 | 09:00 AM | 1 Day    | Sandeepani Hall |
+| 18-10-2024 | 09:00 AM | 1 Day    | Sandeepani Hall |
 
 ## Registration Fee
 
