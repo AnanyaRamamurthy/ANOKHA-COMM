@@ -24,10 +24,6 @@ Step into the future with quantum computing, where technology is set to tackle s
   and their applications in quantum technologies.
 - It will also shed light on the opportunities and latest breakthroughs of quantum technology.
 
-## Registration Fee
-
-Rs. 300/- per head
-
 ## Event Schedule
 
 | Date       | Time     | venue           | Duration |
@@ -36,6 +32,8 @@ Rs. 300/- per head
 
 ## Organised by
 
-Department of Physical Sciences
+Department of Sciences
 For any queries, contact:
-Wafiyah Ameen – 8432959990
+
+- Lakshmi TR - 6282 845 674
+- Sai Sudarshan - 83102 02591

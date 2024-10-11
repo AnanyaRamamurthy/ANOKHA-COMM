@@ -15,15 +15,11 @@ principles, scientists, etc.
 
 - 2 members in each group
 
-## Registration Fee
-
-₹ 150/- per Team
-
 ## Event Schedule
 
-| Date       | Time     | Venue | Duration |
-| ---------- | -------- | ----- | -------- |
-| 19-10-2024 | 09:00 am | AB1   | 2 hrs    |
+| Date       | Time    | Venue | Duration |
+| ---------- | ------- | ----- | -------- |
+| 19-10-2024 | 2:00 pm | AB1   | 2 hrs    |
 
 ## Prize Money
 
@@ -32,6 +28,8 @@ principles, scientists, etc.
 
 ## Organised by
 
-Department of Physical Sciences
+Department of Sciences
 For any queries, contact:
-Wafiyah Ameen – 8432959990
+
+- Ojal - 99908 66093
+- Aparna - 72084 91897

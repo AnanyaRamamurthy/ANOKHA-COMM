@@ -2,6 +2,8 @@
 
 Students will observe the celestial bodies such as Saturn, the Moon, and other luminous objects in the sky through telescopes and binoculars.
 
+In the unfortunate chance that the sky is cloudy, a lecture/talk would be given on the working and development of the telescopes and what can be observed in the night sky.
+
 ## Speaker
 
 Prof K.Sathivel, President of Coimbatore Astronomy Club
@@ -16,7 +18,8 @@ Prof K.Sathivel, President of Coimbatore Astronomy Club
 
 ## Outcomes
 
-In the unfortunate chance that the sky is cloudy, a lecture/talk would be given on the working and development of the telescopes and what can be observed in the night sky. Details of the registered bodies which can be observed on that.
+- Participants may gain practical knowledge of using telescopes, enhancing their observational skills.
+- The event can also inspire curiosity and further interest in science, while promoting community engagement and shared learning experiences. "
 
 ## Participant Engagement
 
@@ -26,12 +29,12 @@ In the unfortunate chance that the sky is cloudy, a lecture/talk would be given 
 
 ## Event Schedule
 
-| Date       | Time    | Duration | Venue       |
-| ---------- | ------- | -------- | ----------- |
-| 17.10.2024 | 6:00 PM | 2 Hours  | Main Ground |
+| Date       | Time    | Duration | Venue                 |
+| ---------- | ------- | -------- | --------------------- |
+| 17.10.2024 | 6:00 PM | 2 Hours  | Near Aerospace Hangar |
 
 ## Organised by
 
-Department of Physical Sciences
+Department of Sciences
 For any queries, contact:
 Wafiyah Ameen – 8432959990
