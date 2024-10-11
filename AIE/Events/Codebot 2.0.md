@@ -16,13 +16,13 @@ Rs.450/- per team
 ## Rules
 - Team size : 2-3 members.
 - Participants must build chatbot with a user interface.
-- Participants must stick to the given theme to design the LLM.
-- Participants are allowed to use models like LLAMA 3.1 and ChatGPT.
-- Participants must make the chatbot using in-context learning, prompting or RAG based approaches.
+- Participants must stick to the given theme to design the Chatbot.
+- Participants are allowed to use models like LLAMA, GPT and etc.(which don't have any premium subscription).
+- Participants must make the chatbot using in-context learning/ prompting or RAG based approaches.
 - Participants will also have to provide the model’s performance based on specified evaluation metrics.
 - Teams will need to explain their fine-tuning process including dataset preparation and hyperparameter adjustments.
-- Usage of any premium Generative AI tools like ChatGPT 4.0, Claude, Gemini Pro, etc. are strictly prohibited, and will lead to disqualification.
-- Participants must upload their work in a GitHub link.
+- Usage of any premium Generative AI tools like GPT 4.0, Claude, Gemini Pro, etc. are strictly prohibited, and will lead to disqualification.
+- Participants must upload their work in a GitHub Page.
 - Any submissions past the specified time limit will not be evaluated.
 
 ## Prize Money
