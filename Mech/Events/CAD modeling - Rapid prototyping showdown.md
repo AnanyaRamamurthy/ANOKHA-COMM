@@ -88,7 +88,7 @@ Judges: The models will be evaluated by C.S. Sumesh, Assistant Professor (Sr.Gd.
 
 | Date       | Time     | Venue         | Duration |
 | ---------- | -------- | ------------- | -------- |
-| 18-10-2024 | 10:00 am | CAD Lab - AB1 | 3 hrs    |
+| 17-10-2024 | 10:00 am | CAD Lab - AB1 | 3 hrs    |
 
 ## Prize Money
 
